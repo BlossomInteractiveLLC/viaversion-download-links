@@ -69,6 +69,19 @@ func run() error {
 	sort.Strings(names)
 	fmt.Printf("updating %d project(s)\n", len(names))
 
+	// Jobs removed from the CI keep a stale file in the directory, whose links
+	// all 404. They are pruned, but only when every job is being updated:
+	// -only intentionally touches a subset of the directory.
+	if *only == "" {
+		removed, err := scraper.PruneMissing(*dir, names)
+		if err != nil {
+			return err
+		}
+		if len(removed) > 0 {
+			fmt.Printf("removed %d dead project(s): %s\n", len(removed), strings.Join(removed, ", "))
+		}
+	}
+
 	// Projects are independent, so updating a few in parallel keeps the run
 	// short. The per-request concurrency inside a project is capped by the
 	// client's semaphore.

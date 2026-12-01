@@ -42,6 +42,7 @@ internal/scraper/
   model.go                  struct JSON, tách version, sắp xếp
   sync.go                   cập nhật tăng dần / backfill, gộp build
   store.go                  đọc/ghi file JSON nguyên tử
+  prune.go                  xoá file của job đã biến mất khỏi CI
   links.go                  sinh bảng DOWNLOADS.md
 ```
 
@@ -66,10 +67,11 @@ riêng từng build, cũng song song.
 
 - Jenkins giới hạn tối đa 100 build cho một request `?tree=builds[...]{0,N}`.
 - Vài build đã bị xoá khỏi CI; chúng được bỏ qua và lần chạy sau thử lại.
-- Vài job đã bị xoá khỏi CI (`PAaaS`, `SkullExploitPatch`, `ViaFabric-DEV`,
-  `ViaFabric-LEGACY`). File JSON của chúng vẫn được giữ lại nguyên vẹn (không bị
-  xoá, không bị xoá lịch sử) nhưng không được đưa vào `DOWNLOADS.md` vì link đã
-  chết. Nếu job xuất hiện lại, lần chạy sau sẽ tự cập nhật tiếp.
+- Vài job đã bị xoá khỏi CI. File JSON của chúng bị xoá ở lần chạy đầy đủ
+  (`./update`, không kèm `-only`), vì link của chúng đã chết; lịch sử vẫn còn
+  trong git. Nếu job xuất hiện lại, file được tạo lại từ đầu.
+- Chạy `./update -only ...` sẽ không xoá file nào (chỉ cập nhật đúng project
+  được chọn), nên có thể dùng để kiểm tra riêng một project.
 - Build đang chạy (`building: true`) chưa có danh sách artifact đầy đủ nên không
   được lưu; lần chạy sau sẽ lấy lại khi build xong.
 - File JSON giữ đúng định dạng cũ (indent 4 dấu cách, không có newline cuối) để
