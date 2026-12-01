@@ -1,4 +1,4 @@
-package main
+package scraper
 
 import (
 	"context"
@@ -24,7 +24,7 @@ const buildPageSize = 100
 // Slow path: builds that are missing entirely (first run, long outage) or that
 // were stored without artifact metadata are fetched individually, again in
 // parallel.
-func syncProject(ctx context.Context, c *client, name string, data *ProjectFile) error {
+func syncProject(ctx context.Context, c *Client, name string, data *ProjectFile) error {
 	latest, err := c.lastBuildNumber(ctx, name)
 	if err != nil {
 		return fmt.Errorf("last build: %w", err)

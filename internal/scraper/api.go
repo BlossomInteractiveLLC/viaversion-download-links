@@ -1,4 +1,4 @@
-package main
+package scraper
 
 import (
 	"context"
@@ -57,7 +57,7 @@ type jenkinsBuildList struct {
 }
 
 // projectNames returns the name of every job on the CI server.
-func (c *client) projectNames(ctx context.Context) ([]string, error) {
+func (c *Client) ProjectNames(ctx context.Context) ([]string, error) {
 	body, err := c.getJSON(ctx, "https://ci.viaversion.com/api/json?tree=jobs%5Bname%5D")
 	if err != nil {
 		return nil, fmt.Errorf("list jobs: %w", err)
@@ -74,7 +74,7 @@ func (c *client) projectNames(ctx context.Context) ([]string, error) {
 }
 
 // lastBuildNumber returns the number of the most recent build of a job.
-func (c *client) lastBuildNumber(ctx context.Context, name string) (int, error) {
+func (c *Client) lastBuildNumber(ctx context.Context, name string) (int, error) {
 	body, err := c.getJSON(ctx, jobURL(name)+treeLastBuild)
 	if err != nil {
 		return 0, err
@@ -92,7 +92,7 @@ func (c *client) lastBuildNumber(ctx context.Context, name string) (int, error) 
 // recentBuilds returns up to limit of the newest builds of a job in a single
 // request. Jenkins returns them newest first, which is what is needed for both
 // incremental and full updates.
-func (c *client) recentBuilds(ctx context.Context, name string, limit int) ([]Build, error) {
+func (c *Client) recentBuilds(ctx context.Context, name string, limit int) ([]Build, error) {
 	if limit <= 0 {
 		return nil, nil
 	}
@@ -113,7 +113,7 @@ func (c *client) recentBuilds(ctx context.Context, name string, limit int) ([]Bu
 }
 
 // build fetches a single build, or returns nil when the build does not exist.
-func (c *client) build(ctx context.Context, name string, number int) (*Build, error) {
+func (c *Client) build(ctx context.Context, name string, number int) (*Build, error) {
 	body, err := c.getJSON(ctx, fmt.Sprintf("%s/%d%s", jobURL(name), number, treeBuild))
 	if err == errNotFound {
 		return nil, nil

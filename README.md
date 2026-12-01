@@ -32,6 +32,19 @@ go build -o update .
 Chạy `./update` bao nhiêu lần cũng được: nó chỉ tải build mới và chỉ ghi file khi
 nội dung thật sự thay đổi.
 
+## Cấu trúc
+
+```
+main.go                     CLI: đọc flag, chạy các project song song
+internal/scraper/
+  api.go                    query Jenkins (?tree=...) lấy build + artifact
+  jenkins.go                HTTP client keep-alive, HEAD (size), fingerprint (MD5)
+  model.go                  struct JSON, tách version, sắp xếp
+  sync.go                   cập nhật tăng dần / backfill, gộp build
+  store.go                  đọc/ghi file JSON nguyên tử
+  links.go                  sinh bảng DOWNLOADS.md
+```
+
 ## Cách hoạt động
 
 1. `GET https://ci.viaversion.com/api/json?tree=jobs[name]` — danh sách job.

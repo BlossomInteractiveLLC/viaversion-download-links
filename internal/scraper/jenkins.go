@@ -1,4 +1,4 @@
-package main
+package scraper
 
 import (
 	"context"
@@ -23,12 +23,12 @@ const maxConcurrency = 32
 var errNotFound = errors.New("not found")
 
 // client is a small, connection-reusing Jenkins API client.
-type client struct {
+type Client struct {
 	http *http.Client
 	sem  chan struct{}
 }
 
-func newClient() *client {
+func NewClient() *Client {
 	transport := &http.Transport{
 		Proxy: http.ProxyFromEnvironment,
 		DialContext: (&net.Dialer{
@@ -43,7 +43,7 @@ func newClient() *client {
 		ExpectContinueTimeout: time.Second,
 		ForceAttemptHTTP2:     true,
 	}
-	return &client{
+	return &Client{
 		http: &http.Client{Transport: transport},
 		sem:  make(chan struct{}, maxConcurrency),
 	}
@@ -52,7 +52,7 @@ func newClient() *client {
 // get performs a GET request and returns the body. The body is only read
 // completely when the status is 200, which keeps 404 responses (removed builds)
 // cheap.
-func (c *client) get(ctx context.Context, url string) ([]byte, error) {
+func (c *Client) get(ctx context.Context, url string) ([]byte, error) {
 	c.sem <- struct{}{}
 	defer func() { <-c.sem }()
 
@@ -85,7 +85,7 @@ func (c *client) get(ctx context.Context, url string) ([]byte, error) {
 }
 
 // getJSON is get with a single retry for transient failures.
-func (c *client) getJSON(ctx context.Context, url string) ([]byte, error) {
+func (c *Client) getJSON(ctx context.Context, url string) ([]byte, error) {
 	body, err := c.get(ctx, url)
 	if err == nil || errors.Is(err, errNotFound) || ctx.Err() != nil {
 		return body, err
@@ -100,7 +100,7 @@ func (c *client) getJSON(ctx context.Context, url string) ([]byte, error) {
 
 // contentLength returns the size of an artifact via a HEAD request, or 0 when it
 // is unknown.
-func (c *client) contentLength(ctx context.Context, url string) int64 {
+func (c *Client) contentLength(ctx context.Context, url string) int64 {
 	c.sem <- struct{}{}
 	defer func() { <-c.sem }()
 
@@ -130,7 +130,7 @@ func (c *client) contentLength(ctx context.Context, url string) int64 {
 // expose it as JSON, so the first 32 hex characters of the page that follow the
 // "main content" marker are used (the first match otherwise is the CSRF token in
 // the page header).
-func (c *client) md5(ctx context.Context, artifactURL string) string {
+func (c *Client) md5(ctx context.Context, artifactURL string) string {
 	body, err := c.get(ctx, artifactURL+"/*fingerprint*/")
 	if err != nil {
 		return ""
@@ -162,7 +162,7 @@ func firstHexMD5(s string) string {
 }
 
 // fillArtifactMetadata fetches size and hash of all artifacts in parallel.
-func (c *client) fillArtifactMetadata(ctx context.Context, artifacts []Artifact) []Artifact {
+func (c *Client) fillArtifactMetadata(ctx context.Context, artifacts []Artifact) []Artifact {
 	var wg sync.WaitGroup
 	for i := range artifacts {
 		wg.Add(1)
@@ -180,7 +180,7 @@ func (c *client) fillArtifactMetadata(ctx context.Context, artifacts []Artifact)
 // reusing the values already known in previous. Artifacts that Jenkins has no
 // fingerprint record for keep an empty hash, so they are retried on the next run
 // instead of being fetched again for every other artifact of the build.
-func (c *client) fillMissingMetadata(ctx context.Context, artifacts, previous []Artifact) []Artifact {
+func (c *Client) fillMissingMetadata(ctx context.Context, artifacts, previous []Artifact) []Artifact {
 	known := make(map[string]Artifact, len(previous))
 	for _, a := range previous {
 		known[a.URL] = a

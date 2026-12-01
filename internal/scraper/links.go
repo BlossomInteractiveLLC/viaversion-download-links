@@ -1,4 +1,4 @@
-package main
+package scraper
 
 import (
 	"context"
@@ -50,7 +50,7 @@ func newestArtifacts(builds []Build) (Build, []Artifact, bool) {
 // project: the newest build of the newest artifact of each job. Project files of
 // jobs that no longer exist on the CI are skipped, so the table only contains
 // links that work.
-func writeLinks(ctx context.Context, w io.Writer, dir string) error {
+func WriteLinks(ctx context.Context, w io.Writer, dir string) error {
 	entries, err := os.ReadDir(dir)
 	if err != nil {
 		return err
@@ -60,7 +60,7 @@ func writeLinks(ctx context.Context, w io.Writer, dir string) error {
 	// links to artifacts that are gone. A failed lookup aborts the run instead of
 	// publishing links that may 404.
 	live := map[string]bool{}
-	names, err := newClient().projectNames(ctx)
+	names, err := NewClient().ProjectNames(ctx)
 	if err != nil {
 		return err
 	}
