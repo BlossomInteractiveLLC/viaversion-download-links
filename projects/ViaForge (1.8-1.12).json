@@ -1,0 +1,23 @@
+{
+    "builds": [
+        {
+            "build_number": 1,
+            "version": "mc1122",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.8-1.12%29/1/artifact/viaforge-mc1122/build/libs/viaforge-mc1122-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1122-4.4.0+unknown.jar",
+                    "hash": "fb29e33013fc742307329263549d8b95",
+                    "size": 10811550
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.8-1.12%29/1/artifact/viaforge-mc189/build/libs/viaforge-mc189-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc189-4.4.0+unknown.jar",
+                    "hash": "83baa2badd28ebc9f8b112e088f2a117",
+                    "size": 13282401
+                }
+            ]
+        }
+    ],
+    "prev_build_number": 1
+}

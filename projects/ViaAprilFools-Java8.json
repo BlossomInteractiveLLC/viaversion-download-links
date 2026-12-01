@@ -1,0 +1,1004 @@
+{
+    "builds": [
+        {
+            "build_number": 1,
+            "version": "",
+            "artifacts": []
+        },
+        {
+            "build_number": 2,
+            "version": "",
+            "artifacts": []
+        },
+        {
+            "build_number": 3,
+            "version": "4.0.8",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/3/artifact/build/libs/ViaAprilFools-4.0.8-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.0.8-downgraded.jar",
+                    "hash": "3dd3673fc3e3742ac7570bcc77f08308",
+                    "size": 226536
+                }
+            ]
+        },
+        {
+            "build_number": 4,
+            "version": "ddaac65",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/4/artifact/build/libs/ViaAprilFools-4.0.9-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.0.9-SNAPSHOT-downgraded.jar",
+                    "hash": "1dc91906ff9c1a6d00f23940aa989ab7",
+                    "size": 226615
+                }
+            ]
+        },
+        {
+            "build_number": 5,
+            "version": "455a825",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/5/artifact/build/libs/ViaAprilFools-4.0.9-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.0.9-SNAPSHOT-downgraded.jar",
+                    "hash": "e7df2fbb98ba68972b9d8206e6dfcdd9",
+                    "size": 226614
+                }
+            ]
+        },
+        {
+            "build_number": 6,
+            "version": "ef2d953",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/6/artifact/build/libs/ViaAprilFools-4.0.9-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.0.9-SNAPSHOT-downgraded.jar",
+                    "hash": "e7df2fbb98ba68972b9d8206e6dfcdd9",
+                    "size": 226614
+                }
+            ]
+        },
+        {
+            "build_number": 7,
+            "version": "3cda648",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/7/artifact/build/libs/ViaAprilFools-4.0.9-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.0.9-SNAPSHOT-downgraded.jar",
+                    "hash": "e7df2fbb98ba68972b9d8206e6dfcdd9",
+                    "size": 226614
+                }
+            ]
+        },
+        {
+            "build_number": 8,
+            "version": "4f4ebb3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/8/artifact/build/libs/ViaAprilFools-4.0.9-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.0.9-SNAPSHOT-downgraded.jar",
+                    "hash": "e7df2fbb98ba68972b9d8206e6dfcdd9",
+                    "size": 226614
+                }
+            ]
+        },
+        {
+            "build_number": 9,
+            "version": "01b376c",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/9/artifact/build/libs/ViaAprilFools-4.0.9-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.0.9-SNAPSHOT-downgraded.jar",
+                    "hash": "e7df2fbb98ba68972b9d8206e6dfcdd9",
+                    "size": 226614
+                }
+            ]
+        },
+        {
+            "build_number": 10,
+            "version": "7f54c15",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/10/artifact/build/libs/ViaAprilFools-4.0.9-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.0.9-SNAPSHOT-downgraded.jar",
+                    "hash": "e7df2fbb98ba68972b9d8206e6dfcdd9",
+                    "size": 226614
+                }
+            ]
+        },
+        {
+            "build_number": 11,
+            "version": "4.1.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/11/artifact/build/libs/ViaAprilFools-4.1.0-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.1.0-downgraded.jar",
+                    "hash": "6c221c9bfe06d4658f3f7797b5e47182",
+                    "size": 226506
+                }
+            ]
+        },
+        {
+            "build_number": 12,
+            "version": "74d32e8",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/12/artifact/build/libs/ViaAprilFools-4.1.1-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.1.1-SNAPSHOT-downgraded.jar",
+                    "hash": "816874bb8e799e148a1643d3f5337507",
+                    "size": 226580
+                }
+            ]
+        },
+        {
+            "build_number": 13,
+            "version": "adeef2d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/13/artifact/build/libs/ViaAprilFools-4.2.0-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.0-SNAPSHOT-downgraded.jar",
+                    "hash": "2964f13337fc9ce15a88784d1dd855da",
+                    "size": 214780
+                }
+            ]
+        },
+        {
+            "build_number": 14,
+            "version": "b82a068",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/14/artifact/build/libs/ViaAprilFools-4.2.0-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.0-SNAPSHOT-downgraded.jar",
+                    "hash": "b6a62b071f3d7a5dc3e01c217b7dbb49",
+                    "size": 214780
+                }
+            ]
+        },
+        {
+            "build_number": 15,
+            "version": "7f5b565",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/15/artifact/build/libs/ViaAprilFools-4.2.0-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.0-SNAPSHOT-downgraded.jar",
+                    "hash": "88fe36c55a5ae56f8bf8ad4d3ffb04a3",
+                    "size": 215212
+                }
+            ]
+        },
+        {
+            "build_number": 16,
+            "version": "4.2.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/16/artifact/build/libs/ViaAprilFools-4.2.0-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.0-downgraded.jar",
+                    "hash": "760762904bf0f9a2e78564c02ea639b8",
+                    "size": 215142
+                }
+            ]
+        },
+        {
+            "build_number": 17,
+            "version": "e29cab1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/17/artifact/build/libs/ViaAprilFools-4.2.1-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.1-SNAPSHOT-downgraded.jar",
+                    "hash": "ea3d1ad3ef13b7f5dd9cd6fe103ead6e",
+                    "size": 215207
+                }
+            ]
+        },
+        {
+            "build_number": 18,
+            "version": "e90d2ab",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/18/artifact/build/libs/ViaAprilFools-4.2.1-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.1-SNAPSHOT-downgraded.jar",
+                    "hash": "91c9fd8d038036a7e51b8a4763d3ab6c",
+                    "size": 215179
+                }
+            ]
+        },
+        {
+            "build_number": 19,
+            "version": "a6b5541",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/19/artifact/build/libs/ViaAprilFools-4.2.1-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.1-SNAPSHOT-downgraded.jar",
+                    "hash": "8658921717fdbaa2810fb2c8384509fc",
+                    "size": 215318
+                }
+            ]
+        },
+        {
+            "build_number": 20,
+            "version": "4.2.1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/20/artifact/build/libs/ViaAprilFools-4.2.1-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.1-downgraded.jar",
+                    "hash": "0ec1c5f8f27524abf16bad86698bb261",
+                    "size": 215247
+                }
+            ]
+        },
+        {
+            "build_number": 21,
+            "version": "84c172c",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/21/artifact/build/libs/ViaAprilFools-4.2.2-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.2-SNAPSHOT-downgraded.jar",
+                    "hash": "36d0ac42fd10d57553f60bc0c7b5731f",
+                    "size": 215319
+                }
+            ]
+        },
+        {
+            "build_number": 22,
+            "version": "7bd42b1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/22/artifact/build/libs/ViaAprilFools-4.2.2-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.2-SNAPSHOT-downgraded.jar",
+                    "hash": "5cce7f4e0eb9b8541715e7c0f4096406",
+                    "size": 215316
+                }
+            ]
+        },
+        {
+            "build_number": 23,
+            "version": "d985ba9",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/23/artifact/build/libs/ViaAprilFools-4.2.2-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.2-SNAPSHOT-downgraded.jar",
+                    "hash": "2bc4d4c7874bb96fd8a8afd9298eb675",
+                    "size": 215328
+                }
+            ]
+        },
+        {
+            "build_number": 24,
+            "version": "4db2c4a",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/24/artifact/build/libs/ViaAprilFools-4.2.2-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.2-SNAPSHOT-downgraded.jar",
+                    "hash": "218eef5de4b9391f64f9907a6fde1ff3",
+                    "size": 207548
+                }
+            ]
+        },
+        {
+            "build_number": 25,
+            "version": "4.2.2",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/25/artifact/build/libs/ViaAprilFools-4.2.2-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.2-downgraded.jar",
+                    "hash": "65314317fa549680d377f046c8911005",
+                    "size": 207481
+                }
+            ]
+        },
+        {
+            "build_number": 26,
+            "version": "3392985",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/26/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "cf7831df1753d99b895ca1223c4b54ac",
+                    "size": 207553
+                }
+            ]
+        },
+        {
+            "build_number": 27,
+            "version": "ca775cf",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/27/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "7066fd5438fad9d35dcee1030bbe8673",
+                    "size": 207551
+                }
+            ]
+        },
+        {
+            "build_number": 28,
+            "version": "",
+            "artifacts": []
+        },
+        {
+            "build_number": 29,
+            "version": "96a1be2",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/29/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "be5097a0f080549d8d6ef45f7e9ba419",
+                    "size": 207551
+                }
+            ]
+        },
+        {
+            "build_number": 30,
+            "version": "a013e73",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/30/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 31,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/31/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 32,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/32/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 33,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/33/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 34,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/34/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 35,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/35/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 36,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/36/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 37,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/37/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 38,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/38/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 39,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/39/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 40,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/40/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 41,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/41/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 42,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/42/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 43,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/43/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 44,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/44/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 45,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/45/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 46,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/46/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 47,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/47/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 48,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/48/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 49,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/49/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 50,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/50/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 51,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/51/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 52,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/52/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 53,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/53/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 54,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/54/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 55,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/55/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 56,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/56/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 57,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/57/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 58,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/58/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 59,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/59/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 60,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/60/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 61,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/61/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 62,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/62/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 63,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/63/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 64,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/64/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 65,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/65/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 66,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/66/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 67,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/67/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 68,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/68/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 69,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/69/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 70,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/70/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 71,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/71/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 72,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/72/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 73,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/73/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 74,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/74/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 75,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/75/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 76,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/76/artifact/build/libs/ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-SNAPSHOT-downgraded.jar",
+                    "hash": "2f7fcd84222002b86aef63f581503e16",
+                    "size": 207411
+                }
+            ]
+        },
+        {
+            "build_number": 77,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/77/artifact/build/libs/ViaAprilFools-4.2.3-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-downgraded.jar",
+                    "hash": "92da3cc6a27d06cccf27b1aec116b918",
+                    "size": 207374
+                }
+            ]
+        },
+        {
+            "build_number": 78,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/78/artifact/build/libs/ViaAprilFools-4.2.3-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-downgraded.jar",
+                    "hash": "92da3cc6a27d06cccf27b1aec116b918",
+                    "size": 207374
+                }
+            ]
+        },
+        {
+            "build_number": 79,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/79/artifact/build/libs/ViaAprilFools-4.2.3-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-downgraded.jar",
+                    "hash": "92da3cc6a27d06cccf27b1aec116b918",
+                    "size": 207374
+                }
+            ]
+        },
+        {
+            "build_number": 80,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/80/artifact/build/libs/ViaAprilFools-4.2.3-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-downgraded.jar",
+                    "hash": "92da3cc6a27d06cccf27b1aec116b918",
+                    "size": 207374
+                }
+            ]
+        },
+        {
+            "build_number": 81,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/81/artifact/build/libs/ViaAprilFools-4.2.3-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-downgraded.jar",
+                    "hash": "92da3cc6a27d06cccf27b1aec116b918",
+                    "size": 207374
+                }
+            ]
+        },
+        {
+            "build_number": 82,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/82/artifact/build/libs/ViaAprilFools-4.2.3-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-downgraded.jar",
+                    "hash": "92da3cc6a27d06cccf27b1aec116b918",
+                    "size": 207374
+                }
+            ]
+        },
+        {
+            "build_number": 83,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/83/artifact/build/libs/ViaAprilFools-4.2.3-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-downgraded.jar",
+                    "hash": "92da3cc6a27d06cccf27b1aec116b918",
+                    "size": 207374
+                }
+            ]
+        },
+        {
+            "build_number": 84,
+            "version": "4.2.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/84/artifact/build/libs/ViaAprilFools-4.2.3-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.3-downgraded.jar",
+                    "hash": "92da3cc6a27d06cccf27b1aec116b918",
+                    "size": 207374
+                }
+            ]
+        },
+        {
+            "build_number": 85,
+            "version": "4.2.4",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/85/artifact/build/libs/ViaAprilFools-4.2.4-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.2.4-downgraded.jar",
+                    "hash": "7e13287db8a7006b8868463b78997288",
+                    "size": 207376
+                }
+            ]
+        }
+    ],
+    "prev_build_number": 85
+}

@@ -12948,18 +12948,6 @@
             ]
         },
         {
-            "build_number": 1085,
-            "version": "74e510b",
-            "artifacts": [
-                {
-                    "url": "https://ci.viaversion.com/job/ViaVersion/1085/artifact/build/libs/ViaVersion-5.2.2-SNAPSHOT.jar",
-                    "file_name": "ViaVersion-5.2.2-SNAPSHOT.jar",
-                    "hash": "27f26e45de9e8f420f1b29d282eb1506",
-                    "size": 5021969
-                }
-            ]
-        },
-        {
             "build_number": 1086,
             "version": "2f1f753",
             "artifacts": [
@@ -12979,18 +12967,6 @@
                     "url": "https://ci.viaversion.com/job/ViaVersion/1087/artifact/build/libs/ViaVersion-5.2.2-SNAPSHOT.jar",
                     "file_name": "ViaVersion-5.2.2-SNAPSHOT.jar",
                     "hash": "2939cf4c08b0ea02024cdad5e57a6b3c",
-                    "size": 5022229
-                }
-            ]
-        },
-        {
-            "build_number": 1088,
-            "version": "d1bea03",
-            "artifacts": [
-                {
-                    "url": "https://ci.viaversion.com/job/ViaVersion/1088/artifact/build/libs/ViaVersion-5.2.2-SNAPSHOT.jar",
-                    "file_name": "ViaVersion-5.2.2-SNAPSHOT.jar",
-                    "hash": "cc38590eebac32970bf906ebdcaa2f34",
                     "size": 5022229
                 }
             ]
@@ -13068,18 +13044,6 @@
             ]
         },
         {
-            "build_number": 1093,
-            "version": "494da63",
-            "artifacts": [
-                {
-                    "url": "https://ci.viaversion.com/job/ViaVersion/1093/artifact/build/libs/ViaVersion-5.2.2-SNAPSHOT.jar",
-                    "file_name": "ViaVersion-5.2.2-SNAPSHOT.jar",
-                    "hash": "6b0407f55926e5c33a7ded9e9f87ee52",
-                    "size": 5025735
-                }
-            ]
-        },
-        {
             "build_number": 1094,
             "version": "5ab4f49",
             "artifacts": [
@@ -13100,18 +13064,6 @@
                     "file_name": "ViaVersion-5.2.2-SNAPSHOT.jar",
                     "hash": "4f5fb932d41680baf315cbe9a0fe01ef",
                     "size": 5029392
-                }
-            ]
-        },
-        {
-            "build_number": 1096,
-            "version": "5.3.0",
-            "artifacts": [
-                {
-                    "url": "https://ci.viaversion.com/job/ViaVersion/1096/artifact/build/libs/ViaVersion-5.3.0.jar",
-                    "file_name": "ViaVersion-5.3.0.jar",
-                    "hash": "423bef3cc85b88ca75aeb8da991e5a80",
-                    "size": 5149307
                 }
             ]
         },
@@ -13467,7 +13419,4566 @@
                     "size": 5450131
                 }
             ]
+        },
+        {
+            "build_number": 1126,
+            "version": "77d6830",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1126/artifact/build/libs/ViaVersion-5.3.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.3.3-SNAPSHOT.jar",
+                    "hash": "aa0f5d05f7b612a58a167e5a438900b1",
+                    "size": 5450133
+                }
+            ]
+        },
+        {
+            "build_number": 1127,
+            "version": "d9eb710",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1127/artifact/build/libs/ViaVersion-5.3.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.3.3-SNAPSHOT.jar",
+                    "hash": "9024a833e4e57d71ac377613471daa6a",
+                    "size": 5450856
+                }
+            ]
+        },
+        {
+            "build_number": 1128,
+            "version": "e597d8f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1128/artifact/build/libs/ViaVersion-5.3.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.3.3-SNAPSHOT.jar",
+                    "hash": "f143656f9340cb0916e1c5b4a8c5ae68",
+                    "size": 5450866
+                }
+            ]
+        },
+        {
+            "build_number": 1129,
+            "version": "0b5721d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1129/artifact/build/libs/ViaVersion-5.3.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.3.3-SNAPSHOT.jar",
+                    "hash": "27acbf825f52cd110d660552a3f38a70",
+                    "size": 5455453
+                }
+            ]
+        },
+        {
+            "build_number": 1130,
+            "version": "a6b219c",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1130/artifact/build/libs/ViaVersion-5.3.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.3.3-SNAPSHOT.jar",
+                    "hash": "92e307662babf9752f25e627181e421b",
+                    "size": 5787666
+                }
+            ]
+        },
+        {
+            "build_number": 1131,
+            "version": "b03b5f7",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1131/artifact/build/libs/ViaVersion-5.3.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.3.3-SNAPSHOT.jar",
+                    "hash": "18ae63d398fc10104ae7a93f21750291",
+                    "size": 5790750
+                }
+            ]
+        },
+        {
+            "build_number": 1132,
+            "version": "812694d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1132/artifact/build/libs/ViaVersion-5.3.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.3.3-SNAPSHOT.jar",
+                    "hash": "3d55f9fbf9fc0f8c14ec18e7deedb9de",
+                    "size": 5790909
+                }
+            ]
+        },
+        {
+            "build_number": 1133,
+            "version": "575c5b9",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1133/artifact/build/libs/ViaVersion-5.3.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.3.3-SNAPSHOT.jar",
+                    "hash": "4d7366b45f8c605687950726fd79ff5d",
+                    "size": 5790908
+                }
+            ]
+        },
+        {
+            "build_number": 1134,
+            "version": "ebb24c7",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1134/artifact/build/libs/ViaVersion-5.3.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.3.3-SNAPSHOT.jar",
+                    "hash": "0f2346d0f4a2e8854f59bb755eea09ad",
+                    "size": 5791108
+                }
+            ]
+        },
+        {
+            "build_number": 1135,
+            "version": "c30e0f4",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1135/artifact/build/libs/ViaVersion-5.3.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.3.3-SNAPSHOT.jar",
+                    "hash": "5ce1a7a2736bf4a09551fdd50c261de1",
+                    "size": 5791444
+                }
+            ]
+        },
+        {
+            "build_number": 1136,
+            "version": "eb2d603",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1136/artifact/build/libs/ViaVersion-5.3.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.3.3-SNAPSHOT.jar",
+                    "hash": "9e5896a4b097e176e5d119e8183a18eb",
+                    "size": 5791496
+                }
+            ]
+        },
+        {
+            "build_number": 1137,
+            "version": "cc435b2",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1137/artifact/build/libs/ViaVersion-5.3.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.3.3-SNAPSHOT.jar",
+                    "hash": "1e65c787d614b1b4d1a73d7b3314c7dc",
+                    "size": 5791499
+                }
+            ]
+        },
+        {
+            "build_number": 1138,
+            "version": "f16f190",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1138/artifact/build/libs/ViaVersion-5.3.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.3.3-SNAPSHOT.jar",
+                    "hash": "eb5b4ea09b298258a163cd8865995148",
+                    "size": 5791046
+                }
+            ]
+        },
+        {
+            "build_number": 1139,
+            "version": "2626773",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1139/artifact/build/libs/ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "hash": "26d11b56453635166be07bcdf6f8aa2b",
+                    "size": 5790885
+                }
+            ]
+        },
+        {
+            "build_number": 1140,
+            "version": "f88dae1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1140/artifact/build/libs/ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "hash": "fd0f220b97633d6a623510f4a06a2226",
+                    "size": 5790885
+                }
+            ]
+        },
+        {
+            "build_number": 1141,
+            "version": "1a60c52",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1141/artifact/build/libs/ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "hash": "6a6b5c8cc5a59d11c05858e72c0ea78f",
+                    "size": 5790552
+                }
+            ]
+        },
+        {
+            "build_number": 1142,
+            "version": "5.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1142/artifact/build/libs/ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "hash": "8cb52bbc905578cde011402def9a9136",
+                    "size": 5790552
+                }
+            ]
+        },
+        {
+            "build_number": 1143,
+            "version": "5.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1143/artifact/build/libs/ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "hash": "052926c211c11f6a7b3c6fa736ab1b2f",
+                    "size": 5791421
+                }
+            ]
+        },
+        {
+            "build_number": 1144,
+            "version": "ab3927d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1144/artifact/build/libs/ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "hash": "9dd4e7af16c86cdf7f9578634eb534d9",
+                    "size": 5521456
+                }
+            ]
+        },
+        {
+            "build_number": 1145,
+            "version": "d9609e6",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1145/artifact/build/libs/ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "hash": "dd9a7f750e39b24f97f845ff8d9b53d7",
+                    "size": 5521512
+                }
+            ]
+        },
+        {
+            "build_number": 1146,
+            "version": "4d39c00",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1146/artifact/build/libs/ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "hash": "c22e299452d6b6feeb0ab7133e2d80cb",
+                    "size": 5522099
+                }
+            ]
+        },
+        {
+            "build_number": 1147,
+            "version": "8eb005e",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1147/artifact/build/libs/ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "hash": "71d9d4257b8d3c9b08797ccc97a23530",
+                    "size": 5526112
+                }
+            ]
+        },
+        {
+            "build_number": 1148,
+            "version": "12e2016",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1148/artifact/build/libs/ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "hash": "dd566ed0759dc6c888571ba3d7894097",
+                    "size": 5530692
+                }
+            ]
+        },
+        {
+            "build_number": 1149,
+            "version": "77a6ae3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1149/artifact/build/libs/ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "hash": "0f6f32a2f9a09d072fd646656dceb783",
+                    "size": 5530742
+                }
+            ]
+        },
+        {
+            "build_number": 1150,
+            "version": "3951cff",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1150/artifact/build/libs/ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "hash": "35950213a6ca9488d718fa2876e8c4cc",
+                    "size": 5530864
+                }
+            ]
+        },
+        {
+            "build_number": 1151,
+            "version": "5.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1151/artifact/build/libs/ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "hash": "3ea8ba31d0917d1c3ac01863ed80d2c0",
+                    "size": 5530864
+                }
+            ]
+        },
+        {
+            "build_number": 1152,
+            "version": "5.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1152/artifact/build/libs/ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "hash": "5152dbbfeb0c617b1c5c70e058927d25",
+                    "size": 5530864
+                }
+            ]
+        },
+        {
+            "build_number": 1153,
+            "version": "5.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1153/artifact/build/libs/ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "hash": "05d9959b845c7b519e5e6690a9da592e",
+                    "size": 5531319
+                }
+            ]
+        },
+        {
+            "build_number": 1154,
+            "version": "5.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1154/artifact/build/libs/ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "hash": "65b3712bd294a15d5d0de9aafd82ac9f",
+                    "size": 5531506
+                }
+            ]
+        },
+        {
+            "build_number": 1155,
+            "version": "b981223",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1155/artifact/build/libs/ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "hash": "d1edac9d6f8989d60ec82ee6feb9d733",
+                    "size": 5531505
+                }
+            ]
+        },
+        {
+            "build_number": 1156,
+            "version": "51c3085",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1156/artifact/build/libs/ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "hash": "56bf495f301754674c780e796aa5a91b",
+                    "size": 5532937
+                }
+            ]
+        },
+        {
+            "build_number": 1157,
+            "version": "5.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1157/artifact/build/libs/ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "hash": "b925c424e2811a3564bc0e61f58fbac4",
+                    "size": 5533147
+                }
+            ]
+        },
+        {
+            "build_number": 1158,
+            "version": "930bf67",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1158/artifact/build/libs/ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "hash": "c5e5f87911d0ceb338b3dca2f922eb8d",
+                    "size": 5539707
+                }
+            ]
+        },
+        {
+            "build_number": 1159,
+            "version": "5.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1159/artifact/build/libs/ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "hash": "b56d867cbf751532f6b2fcbfed94669e",
+                    "size": 5539707
+                }
+            ]
+        },
+        {
+            "build_number": 1160,
+            "version": "04d647b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1160/artifact/build/libs/ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "hash": "621076cf3865c4e087191da96f05aebf",
+                    "size": 5542627
+                }
+            ]
+        },
+        {
+            "build_number": 1161,
+            "version": "814190c",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1161/artifact/build/libs/ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "hash": "f45fd526e511d775a17924a1421c7c31",
+                    "size": 5543715
+                }
+            ]
+        },
+        {
+            "build_number": 1162,
+            "version": "60c6765",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1162/artifact/build/libs/ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.0-SNAPSHOT.jar",
+                    "hash": "184b27951413e80c8013a0a06d2305c6",
+                    "size": 5543973
+                }
+            ]
+        },
+        {
+            "build_number": 1163,
+            "version": "5.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1163/artifact/build/libs/ViaVersion-5.4.0.jar",
+                    "file_name": "ViaVersion-5.4.0.jar",
+                    "hash": "24a0fe63af39251dfe72d92a09f7fc8c",
+                    "size": 5592147
+                }
+            ]
+        },
+        {
+            "build_number": 1164,
+            "version": "f594a94",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1164/artifact/build/libs/ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "hash": "ff151dc166b73f2097060a8560b2099e",
+                    "size": 5592341
+                }
+            ]
+        },
+        {
+            "build_number": 1165,
+            "version": "937a2a2",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1165/artifact/build/libs/ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "hash": "b71ceaf4146a7f5460193d9ce1b6f534",
+                    "size": 5593108
+                }
+            ]
+        },
+        {
+            "build_number": 1166,
+            "version": "66eead2",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1166/artifact/build/libs/ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "hash": "6b97e4b80c392182a65f1e8d1496cf44",
+                    "size": 5594478
+                }
+            ]
+        },
+        {
+            "build_number": 1167,
+            "version": "e1837dc",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1167/artifact/build/libs/ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "hash": "52f7e155f642122c16766a8d55e4dbb2",
+                    "size": 5594963
+                }
+            ]
+        },
+        {
+            "build_number": 1168,
+            "version": "5.4.1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1168/artifact/build/libs/ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "hash": "6beaf1efa2f93692265ab0b0414f6d35",
+                    "size": 5594963
+                }
+            ]
+        },
+        {
+            "build_number": 1169,
+            "version": "fe9ca49",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1169/artifact/build/libs/ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "hash": "292d86f72759f69381d3fa8d16e96b7b",
+                    "size": 5628374
+                }
+            ]
+        },
+        {
+            "build_number": 1170,
+            "version": "d22b00e",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1170/artifact/build/libs/ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "hash": "d27a24babeedea12d93142eb6c5a7362",
+                    "size": 5625698
+                }
+            ]
+        },
+        {
+            "build_number": 1171,
+            "version": "6716bee",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1171/artifact/build/libs/ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "hash": "3a862cb6305e1cb881b40cbd9d6989fd",
+                    "size": 5625497
+                }
+            ]
+        },
+        {
+            "build_number": 1172,
+            "version": "f612adb",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1172/artifact/build/libs/ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "hash": "f38657e59d5420c2bbbd2a8052f06d3c",
+                    "size": 5625839
+                }
+            ]
+        },
+        {
+            "build_number": 1173,
+            "version": "1d5070a",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1173/artifact/build/libs/ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "hash": "2e577aa59cdedc97b74f3e8736e6b6de",
+                    "size": 5627079
+                }
+            ]
+        },
+        {
+            "build_number": 1174,
+            "version": "a1cb4d3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1174/artifact/build/libs/ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "hash": "d43fa75271bcc447ea155e0fca0b31af",
+                    "size": 5628582
+                }
+            ]
+        },
+        {
+            "build_number": 1175,
+            "version": "17d94a1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1175/artifact/build/libs/ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "hash": "8d7299a9ac73597ec796d0348c3c4f86",
+                    "size": 5628550
+                }
+            ]
+        },
+        {
+            "build_number": 1176,
+            "version": "9409c7d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1176/artifact/build/libs/ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "hash": "ce2cef56613cd0798002eaac9fc67daa",
+                    "size": 5635135
+                }
+            ]
+        },
+        {
+            "build_number": 1177,
+            "version": "97b411a",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1177/artifact/build/libs/ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "hash": "3dee257434700180d245b885e29a2f79",
+                    "size": 5636994
+                }
+            ]
+        },
+        {
+            "build_number": 1178,
+            "version": "5.4.1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1178/artifact/build/libs/ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "hash": "96fd0ac7d95485be213ee36530af57ab",
+                    "size": 5637139
+                }
+            ]
+        },
+        {
+            "build_number": 1179,
+            "version": "12c773e",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1179/artifact/build/libs/ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.1-SNAPSHOT.jar",
+                    "hash": "eb4b6dad0d258f5506eed6271476a7f4",
+                    "size": 5645253
+                }
+            ]
+        },
+        {
+            "build_number": 1180,
+            "version": "5.4.1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1180/artifact/build/libs/ViaVersion-5.4.1.jar",
+                    "file_name": "ViaVersion-5.4.1.jar",
+                    "hash": "5c6bf33c6681fb5426ecb1cb48cb4a7b",
+                    "size": 5655488
+                }
+            ]
+        },
+        {
+            "build_number": 1181,
+            "version": "06990ec",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1181/artifact/build/libs/ViaVersion-5.4.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.2-SNAPSHOT.jar",
+                    "hash": "ee9eae06c71f35f61d5d5338b8ba409e",
+                    "size": 5657091
+                }
+            ]
+        },
+        {
+            "build_number": 1182,
+            "version": "dfbe57e",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1182/artifact/build/libs/ViaVersion-5.4.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.2-SNAPSHOT.jar",
+                    "hash": "67ededc8d28584de0532844d9b9e7019",
+                    "size": 5657249
+                }
+            ]
+        },
+        {
+            "build_number": 1183,
+            "version": "b162dbd",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1183/artifact/build/libs/ViaVersion-5.4.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.2-SNAPSHOT.jar",
+                    "hash": "825a9d80a1e3de1ef33e93cee842fac2",
+                    "size": 5657265
+                }
+            ]
+        },
+        {
+            "build_number": 1184,
+            "version": "c16432d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1184/artifact/build/libs/ViaVersion-5.4.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.2-SNAPSHOT.jar",
+                    "hash": "96edf54a0bb54696b44fab62a6578539",
+                    "size": 5657655
+                }
+            ]
+        },
+        {
+            "build_number": 1185,
+            "version": "7f06b03",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1185/artifact/build/libs/ViaVersion-5.4.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.2-SNAPSHOT.jar",
+                    "hash": "29e3de5cb5ab730a485e9ba82dc82d79",
+                    "size": 5657108
+                }
+            ]
+        },
+        {
+            "build_number": 1186,
+            "version": "eb51306",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1186/artifact/build/libs/ViaVersion-5.4.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.2-SNAPSHOT.jar",
+                    "hash": "d4e52fcc22b40beb0d1e193008bcd03e",
+                    "size": 5657610
+                }
+            ]
+        },
+        {
+            "build_number": 1187,
+            "version": "ff03892",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1187/artifact/build/libs/ViaVersion-5.4.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.2-SNAPSHOT.jar",
+                    "hash": "de7cb64f1bdad8cde19227679b595e5f",
+                    "size": 5657597
+                }
+            ]
+        },
+        {
+            "build_number": 1188,
+            "version": "bb293b3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1188/artifact/build/libs/ViaVersion-5.4.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.2-SNAPSHOT.jar",
+                    "hash": "df1586c8c2e801ca3ebc5229a57106af",
+                    "size": 5657974
+                }
+            ]
+        },
+        {
+            "build_number": 1189,
+            "version": "fd5dadb",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1189/artifact/build/libs/ViaVersion-5.4.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.2-SNAPSHOT.jar",
+                    "hash": "6843e5dfc8dd4714e73edaa6b42a4081",
+                    "size": 5657967
+                }
+            ]
+        },
+        {
+            "build_number": 1190,
+            "version": "3dbd81d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1190/artifact/build/libs/ViaVersion-5.4.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.2-SNAPSHOT.jar",
+                    "hash": "ef9cd11320218d4afa296580114650e1",
+                    "size": 5657970
+                }
+            ]
+        },
+        {
+            "build_number": 1191,
+            "version": "77d11fc",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1191/artifact/build/libs/ViaVersion-5.4.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.2-SNAPSHOT.jar",
+                    "hash": "d41abf570d5d7f95b4c8a59cc47bf823",
+                    "size": 5658374
+                }
+            ]
+        },
+        {
+            "build_number": 1192,
+            "version": "",
+            "artifacts": []
+        },
+        {
+            "build_number": 1193,
+            "version": "",
+            "artifacts": []
+        },
+        {
+            "build_number": 1194,
+            "version": "5.4.2",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1194/artifact/build/libs/ViaVersion-5.4.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.4.2-SNAPSHOT.jar",
+                    "hash": "bf65ad1ad314d60da26b5d6ddb154aa4",
+                    "size": 5658453
+                }
+            ]
+        },
+        {
+            "build_number": 1195,
+            "version": "5.4.2",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1195/artifact/build/libs/ViaVersion-5.4.2.jar",
+                    "file_name": "ViaVersion-5.4.2.jar",
+                    "hash": "e5061f0567ca8b6a39b84707f9fcf838",
+                    "size": 5659700
+                }
+            ]
+        },
+        {
+            "build_number": 1196,
+            "version": "0196d9c",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1196/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "fe9a4e00277c15da4a4be5ae4ba37acf",
+                    "size": 5659777
+                }
+            ]
+        },
+        {
+            "build_number": 1197,
+            "version": "4070ea9",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1197/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "3285edcf7aaf909a8304f8efb1d4fc31",
+                    "size": 5671352
+                }
+            ]
+        },
+        {
+            "build_number": 1198,
+            "version": "bb93ac0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1198/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "776c3354d6b1eaa3203e89e58424089e",
+                    "size": 5671357
+                }
+            ]
+        },
+        {
+            "build_number": 1199,
+            "version": "992ad7f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1199/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "eee13150d260ead05fa3aa5efc75fcb0",
+                    "size": 5671503
+                }
+            ]
+        },
+        {
+            "build_number": 1200,
+            "version": "5a9f040",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1200/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "2675c367665f6d09ca503f004b805a5a",
+                    "size": 5671512
+                }
+            ]
+        },
+        {
+            "build_number": 1201,
+            "version": "5.5.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1201/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "3b3eca06a6c575c163866fc75ebe3c08",
+                    "size": 5671512
+                }
+            ]
+        },
+        {
+            "build_number": 1202,
+            "version": "925e7b4",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1202/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "dbf7c5908df5b31e235f5c1eacb5cae9",
+                    "size": 5671843
+                }
+            ]
+        },
+        {
+            "build_number": 1203,
+            "version": "219e163",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1203/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "e4418eef9f3741010283f3b10e99b6ca",
+                    "size": 5671579
+                }
+            ]
+        },
+        {
+            "build_number": 1204,
+            "version": "5.5.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1204/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "d2801243eaed5e08d9071abaa0d40a11",
+                    "size": 5671579
+                }
+            ]
+        },
+        {
+            "build_number": 1205,
+            "version": "9dd6106",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1205/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "a707c9698ea881e66c4ebd82505d493f",
+                    "size": 5671563
+                }
+            ]
+        },
+        {
+            "build_number": 1206,
+            "version": "d686a9d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1206/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "bf0528a1ae638c1f8ab690b91a592c97",
+                    "size": 5671597
+                }
+            ]
+        },
+        {
+            "build_number": 1207,
+            "version": "bc9c979",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1207/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "724155f68fbe2313b55ed04975bc1b38",
+                    "size": 5671532
+                }
+            ]
+        },
+        {
+            "build_number": 1208,
+            "version": "f8d7c5c",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1208/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "4d3862bfa5def87636c152008d23d132",
+                    "size": 5726847
+                }
+            ]
+        },
+        {
+            "build_number": 1209,
+            "version": "6096ce4",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1209/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "e6bef8bd71d083cd64d803a7488e49dc",
+                    "size": 5727313
+                }
+            ]
+        },
+        {
+            "build_number": 1210,
+            "version": "31583fc",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1210/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "295ad652e33be2048209e6a6a45a867a",
+                    "size": 5727315
+                }
+            ]
+        },
+        {
+            "build_number": 1211,
+            "version": "",
+            "artifacts": []
+        },
+        {
+            "build_number": 1212,
+            "version": "6eb5616",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1212/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "1bef65cca8e97fd5830d51ddaf5ab71d",
+                    "size": 5727738
+                }
+            ]
+        },
+        {
+            "build_number": 1213,
+            "version": "de9cec3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1213/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "1de64312281c3830ba566d61b81557f2",
+                    "size": 5727794
+                }
+            ]
+        },
+        {
+            "build_number": 1214,
+            "version": "5.5.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1214/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "1de64312281c3830ba566d61b81557f2",
+                    "size": 5727794
+                }
+            ]
+        },
+        {
+            "build_number": 1215,
+            "version": "d10b600",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1215/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "497bfabf7748b047bb60c7f04f8e8219",
+                    "size": 5727927
+                }
+            ]
+        },
+        {
+            "build_number": 1216,
+            "version": "cf20c63",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1216/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "aa98bba8ad324f100625a7c49f888fc0",
+                    "size": 5727929
+                }
+            ]
+        },
+        {
+            "build_number": 1217,
+            "version": "152e4e7",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1217/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "6a42ce3c9e2342d2930a65ba0d292fcc",
+                    "size": 5728026
+                }
+            ]
+        },
+        {
+            "build_number": 1218,
+            "version": "0ea5e07",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1218/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "d03e5246fdeaf27cb7100e6d3f548946",
+                    "size": 5728275
+                }
+            ]
+        },
+        {
+            "build_number": 1219,
+            "version": "91b1187",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1219/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "3a06e18a7e28cea1f944fbc2ab04a6b2",
+                    "size": 5727908
+                }
+            ]
+        },
+        {
+            "build_number": 1220,
+            "version": "5c328fb",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1220/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "265e8f1d65cc06fe21422b411468b52b",
+                    "size": 5727908
+                }
+            ]
+        },
+        {
+            "build_number": 1221,
+            "version": "41e0fdc",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1221/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "c6fd373cf60e08bbb486baf6704355d4",
+                    "size": 5728183
+                }
+            ]
+        },
+        {
+            "build_number": 1222,
+            "version": "5.5.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1222/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "c6fd373cf60e08bbb486baf6704355d4",
+                    "size": 5728183
+                }
+            ]
+        },
+        {
+            "build_number": 1223,
+            "version": "85baefc",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1223/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "ebf9a4e5885af72fed24d0d17b97e5c3",
+                    "size": 5728443
+                }
+            ]
+        },
+        {
+            "build_number": 1224,
+            "version": "dc2b2f1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1224/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "d9dde921eb717f10090f606062170db5",
+                    "size": 5728446
+                }
+            ]
+        },
+        {
+            "build_number": 1225,
+            "version": "0ea7271",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1225/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "d98b81137c6f42131dfc870ebdc8340a",
+                    "size": 5764510
+                }
+            ]
+        },
+        {
+            "build_number": 1226,
+            "version": "16ba011",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1226/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "86f6c18b4b1af6adb765ffcfa47bf8de",
+                    "size": 5764897
+                }
+            ]
+        },
+        {
+            "build_number": 1227,
+            "version": "695534e",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1227/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "bf7b6d58fcf12c16be93de74c11129fa",
+                    "size": 5765806
+                }
+            ]
+        },
+        {
+            "build_number": 1228,
+            "version": "5a30399",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1228/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "86f9f3865c9b4cd3a9574cdce1f56370",
+                    "size": 5765849
+                }
+            ]
+        },
+        {
+            "build_number": 1229,
+            "version": "3ba5186",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1229/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "4d48393d4799a68b8a391fdc287d473f",
+                    "size": 5768325
+                }
+            ]
+        },
+        {
+            "build_number": 1230,
+            "version": "b0c45e3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1230/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "c2cc84cca97914f3a2ff80e5e1d9399a",
+                    "size": 5768329
+                }
+            ]
+        },
+        {
+            "build_number": 1231,
+            "version": "cdccae9",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1231/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "c2cc84cca97914f3a2ff80e5e1d9399a",
+                    "size": 5768329
+                }
+            ]
+        },
+        {
+            "build_number": 1232,
+            "version": "5.5.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1232/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "c247ffab0aa0bfde631b96700d57de38",
+                    "size": 5767906
+                }
+            ]
+        },
+        {
+            "build_number": 1233,
+            "version": "52cdebc",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1233/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "5a7fef40482b9337e46632fe71f23b34",
+                    "size": 5767766
+                }
+            ]
+        },
+        {
+            "build_number": 1234,
+            "version": "6143f78",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1234/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "bec3615ca3a8a9cd8312cf1a369b91c8",
+                    "size": 5778990
+                }
+            ]
+        },
+        {
+            "build_number": 1235,
+            "version": "d40d1bd",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1235/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "6848adc8feac2b537ce97d5fb6ad2b48",
+                    "size": 5779191
+                }
+            ]
+        },
+        {
+            "build_number": 1236,
+            "version": "be2534c",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1236/artifact/build/libs/ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.0-SNAPSHOT.jar",
+                    "hash": "fa403187e779b89f22a01040c1364891",
+                    "size": 5787326
+                }
+            ]
+        },
+        {
+            "build_number": 1237,
+            "version": "5.5.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1237/artifact/build/libs/ViaVersion-5.5.0.jar",
+                    "file_name": "ViaVersion-5.5.0.jar",
+                    "hash": "6c1e71efc131a21dbbb91d39373ee099",
+                    "size": 5852715
+                }
+            ]
+        },
+        {
+            "build_number": 1238,
+            "version": "5c57847",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1238/artifact/build/libs/ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "hash": "33ac76d1608504daad2ca65ec59a1c84",
+                    "size": 5852836
+                }
+            ]
+        },
+        {
+            "build_number": 1239,
+            "version": "baf12dd",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1239/artifact/build/libs/ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "hash": "cf71e7281c1b44bb51dbaed98800844f",
+                    "size": 5854073
+                }
+            ]
+        },
+        {
+            "build_number": 1240,
+            "version": "638f4cd",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1240/artifact/build/libs/ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "hash": "d03b1b95d09a0a1c05ce603979df6955",
+                    "size": 5854246
+                }
+            ]
+        },
+        {
+            "build_number": 1241,
+            "version": "5acfa9f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1241/artifact/build/libs/ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "hash": "2f6d46fb1075f3d6a1875d76bbb51fe3",
+                    "size": 5854496
+                }
+            ]
+        },
+        {
+            "build_number": 1242,
+            "version": "b54a87f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1242/artifact/build/libs/ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "hash": "e8b9a8b54b94c81a6bb1149fc435f4e6",
+                    "size": 5840767
+                }
+            ]
+        },
+        {
+            "build_number": 1243,
+            "version": "d4aa5a2",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1243/artifact/build/libs/ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "hash": "6a6b201669890806e882a084b0c7d71b",
+                    "size": 5840683
+                }
+            ]
+        },
+        {
+            "build_number": 1244,
+            "version": "56e1d32",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1244/artifact/build/libs/ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "hash": "5ec99ab065259041e3416dcede0e4fb2",
+                    "size": 5848563
+                }
+            ]
+        },
+        {
+            "build_number": 1245,
+            "version": "fb18f69",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1245/artifact/build/libs/ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "hash": "0ce412ba0f8a85400b98cd9b31c094f9",
+                    "size": 5851087
+                }
+            ]
+        },
+        {
+            "build_number": 1246,
+            "version": "d08cb1b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1246/artifact/build/libs/ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "hash": "48d8a1f394826c01923b42f831024c1e",
+                    "size": 5859097
+                }
+            ]
+        },
+        {
+            "build_number": 1247,
+            "version": "28c18c3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1247/artifact/build/libs/ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "hash": "a34ae67a1c479c0c7dbedf8129b27369",
+                    "size": 5859096
+                }
+            ]
+        },
+        {
+            "build_number": 1248,
+            "version": "1d89bc7",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1248/artifact/build/libs/ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "hash": "24b529bbfdd7b3dc44b8e4abe46e6e42",
+                    "size": 5862228
+                }
+            ]
+        },
+        {
+            "build_number": 1249,
+            "version": "e0b9deb",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1249/artifact/build/libs/ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "hash": "9b9da2a541690fb81e1e21a7ee376d33",
+                    "size": 5865112
+                }
+            ]
+        },
+        {
+            "build_number": 1250,
+            "version": "61c079a",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1250/artifact/build/libs/ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "hash": "bf6b9bad62ffed1f932e8aac0f37ae3f",
+                    "size": 5865121
+                }
+            ]
+        },
+        {
+            "build_number": 1251,
+            "version": "4ca84f6",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1251/artifact/build/libs/ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "hash": "ccfe6e6053d19a224cbd8bbf88c868bf",
+                    "size": 5868902
+                }
+            ]
+        },
+        {
+            "build_number": 1252,
+            "version": "bea6df1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1252/artifact/build/libs/ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "hash": "11d32d0bd527cbbe221122fc464ed893",
+                    "size": 5869062
+                }
+            ]
+        },
+        {
+            "build_number": 1253,
+            "version": "d49272a",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1253/artifact/build/libs/ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "hash": "4948e3fe0f45f15a1a81204800cd0b36",
+                    "size": 5870223
+                }
+            ]
+        },
+        {
+            "build_number": 1254,
+            "version": "ff61e1d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1254/artifact/build/libs/ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "hash": "040f0454fc385faf5aa6f6c882c050fd",
+                    "size": 5880231
+                }
+            ]
+        },
+        {
+            "build_number": 1255,
+            "version": "f175a90",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1255/artifact/build/libs/ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.1-SNAPSHOT.jar",
+                    "hash": "c20b0c27fb6a346b4421b96036bb1709",
+                    "size": 5879445
+                }
+            ]
+        },
+        {
+            "build_number": 1256,
+            "version": "5.5.1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1256/artifact/build/libs/ViaVersion-5.5.1.jar",
+                    "file_name": "ViaVersion-5.5.1.jar",
+                    "hash": "a6b429e8eafc0c8da55895c274829c6f",
+                    "size": 5879385
+                }
+            ]
+        },
+        {
+            "build_number": 1257,
+            "version": "",
+            "artifacts": []
+        },
+        {
+            "build_number": 1258,
+            "version": "7b097b3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1258/artifact/build/libs/ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "hash": "1bd1d336573a456d9834cf70f4ac1e7c",
+                    "size": 5883033
+                }
+            ]
+        },
+        {
+            "build_number": 1259,
+            "version": "1c06687",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1259/artifact/build/libs/ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "hash": "40f2d058051fb6ef8c1e56668cbaaa24",
+                    "size": 5883103
+                }
+            ]
+        },
+        {
+            "build_number": 1260,
+            "version": "131660d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1260/artifact/build/libs/ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "hash": "7c59d000e686224927fd108a6f72b607",
+                    "size": 5883313
+                }
+            ]
+        },
+        {
+            "build_number": 1261,
+            "version": "09898c8",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1261/artifact/build/libs/ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "hash": "8f44ba27e25c00eba98d4407cb831830",
+                    "size": 5885827
+                }
+            ]
+        },
+        {
+            "build_number": 1262,
+            "version": "d45f2cd",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1262/artifact/build/libs/ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "hash": "fef1a2a365d2e2cd2484f821c94e5ad4",
+                    "size": 5891293
+                }
+            ]
+        },
+        {
+            "build_number": 1263,
+            "version": "74d60c2",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1263/artifact/build/libs/ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "hash": "b4c8309a5c471ee5e04edaaca052a7c7",
+                    "size": 5894068
+                }
+            ]
+        },
+        {
+            "build_number": 1264,
+            "version": "081fc0d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1264/artifact/build/libs/ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "hash": "dd96d01591f622df29e3d00e7775ffb6",
+                    "size": 5894061
+                }
+            ]
+        },
+        {
+            "build_number": 1265,
+            "version": "5689389",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1265/artifact/build/libs/ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "hash": "705aa51c7ceed82ff98ea9a293a37252",
+                    "size": 5895287
+                }
+            ]
+        },
+        {
+            "build_number": 1266,
+            "version": "cb3dd89",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1266/artifact/build/libs/ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "hash": "d6f0492ad1340a95589c8a01680d28bc",
+                    "size": 5903749
+                }
+            ]
+        },
+        {
+            "build_number": 1267,
+            "version": "9a686ee",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1267/artifact/build/libs/ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "hash": "a23e79655e6afa32225747ea7f647821",
+                    "size": 5903748
+                }
+            ]
+        },
+        {
+            "build_number": 1268,
+            "version": "fb84305",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1268/artifact/build/libs/ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "hash": "6f0595a70bffd7f315b188f109d4cec7",
+                    "size": 5903946
+                }
+            ]
+        },
+        {
+            "build_number": 1269,
+            "version": "b46f771",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1269/artifact/build/libs/ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "hash": "92d77cfd725a9ab0636d3467f2a82c6a",
+                    "size": 5903904
+                }
+            ]
+        },
+        {
+            "build_number": 1270,
+            "version": "aea0c6c",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1270/artifact/build/libs/ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "hash": "e2c0d1727243580641b2280f9412dae8",
+                    "size": 5904633
+                }
+            ]
+        },
+        {
+            "build_number": 1271,
+            "version": "4350c7f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1271/artifact/build/libs/ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "hash": "5d1497d7c65d8389dc6224cd735fc3ea",
+                    "size": 5904634
+                }
+            ]
+        },
+        {
+            "build_number": 1272,
+            "version": "3e6d172",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1272/artifact/build/libs/ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "hash": "2f84b53a669c8f3cfa358363ca76e72c",
+                    "size": 5904634
+                }
+            ]
+        },
+        {
+            "build_number": 1273,
+            "version": "d232242",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1273/artifact/build/libs/ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.5.2-SNAPSHOT.jar",
+                    "hash": "17d8cae289b6b86f654f2edbfbf949fe",
+                    "size": 5904635
+                }
+            ]
+        },
+        {
+            "build_number": 1274,
+            "version": "5.6.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1274/artifact/build/libs/ViaVersion-5.6.0.jar",
+                    "file_name": "ViaVersion-5.6.0.jar",
+                    "hash": "10ed697e16a7ff2cb72d4ed3a47a481a",
+                    "size": 5969649
+                }
+            ]
+        },
+        {
+            "build_number": 1275,
+            "version": "5bf0e9b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1275/artifact/build/libs/ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "hash": "fb85d09d6acadb3813977c06fd0fef22",
+                    "size": 5969968
+                }
+            ]
+        },
+        {
+            "build_number": 1276,
+            "version": "2adfee3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1276/artifact/build/libs/ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "hash": "9717601807119e0052c72b9008fd2bfc",
+                    "size": 5970020
+                }
+            ]
+        },
+        {
+            "build_number": 1277,
+            "version": "1be574b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1277/artifact/build/libs/ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "hash": "f504ef3121a3831324c15189572fb6de",
+                    "size": 5970369
+                }
+            ]
+        },
+        {
+            "build_number": 1278,
+            "version": "f95ec49",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1278/artifact/build/libs/ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "hash": "53f27aeb408aecbdaf6ffbd96b2c80c7",
+                    "size": 5970386
+                }
+            ]
+        },
+        {
+            "build_number": 1279,
+            "version": "7657a59",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1279/artifact/build/libs/ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "hash": "0f9114408f7c40b18472bc956472f384",
+                    "size": 5970626
+                }
+            ]
+        },
+        {
+            "build_number": 1280,
+            "version": "c267a75",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1280/artifact/build/libs/ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "hash": "b2efa1dfccc90f87c30000f580020a72",
+                    "size": 5970648
+                }
+            ]
+        },
+        {
+            "build_number": 1281,
+            "version": "4f06afc",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1281/artifact/build/libs/ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "hash": "83e496f90e48ca0ca4fdbc6b644e4078",
+                    "size": 5970994
+                }
+            ]
+        },
+        {
+            "build_number": 1282,
+            "version": "5f3dc1b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1282/artifact/build/libs/ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "hash": "4d72d4a15f760ded9d4edcb88e0ac5a0",
+                    "size": 5970994
+                }
+            ]
+        },
+        {
+            "build_number": 1283,
+            "version": "57a42e1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1283/artifact/build/libs/ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "hash": "2b3a6e668830f8450eda9328936b6324",
+                    "size": 5971374
+                }
+            ]
+        },
+        {
+            "build_number": 1284,
+            "version": "7055094",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1284/artifact/build/libs/ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "hash": "18a0727bf18f0f0b59dda69fc2435d4e",
+                    "size": 5971728
+                }
+            ]
+        },
+        {
+            "build_number": 1285,
+            "version": "55ed566",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1285/artifact/build/libs/ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "hash": "d9f81745fb99ef6819a0ee161a93e771",
+                    "size": 5971695
+                }
+            ]
+        },
+        {
+            "build_number": 1286,
+            "version": "f6e036d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1286/artifact/build/libs/ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "hash": "afafa2c08a2e38db19a24a315aa14421",
+                    "size": 5972307
+                }
+            ]
+        },
+        {
+            "build_number": 1287,
+            "version": "85f868c",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1287/artifact/build/libs/ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "hash": "f9cb9f8aa332ad6f861262522782cdbd",
+                    "size": 5973346
+                }
+            ]
+        },
+        {
+            "build_number": 1288,
+            "version": "ea6808b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1288/artifact/build/libs/ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "hash": "1eb3ed1ce44f307c1f77115c89ae3ca7",
+                    "size": 5973628
+                }
+            ]
+        },
+        {
+            "build_number": 1289,
+            "version": "3cbfbd3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1289/artifact/build/libs/ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "hash": "56afab8b602a161b97eb79dcc462cecb",
+                    "size": 5973929
+                }
+            ]
+        },
+        {
+            "build_number": 1290,
+            "version": "c2a8400",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1290/artifact/build/libs/ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.6.1-SNAPSHOT.jar",
+                    "hash": "0858d66f6d58064a2409aa69d3608cfb",
+                    "size": 5974155
+                }
+            ]
+        },
+        {
+            "build_number": 1291,
+            "version": "9b19bfc",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1291/artifact/build/libs/ViaVersion-5.7.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.0-SNAPSHOT.jar",
+                    "hash": "e931372fd045a7866482aaaeda13c9c8",
+                    "size": 5974691
+                }
+            ]
+        },
+        {
+            "build_number": 1292,
+            "version": "f45d2f8",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1292/artifact/build/libs/ViaVersion-5.7.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.0-SNAPSHOT.jar",
+                    "hash": "1db7fb13c3456b86021853f8c6cd3e1d",
+                    "size": 5974920
+                }
+            ]
+        },
+        {
+            "build_number": 1293,
+            "version": "1f40811",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1293/artifact/build/libs/ViaVersion-5.7.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.0-SNAPSHOT.jar",
+                    "hash": "a10e6fd345d289023cf70b0c9ae58015",
+                    "size": 5974928
+                }
+            ]
+        },
+        {
+            "build_number": 1294,
+            "version": "212cca1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1294/artifact/build/libs/ViaVersion-5.7.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.0-SNAPSHOT.jar",
+                    "hash": "c49aace0c929ed2a8c117c9a94321b98",
+                    "size": 5974972
+                }
+            ]
+        },
+        {
+            "build_number": 1295,
+            "version": "5.7.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1295/artifact/build/libs/ViaVersion-5.7.0.jar",
+                    "file_name": "ViaVersion-5.7.0.jar",
+                    "hash": "418215e3df6520095cdd665e1ad9779b",
+                    "size": 5974912
+                }
+            ]
+        },
+        {
+            "build_number": 1296,
+            "version": "755a8aa",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1296/artifact/build/libs/ViaVersion-5.7.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.1-SNAPSHOT.jar",
+                    "hash": "5bb060dc3e0984d2eb7caef486ccb372",
+                    "size": 5975121
+                }
+            ]
+        },
+        {
+            "build_number": 1297,
+            "version": "44f6b6c",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1297/artifact/build/libs/ViaVersion-5.7.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.1-SNAPSHOT.jar",
+                    "hash": "af697cc774af29884d2d6c09266f3eeb",
+                    "size": 5975126
+                }
+            ]
+        },
+        {
+            "build_number": 1298,
+            "version": "cff9a87",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1298/artifact/build/libs/ViaVersion-5.7.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.1-SNAPSHOT.jar",
+                    "hash": "038be9f678bc54040f40a7d3a46343bb",
+                    "size": 5975075
+                }
+            ]
+        },
+        {
+            "build_number": 1299,
+            "version": "bfaf7a5",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1299/artifact/build/libs/ViaVersion-5.7.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.1-SNAPSHOT.jar",
+                    "hash": "4e0d656332a444bef9e3cb70f28f48f9",
+                    "size": 5978557
+                }
+            ]
+        },
+        {
+            "build_number": 1300,
+            "version": "32551f0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1300/artifact/build/libs/ViaVersion-5.7.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.1-SNAPSHOT.jar",
+                    "hash": "6e6b2c4790287880b1a09fdc6414d499",
+                    "size": 5978878
+                }
+            ]
+        },
+        {
+            "build_number": 1301,
+            "version": "509edfd",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1301/artifact/build/libs/ViaVersion-5.7.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.1-SNAPSHOT.jar",
+                    "hash": "4e60a7d2034441ed05709b37315a1372",
+                    "size": 5978876
+                }
+            ]
+        },
+        {
+            "build_number": 1302,
+            "version": "16a2a3a",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1302/artifact/build/libs/ViaVersion-5.7.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.1-SNAPSHOT.jar",
+                    "hash": "49c6f33d15633fee869d4aedea14ac47",
+                    "size": 5979857
+                }
+            ]
+        },
+        {
+            "build_number": 1303,
+            "version": "64c557a",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1303/artifact/build/libs/ViaVersion-5.7.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.1-SNAPSHOT.jar",
+                    "hash": "095d9c9d53c330fea954eba0e6d69c21",
+                    "size": 5987521
+                }
+            ]
+        },
+        {
+            "build_number": 1304,
+            "version": "dcfeda1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1304/artifact/build/libs/ViaVersion-5.7.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.1-SNAPSHOT.jar",
+                    "hash": "ec2a6a3a97d4efd049c232289144f04a",
+                    "size": 5989645
+                }
+            ]
+        },
+        {
+            "build_number": 1305,
+            "version": "4e83c36",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1305/artifact/build/libs/ViaVersion-5.7.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.1-SNAPSHOT.jar",
+                    "hash": "0c536a8b5131235a1fd08762da3cbc86",
+                    "size": 5989760
+                }
+            ]
+        },
+        {
+            "build_number": 1306,
+            "version": "80b8393",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1306/artifact/build/libs/ViaVersion-5.7.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.1-SNAPSHOT.jar",
+                    "hash": "1cefb6dc16f5f6439cfe3b4b1af769b2",
+                    "size": 5991218
+                }
+            ]
+        },
+        {
+            "build_number": 1307,
+            "version": "6b80f9b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1307/artifact/build/libs/ViaVersion-5.7.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.1-SNAPSHOT.jar",
+                    "hash": "96058857a81c6d17541f7355cbc6a298",
+                    "size": 5991302
+                }
+            ]
+        },
+        {
+            "build_number": 1308,
+            "version": "5.7.1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1308/artifact/build/libs/ViaVersion-5.7.1.jar",
+                    "file_name": "ViaVersion-5.7.1.jar",
+                    "hash": "850dcaafc233dc8709519a594f39b0cb",
+                    "size": 5991241
+                }
+            ]
+        },
+        {
+            "build_number": 1309,
+            "version": "a734a4a",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1309/artifact/build/libs/ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "hash": "c943aa9097fb859943fb6d51aa53599d",
+                    "size": 5991341
+                }
+            ]
+        },
+        {
+            "build_number": 1310,
+            "version": "1fa3f15",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1310/artifact/build/libs/ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "hash": "b3e427ac4eb4de3ea8b30d46c6e82bdf",
+                    "size": 5991611
+                }
+            ]
+        },
+        {
+            "build_number": 1311,
+            "version": "3f0f973",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1311/artifact/build/libs/ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "hash": "749c667cb08c6a9a8c7e62c4a95b8873",
+                    "size": 5991620
+                }
+            ]
+        },
+        {
+            "build_number": 1312,
+            "version": "b0d9b74",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1312/artifact/build/libs/ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "hash": "014bac6660f87e4a5938ad0c563910c7",
+                    "size": 5991917
+                }
+            ]
+        },
+        {
+            "build_number": 1313,
+            "version": "fe5732b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1313/artifact/build/libs/ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "hash": "ac06d63fc5107ddc6d0f320ebfc2d524",
+                    "size": 5991917
+                }
+            ]
+        },
+        {
+            "build_number": 1314,
+            "version": "4735795",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1314/artifact/build/libs/ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "hash": "9b36cc28921bb47085aba2f2d045c25b",
+                    "size": 5991905
+                }
+            ]
+        },
+        {
+            "build_number": 1315,
+            "version": "265859b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1315/artifact/build/libs/ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "hash": "bae6d2f08ba739f913dbb59707e5ed4c",
+                    "size": 5992948
+                }
+            ]
+        },
+        {
+            "build_number": 1316,
+            "version": "2c30a27",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1316/artifact/build/libs/ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "hash": "31d0389873aad3677a846c9c3edf9769",
+                    "size": 5994616
+                }
+            ]
+        },
+        {
+            "build_number": 1317,
+            "version": "cf64273",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1317/artifact/build/libs/ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "hash": "95e118f95826541ccbd4403a4e42d572",
+                    "size": 5994940
+                }
+            ]
+        },
+        {
+            "build_number": 1318,
+            "version": "13fcce6",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1318/artifact/build/libs/ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "hash": "e6c23dd36aac86ac121d41010a4dc08e",
+                    "size": 5994908
+                }
+            ]
+        },
+        {
+            "build_number": 1319,
+            "version": "8febef0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1319/artifact/build/libs/ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "hash": "0c108371fc0d2e93bc4a2850ff2c65c0",
+                    "size": 5995007
+                }
+            ]
+        },
+        {
+            "build_number": 1320,
+            "version": "aa9a615",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1320/artifact/build/libs/ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "hash": "ce3a1f46c14850c8c50e7912c9063b5c",
+                    "size": 5993674
+                }
+            ]
+        },
+        {
+            "build_number": 1321,
+            "version": "a8637d9",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1321/artifact/build/libs/ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "hash": "f4b82378556aeec0ac2fe6783b61dd30",
+                    "size": 5993771
+                }
+            ]
+        },
+        {
+            "build_number": 1322,
+            "version": "56259c8",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1322/artifact/build/libs/ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "hash": "1f1d11a2cc5f77a9b283927c7e6249ff",
+                    "size": 5993524
+                }
+            ]
+        },
+        {
+            "build_number": 1323,
+            "version": "61fc96e",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1323/artifact/build/libs/ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "hash": "3c9b26c48e6731834301f5bde56a3f98",
+                    "size": 5993590
+                }
+            ]
+        },
+        {
+            "build_number": 1324,
+            "version": "639e8c4",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1324/artifact/build/libs/ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "hash": "3bfddd0d6690293ad1f6eb8c0829c980",
+                    "size": 5993547
+                }
+            ]
+        },
+        {
+            "build_number": 1325,
+            "version": "5.7.2",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1325/artifact/build/libs/ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "hash": "3bfddd0d6690293ad1f6eb8c0829c980",
+                    "size": 5993547
+                }
+            ]
+        },
+        {
+            "build_number": 1326,
+            "version": "b8b13f5",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1326/artifact/build/libs/ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "hash": "2b79add15f2fdf75bfc026264d55c362",
+                    "size": 5993614
+                }
+            ]
+        },
+        {
+            "build_number": 1327,
+            "version": "d061083",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1327/artifact/build/libs/ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "hash": "1c5104b549b37753ea1dd8be7bf993a9",
+                    "size": 5993631
+                }
+            ]
+        },
+        {
+            "build_number": 1328,
+            "version": "0a15565",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1328/artifact/build/libs/ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "hash": "96ac876e2538f1544aade3330a8af799",
+                    "size": 5994525
+                }
+            ]
+        },
+        {
+            "build_number": 1329,
+            "version": "207e085",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1329/artifact/build/libs/ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "hash": "57f8ac938feb147962d8fc19f00d6591",
+                    "size": 5994547
+                }
+            ]
+        },
+        {
+            "build_number": 1330,
+            "version": "f003b6b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1330/artifact/build/libs/ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "hash": "1a58147691c76663fff98468d8e4a84f",
+                    "size": 5995093
+                }
+            ]
+        },
+        {
+            "build_number": 1331,
+            "version": "fe4e407",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1331/artifact/build/libs/ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "hash": "2368db78f1a773c84c5053675a24f70c",
+                    "size": 5995091
+                }
+            ]
+        },
+        {
+            "build_number": 1332,
+            "version": "5b4ed02",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1332/artifact/build/libs/ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "hash": "fd70a1947b13214ce8d0018085cf6799",
+                    "size": 5995166
+                }
+            ]
+        },
+        {
+            "build_number": 1333,
+            "version": "05562c2",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1333/artifact/build/libs/ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.2-SNAPSHOT.jar",
+                    "hash": "8d58a3b005d4fe0d5b2af57311642fd0",
+                    "size": 5995994
+                }
+            ]
+        },
+        {
+            "build_number": 1334,
+            "version": "5.7.2",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1334/artifact/build/libs/ViaVersion-5.7.2.jar",
+                    "file_name": "ViaVersion-5.7.2.jar",
+                    "hash": "d19c1317b7eb5875eabe5dc9d34473d5",
+                    "size": 5995033
+                }
+            ]
+        },
+        {
+            "build_number": 1335,
+            "version": "833f49f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1335/artifact/build/libs/ViaVersion-5.7.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.3-SNAPSHOT.jar",
+                    "hash": "c0a5de22ed4d5351da99307baf1bde5f",
+                    "size": 5995095
+                }
+            ]
+        },
+        {
+            "build_number": 1336,
+            "version": "d8343d2",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1336/artifact/build/libs/ViaVersion-5.7.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.3-SNAPSHOT.jar",
+                    "hash": "1cda4f0935640ab919687072784c0392",
+                    "size": 5995234
+                }
+            ]
+        },
+        {
+            "build_number": 1337,
+            "version": "e639eb7",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1337/artifact/build/libs/ViaVersion-5.7.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.3-SNAPSHOT.jar",
+                    "hash": "69de5ef21930c1d3e623f31e81729238",
+                    "size": 5995571
+                }
+            ]
+        },
+        {
+            "build_number": 1338,
+            "version": "1d35f2e",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1338/artifact/build/libs/ViaVersion-5.7.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.3-SNAPSHOT.jar",
+                    "hash": "9ce2626781d0c3ab9511d740fc5e8333",
+                    "size": 5995556
+                }
+            ]
+        },
+        {
+            "build_number": 1339,
+            "version": "80e90a4",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1339/artifact/build/libs/ViaVersion-5.7.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.3-SNAPSHOT.jar",
+                    "hash": "06f7bacced0ddce36ee8883d56c0b1a3",
+                    "size": 5996477
+                }
+            ]
+        },
+        {
+            "build_number": 1340,
+            "version": "e470ca0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1340/artifact/build/libs/ViaVersion-5.7.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.3-SNAPSHOT.jar",
+                    "hash": "29062b344bca26fafa463b7fdbac029a",
+                    "size": 5996487
+                }
+            ]
+        },
+        {
+            "build_number": 1341,
+            "version": "ca7696c",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1341/artifact/build/libs/ViaVersion-5.7.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.7.3-SNAPSHOT.jar",
+                    "hash": "a1e0fbdc32b4952bc52fc289920504d8",
+                    "size": 5996600
+                }
+            ]
+        },
+        {
+            "build_number": 1342,
+            "version": "5.8.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1342/artifact/build/libs/ViaVersion-5.8.0.jar",
+                    "file_name": "ViaVersion-5.8.0.jar",
+                    "hash": "a1aba006a6e807c712a1869738526b26",
+                    "size": 6081114
+                }
+            ]
+        },
+        {
+            "build_number": 1343,
+            "version": "a6eedfd",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1343/artifact/build/libs/ViaVersion-5.8.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.8.1-SNAPSHOT.jar",
+                    "hash": "7acc9b7b9af7dd199fea17beef6f764b",
+                    "size": 6112874
+                }
+            ]
+        },
+        {
+            "build_number": 1344,
+            "version": "916ef8c",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1344/artifact/build/libs/ViaVersion-5.8.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.8.1-SNAPSHOT.jar",
+                    "hash": "f09d0401cc5f460693dc77faca6b2046",
+                    "size": 6113112
+                }
+            ]
+        },
+        {
+            "build_number": 1345,
+            "version": "d508b6c",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1345/artifact/build/libs/ViaVersion-5.8.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.8.1-SNAPSHOT.jar",
+                    "hash": "483963d7f71a7b5b51fefe963c325a1b",
+                    "size": 6113209
+                }
+            ]
+        },
+        {
+            "build_number": 1346,
+            "version": "26d8190",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1346/artifact/build/libs/ViaVersion-5.8.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.8.1-SNAPSHOT.jar",
+                    "hash": "745e8f980577281e365e7bf8521d16a0",
+                    "size": 6114161
+                }
+            ]
+        },
+        {
+            "build_number": 1347,
+            "version": "e2d3874",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1347/artifact/build/libs/ViaVersion-5.8.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.8.1-SNAPSHOT.jar",
+                    "hash": "39af6876fefe5432a11801bea2b9c212",
+                    "size": 6114211
+                }
+            ]
+        },
+        {
+            "build_number": 1348,
+            "version": "8b115c7",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1348/artifact/build/libs/ViaVersion-5.8.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.8.1-SNAPSHOT.jar",
+                    "hash": "0e568d936a9547d20f74a8a2c8bf3d4e",
+                    "size": 6112902
+                }
+            ]
+        },
+        {
+            "build_number": 1349,
+            "version": "5.8.1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1349/artifact/build/libs/ViaVersion-5.8.1.jar",
+                    "file_name": "ViaVersion-5.8.1.jar",
+                    "hash": "df9e2d39f9fb794c7108d0a7b3a41f47",
+                    "size": 6112845
+                }
+            ]
+        },
+        {
+            "build_number": 1350,
+            "version": "8f8f5e7",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1350/artifact/build/libs/ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "hash": "f02b43a947deff4c89c6a050f9be9a8b",
+                    "size": 6119418
+                }
+            ]
+        },
+        {
+            "build_number": 1351,
+            "version": "ef1b6a1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1351/artifact/build/libs/ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "hash": "37210815df73a5cf86c602110e3c6b86",
+                    "size": 6119419
+                }
+            ]
+        },
+        {
+            "build_number": 1352,
+            "version": "cda7257",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1352/artifact/build/libs/ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "hash": "3d3bd1ad238b5427c78e58609e94abf0",
+                    "size": 6119431
+                }
+            ]
+        },
+        {
+            "build_number": 1353,
+            "version": "31f257f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1353/artifact/build/libs/ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "hash": "22409e71ce7fad42adf444004e5f3b41",
+                    "size": 6119573
+                }
+            ]
+        },
+        {
+            "build_number": 1354,
+            "version": "4dc57e3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1354/artifact/build/libs/ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "hash": "fe7e3202c829d41238cb4fe560ceb0eb",
+                    "size": 6121590
+                }
+            ]
+        },
+        {
+            "build_number": 1355,
+            "version": "5.9.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1355/artifact/build/libs/ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "hash": "fe7e3202c829d41238cb4fe560ceb0eb",
+                    "size": 6121590
+                }
+            ]
+        },
+        {
+            "build_number": 1356,
+            "version": "5.9.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1356/artifact/build/libs/ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "hash": "fe7e3202c829d41238cb4fe560ceb0eb",
+                    "size": 6121590
+                }
+            ]
+        },
+        {
+            "build_number": 1357,
+            "version": "",
+            "artifacts": []
+        },
+        {
+            "build_number": 1358,
+            "version": "",
+            "artifacts": []
+        },
+        {
+            "build_number": 1359,
+            "version": "5.9.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1359/artifact/build/libs/ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "hash": "332867f2a63012830e979a75479a9eaa",
+                    "size": 6121581
+                }
+            ]
+        },
+        {
+            "build_number": 1360,
+            "version": "ec1f570",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1360/artifact/build/libs/ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "hash": "3c2304c48a98d31e2067508e770050f6",
+                    "size": 6121583
+                }
+            ]
+        },
+        {
+            "build_number": 1361,
+            "version": "d0da13e",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1361/artifact/build/libs/ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "hash": "961fe0bd89164bd79e5a36ea10b0c1d9",
+                    "size": 6122735
+                }
+            ]
+        },
+        {
+            "build_number": 1362,
+            "version": "cd3f146",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1362/artifact/build/libs/ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "hash": "98d8c605f897b4aa709b9d139a7ae823",
+                    "size": 6122659
+                }
+            ]
+        },
+        {
+            "build_number": 1363,
+            "version": "c6cc380",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1363/artifact/build/libs/ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "hash": "6641576a2969c3df22efe55a5101f765",
+                    "size": 6122681
+                }
+            ]
+        },
+        {
+            "build_number": 1364,
+            "version": "a66dbf7",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1364/artifact/build/libs/ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "hash": "155e3e94c509a5c26358776b9fbd75f2",
+                    "size": 6122704
+                }
+            ]
+        },
+        {
+            "build_number": 1365,
+            "version": "4c55ef9",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1365/artifact/build/libs/ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.0-SNAPSHOT.jar",
+                    "hash": "25d017bcbb6a8b096307641b97b61107",
+                    "size": 6121485
+                }
+            ]
+        },
+        {
+            "build_number": 1366,
+            "version": "5.9.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1366/artifact/build/libs/ViaVersion-5.9.0.jar",
+                    "file_name": "ViaVersion-5.9.0.jar",
+                    "hash": "d19b4bdfa98e179040f3330122e771a8",
+                    "size": 6121479
+                }
+            ]
+        },
+        {
+            "build_number": 1367,
+            "version": "b3d560b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1367/artifact/build/libs/ViaVersion-5.9.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.1-SNAPSHOT.jar",
+                    "hash": "a0a0282286a2c054cb87ecead693dad3",
+                    "size": 6122414
+                }
+            ]
+        },
+        {
+            "build_number": 1368,
+            "version": "bc0fc78",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1368/artifact/build/libs/ViaVersion-5.9.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.1-SNAPSHOT.jar",
+                    "hash": "ff9009616bbb7c01a22fd804a2261fc6",
+                    "size": 6434251
+                }
+            ]
+        },
+        {
+            "build_number": 1369,
+            "version": "e15fc59",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1369/artifact/build/libs/ViaVersion-5.9.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.1-SNAPSHOT.jar",
+                    "hash": "225084e74103215317913fa1b4e43846",
+                    "size": 6367522
+                }
+            ]
+        },
+        {
+            "build_number": 1370,
+            "version": "686e690",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1370/artifact/build/libs/ViaVersion-5.9.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.1-SNAPSHOT.jar",
+                    "hash": "a2f4f7df1d23a705bd1f52bab28a049e",
+                    "size": 6367396
+                }
+            ]
+        },
+        {
+            "build_number": 1371,
+            "version": "8c57534",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1371/artifact/build/libs/ViaVersion-5.9.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.1-SNAPSHOT.jar",
+                    "hash": "0820d4d9771ac4e1f924d67152866c79",
+                    "size": 6368132
+                }
+            ]
+        },
+        {
+            "build_number": 1372,
+            "version": "333a373",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1372/artifact/build/libs/ViaVersion-5.9.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.1-SNAPSHOT.jar",
+                    "hash": "ff575713609d438e598bc3496a2bcce2",
+                    "size": 6368317
+                }
+            ]
+        },
+        {
+            "build_number": 1373,
+            "version": "6ce2113",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1373/artifact/build/libs/ViaVersion-5.9.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.1-SNAPSHOT.jar",
+                    "hash": "db0188f31ae6045b13207e054d0cdfa0",
+                    "size": 6369475
+                }
+            ]
+        },
+        {
+            "build_number": 1374,
+            "version": "40554ef",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1374/artifact/build/libs/ViaVersion-5.9.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.1-SNAPSHOT.jar",
+                    "hash": "740e321666499b8cd5dfcb84ec6d09c4",
+                    "size": 6369554
+                }
+            ]
+        },
+        {
+            "build_number": 1375,
+            "version": "a11d7eb",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1375/artifact/build/libs/ViaVersion-5.9.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.1-SNAPSHOT.jar",
+                    "hash": "7ed72e9c517436092590395425fa40d6",
+                    "size": 6375867
+                }
+            ]
+        },
+        {
+            "build_number": 1376,
+            "version": "1e2c5db",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1376/artifact/build/libs/ViaVersion-5.9.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.1-SNAPSHOT.jar",
+                    "hash": "6fce7f4d0fc508365950d93e59ee8abb",
+                    "size": 6378696
+                }
+            ]
+        },
+        {
+            "build_number": 1377,
+            "version": "3e8682f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1377/artifact/build/libs/ViaVersion-5.9.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.1-SNAPSHOT.jar",
+                    "hash": "bb355edbb8999e53196b1bb2e3fd4e8a",
+                    "size": 6378981
+                }
+            ]
+        },
+        {
+            "build_number": 1378,
+            "version": "5.9.1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1378/artifact/build/libs/ViaVersion-5.9.1.jar",
+                    "file_name": "ViaVersion-5.9.1.jar",
+                    "hash": "61db26c61b8ecb2229cc9d30089264e1",
+                    "size": 6378918
+                }
+            ]
+        },
+        {
+            "build_number": 1379,
+            "version": "9a8a01b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1379/artifact/build/libs/ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "hash": "250da3dc5f63247c625dd69fa6b94809",
+                    "size": 6379140
+                }
+            ]
+        },
+        {
+            "build_number": 1380,
+            "version": "0810001",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1380/artifact/build/libs/ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "hash": "7eb2db68403132eb87784e71c99f92da",
+                    "size": 6379751
+                }
+            ]
+        },
+        {
+            "build_number": 1381,
+            "version": "a09fa97",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1381/artifact/build/libs/ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "hash": "b5f070a1540a67e8e6b223794b5886c7",
+                    "size": 6380576
+                }
+            ]
+        },
+        {
+            "build_number": 1382,
+            "version": "f32dca9",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1382/artifact/build/libs/ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "hash": "89880473e0b246e451c3208e7a784a4c",
+                    "size": 6380572
+                }
+            ]
+        },
+        {
+            "build_number": 1383,
+            "version": "33062af",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1383/artifact/build/libs/ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "hash": "6e494138de7e04d5657bb31da50588a9",
+                    "size": 6380650
+                }
+            ]
+        },
+        {
+            "build_number": 1384,
+            "version": "5628bcb",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1384/artifact/build/libs/ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "hash": "e652de5d7c313e85f800cb84c6b66c5d",
+                    "size": 6380660
+                }
+            ]
+        },
+        {
+            "build_number": 1385,
+            "version": "4802926",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1385/artifact/build/libs/ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "hash": "59b04595ab2089705a2b05b83e763e2a",
+                    "size": 6380706
+                }
+            ]
+        },
+        {
+            "build_number": 1386,
+            "version": "8fd09c8",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1386/artifact/build/libs/ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "hash": "78c1bf76f49589c6e3b368ccec387fe5",
+                    "size": 6381308
+                }
+            ]
+        },
+        {
+            "build_number": 1387,
+            "version": "9d9fe03",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1387/artifact/build/libs/ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "hash": "f6fa644a0be1031ce12456fd3bad613b",
+                    "size": 6381327
+                }
+            ]
+        },
+        {
+            "build_number": 1388,
+            "version": "cab919b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1388/artifact/build/libs/ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "hash": "a111b8d87b1f814ecd89436c07ef29aa",
+                    "size": 6381328
+                }
+            ]
+        },
+        {
+            "build_number": 1389,
+            "version": "b4d8fe6",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1389/artifact/build/libs/ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "hash": "d6b04f97f4c2e1fc22c17ac0af6531e8",
+                    "size": 6381601
+                }
+            ]
+        },
+        {
+            "build_number": 1390,
+            "version": "e59c12c",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1390/artifact/build/libs/ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "hash": "14415082b021b7d0d63dbfb32e4ef5e1",
+                    "size": 6381619
+                }
+            ]
+        },
+        {
+            "build_number": 1391,
+            "version": "2bb90d3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1391/artifact/build/libs/ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "hash": "5895896232e5d80766f1239e24ded125",
+                    "size": 6381754
+                }
+            ]
+        },
+        {
+            "build_number": 1392,
+            "version": "d05985f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1392/artifact/build/libs/ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.9.2-SNAPSHOT.jar",
+                    "hash": "f47e43202765269ce34a564b401ad99b",
+                    "size": 6381911
+                }
+            ]
+        },
+        {
+            "build_number": 1393,
+            "version": "5.10.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1393/artifact/build/libs/ViaVersion-5.10.0.jar",
+                    "file_name": "ViaVersion-5.10.0.jar",
+                    "hash": "4cd0bd932d5858c7827d1a3774739e6f",
+                    "size": 6434345
+                }
+            ]
+        },
+        {
+            "build_number": 1394,
+            "version": "1e31aaf",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1394/artifact/build/libs/ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "hash": "eb25f322a9a33c44a6572618c0b560b4",
+                    "size": 6434786
+                }
+            ]
+        },
+        {
+            "build_number": 1395,
+            "version": "6438f99",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1395/artifact/build/libs/ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "hash": "57f28a74cd642aa39ba256c9f0dcd995",
+                    "size": 6434828
+                }
+            ]
+        },
+        {
+            "build_number": 1396,
+            "version": "d2a7158",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1396/artifact/build/libs/ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "hash": "5194e2eba2f189dfde35968ae36fe534",
+                    "size": 6435335
+                }
+            ]
+        },
+        {
+            "build_number": 1397,
+            "version": "670fde5",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1397/artifact/build/libs/ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "hash": "aecf6a831e7910c21229b07aba0e39c7",
+                    "size": 6435349
+                }
+            ]
+        },
+        {
+            "build_number": 1398,
+            "version": "8239577",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1398/artifact/build/libs/ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "hash": "64393bc1cd32f9ec02327f17a9c04b0d",
+                    "size": 6439856
+                }
+            ]
+        },
+        {
+            "build_number": 1399,
+            "version": "8ebe3a5",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1399/artifact/build/libs/ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "hash": "f9f51d24d4a07aee1edd7af0ed62f69c",
+                    "size": 6439913
+                }
+            ]
+        },
+        {
+            "build_number": 1400,
+            "version": "0c6023e",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1400/artifact/build/libs/ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "hash": "10af546118dc9e559e12ef6de2098c1e",
+                    "size": 6442213
+                }
+            ]
+        },
+        {
+            "build_number": 1401,
+            "version": "33e426f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1401/artifact/build/libs/ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "hash": "ef889ee66a503886a6f42e26965ead07",
+                    "size": 6442238
+                }
+            ]
+        },
+        {
+            "build_number": 1402,
+            "version": "229d4fc",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1402/artifact/build/libs/ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "hash": "949c2ac66839606e061f45cda0920549",
+                    "size": 6443529
+                }
+            ]
+        },
+        {
+            "build_number": 1403,
+            "version": "168d13e",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1403/artifact/build/libs/ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "hash": "85736cc6ae3048603534d19376193102",
+                    "size": 6443749
+                }
+            ]
+        },
+        {
+            "build_number": 1404,
+            "version": "ca616c7",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1404/artifact/build/libs/ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "hash": "ea050545c65209f387cf73eaea54ac74",
+                    "size": 6443804
+                }
+            ]
+        },
+        {
+            "build_number": 1405,
+            "version": "56d2366",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1405/artifact/build/libs/ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "hash": "0973c44883f175ed9cc63fa5c193d73f",
+                    "size": 6443868
+                }
+            ]
+        },
+        {
+            "build_number": 1406,
+            "version": "354a736",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1406/artifact/build/libs/ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "hash": "f827807d64776f85988162d452f3dfbb",
+                    "size": 6447377
+                }
+            ]
+        },
+        {
+            "build_number": 1407,
+            "version": "decab8f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1407/artifact/build/libs/ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "hash": "3a9ea4bd65f0db29ed8ab8725554fcfe",
+                    "size": 6450568
+                }
+            ]
+        },
+        {
+            "build_number": 1408,
+            "version": "5768a5c",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1408/artifact/build/libs/ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "hash": "174125a046bc243878d55239cc0ee1b1",
+                    "size": 6452827
+                }
+            ]
+        },
+        {
+            "build_number": 1409,
+            "version": "88f9c05",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1409/artifact/build/libs/ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "hash": "723450737e11744a01ea3b35519efd63",
+                    "size": 6452915
+                }
+            ]
+        },
+        {
+            "build_number": 1410,
+            "version": "a3dcaa6",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1410/artifact/build/libs/ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "hash": "a117434b9b569f145688b7fb1ef7ce35",
+                    "size": 6453107
+                }
+            ]
+        },
+        {
+            "build_number": 1411,
+            "version": "5fe54eb",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1411/artifact/build/libs/ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "hash": "79417957f19ebd3c04a7fddabcd4ccae",
+                    "size": 6453132
+                }
+            ]
+        },
+        {
+            "build_number": 1412,
+            "version": "9370534",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1412/artifact/build/libs/ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "hash": "91eaf0cc4e1bb7be9e53c86be8b6c17c",
+                    "size": 6453170
+                }
+            ]
+        },
+        {
+            "build_number": 1413,
+            "version": "a00226f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1413/artifact/build/libs/ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "hash": "11c392bd7bb6566c31ee5322e5452be4",
+                    "size": 6453273
+                }
+            ]
+        },
+        {
+            "build_number": 1414,
+            "version": "7ab825c",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1414/artifact/build/libs/ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "hash": "b6d1010726c0e9007fb38a89f3694ca1",
+                    "size": 6454353
+                }
+            ]
+        },
+        {
+            "build_number": 1415,
+            "version": "b49f995",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1415/artifact/build/libs/ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "hash": "953425f381b39a0e9987ba9849590077",
+                    "size": 6454381
+                }
+            ]
+        },
+        {
+            "build_number": 1416,
+            "version": "8937bdd",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1416/artifact/build/libs/ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "hash": "2490436eb6d3f15b30c30690f8b20655",
+                    "size": 6454584
+                }
+            ]
+        },
+        {
+            "build_number": 1417,
+            "version": "e211692",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1417/artifact/build/libs/ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.10.1-SNAPSHOT.jar",
+                    "hash": "60b34bef7b17c232f9270659b9c5d0f4",
+                    "size": 6455804
+                }
+            ]
+        },
+        {
+            "build_number": 1418,
+            "version": "68ad7c1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1418/artifact/build/libs/ViaVersion-5.11.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.11.0-SNAPSHOT.jar",
+                    "hash": "474b59548c23d8a801b1fecdae7c271d",
+                    "size": 6455802
+                }
+            ]
+        },
+        {
+            "build_number": 1419,
+            "version": "c9d8610",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1419/artifact/build/libs/ViaVersion-5.11.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.11.0-SNAPSHOT.jar",
+                    "hash": "35a28d25886308e78b5d7ac7d47a9ae5",
+                    "size": 6457916
+                }
+            ]
+        },
+        {
+            "build_number": 1420,
+            "version": "6951dda",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1420/artifact/build/libs/ViaVersion-5.11.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.11.0-SNAPSHOT.jar",
+                    "hash": "9ecf3b68682c9aa4df9f90c3b2123779",
+                    "size": 6457206
+                }
+            ]
+        },
+        {
+            "build_number": 1421,
+            "version": "c30c787",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1421/artifact/build/libs/ViaVersion-5.11.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.11.0-SNAPSHOT.jar",
+                    "hash": "917f4494c0827ddc65b0683e84caff42",
+                    "size": 6457329
+                }
+            ]
+        },
+        {
+            "build_number": 1422,
+            "version": "386c607",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1422/artifact/build/libs/ViaVersion-5.11.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.11.0-SNAPSHOT.jar",
+                    "hash": "696700f8a3d72341ca4bff4e0c7dcc85",
+                    "size": 6458465
+                }
+            ]
+        },
+        {
+            "build_number": 1423,
+            "version": "384cf91",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1423/artifact/build/libs/ViaVersion-5.11.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.11.0-SNAPSHOT.jar",
+                    "hash": "ba413f2b688150c5b032a09d1f7f523e",
+                    "size": 6328449
+                }
+            ]
+        },
+        {
+            "build_number": 1424,
+            "version": "0fe1b6d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1424/artifact/build/libs/ViaVersion-5.11.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.11.0-SNAPSHOT.jar",
+                    "hash": "1bb34dfc79432fcc060bb912d2f5c261",
+                    "size": 6329631
+                }
+            ]
+        },
+        {
+            "build_number": 1425,
+            "version": "5.11.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1425/artifact/build/libs/ViaVersion-5.11.0.jar",
+                    "file_name": "ViaVersion-5.11.0.jar",
+                    "hash": "7b4eb703577b708e8c53446b3838c637",
+                    "size": 6329571
+                }
+            ]
+        },
+        {
+            "build_number": 1426,
+            "version": "356a5e2",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1426/artifact/build/libs/ViaVersion-5.11.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.11.1-SNAPSHOT.jar",
+                    "hash": "08f13031b8b248fb0c5053b35ab6bf13",
+                    "size": 6330321
+                }
+            ]
+        },
+        {
+            "build_number": 1427,
+            "version": "4329186",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1427/artifact/build/libs/ViaVersion-5.11.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.11.1-SNAPSHOT.jar",
+                    "hash": "5540c607ecba089e151002165e5c1cd6",
+                    "size": 6330318
+                }
+            ]
+        },
+        {
+            "build_number": 1428,
+            "version": "2d78597",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1428/artifact/build/libs/ViaVersion-5.11.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.11.1-SNAPSHOT.jar",
+                    "hash": "44f174b43184d616b460932317ecaf50",
+                    "size": 6331141
+                }
+            ]
+        },
+        {
+            "build_number": 1429,
+            "version": "a2896b6",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1429/artifact/build/libs/ViaVersion-5.11.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.11.1-SNAPSHOT.jar",
+                    "hash": "2be2a01b3e8234ec4f72227c68560d82",
+                    "size": 6331352
+                }
+            ]
+        },
+        {
+            "build_number": 1430,
+            "version": "122b81d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1430/artifact/build/libs/ViaVersion-5.11.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.11.1-SNAPSHOT.jar",
+                    "hash": "fc94a8d7ec9621dedd3a6a5aaa585b4b",
+                    "size": 6331477
+                }
+            ]
+        },
+        {
+            "build_number": 1431,
+            "version": "c124b30",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1431/artifact/build/libs/ViaVersion-5.11.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.11.1-SNAPSHOT.jar",
+                    "hash": "312fb093558779f4300e3a39874e4fc6",
+                    "size": 6332082
+                }
+            ]
+        },
+        {
+            "build_number": 1432,
+            "version": "5f93e73",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1432/artifact/build/libs/ViaVersion-5.12.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.0-SNAPSHOT.jar",
+                    "hash": "e438c73829d1c2ef802937ba04513922",
+                    "size": 6354714
+                }
+            ]
+        },
+        {
+            "build_number": 1433,
+            "version": "034390d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1433/artifact/build/libs/ViaVersion-5.12.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.0-SNAPSHOT.jar",
+                    "hash": "6f6a52f9a3eade51ae00aff770bb2271",
+                    "size": 6383819
+                }
+            ]
+        },
+        {
+            "build_number": 1434,
+            "version": "e8bbb5d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1434/artifact/build/libs/ViaVersion-5.12.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.0-SNAPSHOT.jar",
+                    "hash": "6f6a52f9a3eade51ae00aff770bb2271",
+                    "size": 6383819
+                }
+            ]
+        },
+        {
+            "build_number": 1435,
+            "version": "feb08a3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1435/artifact/build/libs/ViaVersion-5.12.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.0-SNAPSHOT.jar",
+                    "hash": "69fb963368703bfa7a8f9efa8ea79b0c",
+                    "size": 6383078
+                }
+            ]
+        },
+        {
+            "build_number": 1436,
+            "version": "",
+            "artifacts": []
+        },
+        {
+            "build_number": 1437,
+            "version": "03e0f23",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1437/artifact/build/libs/ViaVersion-5.12.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.0-SNAPSHOT.jar",
+                    "hash": "986e68685177c7c159dca86f102afd0d",
+                    "size": 6383070
+                }
+            ]
+        },
+        {
+            "build_number": 1438,
+            "version": "4238059",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1438/artifact/build/libs/ViaVersion-5.12.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.0-SNAPSHOT.jar",
+                    "hash": "527353a425190d39a68684c4e2136716",
+                    "size": 6388470
+                }
+            ]
+        },
+        {
+            "build_number": 1439,
+            "version": "15a7d8c",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1439/artifact/build/libs/ViaVersion-5.12.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.0-SNAPSHOT.jar",
+                    "hash": "ec4936e84a307fcab9dd93fa66bab779",
+                    "size": 6389343
+                }
+            ]
+        },
+        {
+            "build_number": 1440,
+            "version": "5f98cba",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1440/artifact/build/libs/ViaVersion-5.12.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.0-SNAPSHOT.jar",
+                    "hash": "6390e669c7daae6deabfb503a9db4348",
+                    "size": 6389588
+                }
+            ]
+        },
+        {
+            "build_number": 1441,
+            "version": "9946d3e",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1441/artifact/build/libs/ViaVersion-5.12.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.0-SNAPSHOT.jar",
+                    "hash": "0b9d186be397104c6ab26a0eaf589fcf",
+                    "size": 6390387
+                }
+            ]
+        },
+        {
+            "build_number": 1442,
+            "version": "d2eed62",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1442/artifact/build/libs/ViaVersion-5.12.0-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.0-SNAPSHOT.jar",
+                    "hash": "5a8fe84b4b42be77e6494ae872630ef4",
+                    "size": 6390120
+                }
+            ]
+        },
+        {
+            "build_number": 1443,
+            "version": "5.12.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1443/artifact/build/libs/ViaVersion-5.12.0.jar",
+                    "file_name": "ViaVersion-5.12.0.jar",
+                    "hash": "242c8692d9c2ca2a776418d52b5e0289",
+                    "size": 6503778
+                }
+            ]
+        },
+        {
+            "build_number": 1444,
+            "version": "7190e36",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1444/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "4724b3ad15de4d0c75907eaedab0d0c5",
+                    "size": 6503965
+                }
+            ]
+        },
+        {
+            "build_number": 1445,
+            "version": "724460d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1445/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "159193f5b0bcf7b01642ec8448a1a7e2",
+                    "size": 6504442
+                }
+            ]
+        },
+        {
+            "build_number": 1446,
+            "version": "d1a0c58",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1446/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "6caef7e104ef2fb57eabec777da577af",
+                    "size": 6502988
+                }
+            ]
+        },
+        {
+            "build_number": 1447,
+            "version": "4d8b0d1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1447/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "5393a1d875827016cfd33a0a73795efa",
+                    "size": 6505209
+                }
+            ]
+        },
+        {
+            "build_number": 1448,
+            "version": "e180967",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1448/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "ce528ff34c7c428032f19fc72478349c",
+                    "size": 6506449
+                }
+            ]
+        },
+        {
+            "build_number": 1449,
+            "version": "8f03d6b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1449/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "cde3506b534cffbee73950ad35e79c20",
+                    "size": 6506883
+                }
+            ]
+        },
+        {
+            "build_number": 1450,
+            "version": "66b90a5",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1450/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "fa7947870ee4907e7a75cc3b51cdf830",
+                    "size": 6507180
+                }
+            ]
+        },
+        {
+            "build_number": 1451,
+            "version": "46a6105",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1451/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "68638682ebff11973a2726448a0a7680",
+                    "size": 6502489
+                }
+            ]
+        },
+        {
+            "build_number": 1452,
+            "version": "b402312",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1452/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "f7792a1bfd98b9a4bf24e0b888457b39",
+                    "size": 6504196
+                }
+            ]
+        },
+        {
+            "build_number": 1453,
+            "version": "637a81e",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1453/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "66a6ca9f674840f4673fdaf7900b1718",
+                    "size": 6504305
+                }
+            ]
+        },
+        {
+            "build_number": 1454,
+            "version": "414e978",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1454/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "257ca4c19e7244c410fc0cfee46a6572",
+                    "size": 6504637
+                }
+            ]
+        },
+        {
+            "build_number": 1455,
+            "version": "7bf4a30",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1455/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "d87232180de9d709fdf6d1577158248c",
+                    "size": 6504813
+                }
+            ]
+        },
+        {
+            "build_number": 1456,
+            "version": "271b6e7",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1456/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "9cc2dc437cc24389149c7033865f4af4",
+                    "size": 6505703
+                }
+            ]
+        },
+        {
+            "build_number": 1457,
+            "version": "f9d21e0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1457/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "0f08885244422016b1c9baaa8651831e",
+                    "size": 6500501
+                }
+            ]
+        },
+        {
+            "build_number": 1458,
+            "version": "3f35005",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1458/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "e5642dee86dacad43a03b671406987cb",
+                    "size": 6501301
+                }
+            ]
+        },
+        {
+            "build_number": 1459,
+            "version": "3df7c76",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1459/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "c948307b39f85f538f197b8cc855b656",
+                    "size": 6501320
+                }
+            ]
+        },
+        {
+            "build_number": 1460,
+            "version": "57bc533",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1460/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "9cca9ae88b6c67bcd979a8212b7af26e",
+                    "size": 6501327
+                }
+            ]
+        },
+        {
+            "build_number": 1461,
+            "version": "7a6e838",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1461/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "04d1bb96bb21a74e6990534e984c79e0",
+                    "size": 6500049
+                }
+            ]
+        },
+        {
+            "build_number": 1462,
+            "version": "a062d09",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1462/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "c2a973f7dbaf3cd3c21bca24ce47da95",
+                    "size": 6500136
+                }
+            ]
+        },
+        {
+            "build_number": 1463,
+            "version": "7049f7e",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1463/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "d10f2394317a86878490613862cd031f",
+                    "size": 6500221
+                }
+            ]
+        },
+        {
+            "build_number": 1464,
+            "version": "85db192",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1464/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "9bd623f95151f4b924329d24c6c9ee37",
+                    "size": 6500271
+                }
+            ]
+        },
+        {
+            "build_number": 1465,
+            "version": "3a7a8e0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1465/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "3e056b9054fd0e0756777b6564eea69d",
+                    "size": 6500183
+                }
+            ]
+        },
+        {
+            "build_number": 1466,
+            "version": "327d473",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1466/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "f3ccef2f9a403cfd486442c195d5cbc8",
+                    "size": 6500295
+                }
+            ]
+        },
+        {
+            "build_number": 1467,
+            "version": "99bfa38",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1467/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "f4dc39e01546bc36167c3da448406b7c",
+                    "size": 6500790
+                }
+            ]
+        },
+        {
+            "build_number": 1468,
+            "version": "3a949d7",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1468/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "9b9d2f8d56a2ea7507b2718013d6ecbf",
+                    "size": 6500813
+                }
+            ]
+        },
+        {
+            "build_number": 1469,
+            "version": "34a445e",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1469/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "0771c514c4e5004465691dc5df275d95",
+                    "size": 6501019
+                }
+            ]
+        },
+        {
+            "build_number": 1470,
+            "version": "b83268e",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1470/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "ac3f40ebbca333a75df6ae51990a1ab3",
+                    "size": 6501151
+                }
+            ]
+        },
+        {
+            "build_number": 1471,
+            "version": "da7619c",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1471/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT.jar",
+                    "hash": "55742a3008349c0eea6a1b3afe104206",
+                    "size": 6503103
+                }
+            ]
+        },
+        {
+            "build_number": 1472,
+            "version": "5.12.1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1472/artifact/build/libs/ViaVersion-5.12.1.jar",
+                    "file_name": "ViaVersion-5.12.1.jar",
+                    "hash": "401715b372ee8eadc1892aaf06350cb5",
+                    "size": 6503218
+                }
+            ]
+        },
+        {
+            "build_number": 1473,
+            "version": "5.12.1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1473/artifact/build/libs/ViaVersion-5.12.1.jar",
+                    "file_name": "ViaVersion-5.12.1.jar",
+                    "hash": "cad62999afc94c54791d09175d33fa5a",
+                    "size": 6503218
+                }
+            ]
+        },
+        {
+            "build_number": 1474,
+            "version": "7cbc751",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1474/artifact/build/libs/ViaVersion-5.12.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.2-SNAPSHOT.jar",
+                    "hash": "2f6ee811884ff00d521d5d8eadc32cd7",
+                    "size": 6504028
+                }
+            ]
+        },
+        {
+            "build_number": 1475,
+            "version": "1574f34",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1475/artifact/build/libs/ViaVersion-5.12.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.2-SNAPSHOT.jar",
+                    "hash": "fa08b4a2d2893e825088cb063009d160",
+                    "size": 6504118
+                }
+            ]
+        },
+        {
+            "build_number": 1476,
+            "version": "12d75da",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1476/artifact/build/libs/ViaVersion-5.12.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.2-SNAPSHOT.jar",
+                    "hash": "567de0fddaa9c93873a8c21c0c00fa8b",
+                    "size": 6504111
+                }
+            ]
+        },
+        {
+            "build_number": 1477,
+            "version": "63769b3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1477/artifact/build/libs/ViaVersion-5.12.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.2-SNAPSHOT.jar",
+                    "hash": "655414928525a5eadf6b06391c15442d",
+                    "size": 6506257
+                }
+            ]
+        },
+        {
+            "build_number": 1478,
+            "version": "77b7054",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1478/artifact/build/libs/ViaVersion-5.12.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.2-SNAPSHOT.jar",
+                    "hash": "1889d388b4e392a23370d5a17fef9ea5",
+                    "size": 6506260
+                }
+            ]
+        },
+        {
+            "build_number": 1479,
+            "version": "b712c00",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1479/artifact/build/libs/ViaVersion-5.12.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.2-SNAPSHOT.jar",
+                    "hash": "c0809fd2bd632820e492f1c58464e3a2",
+                    "size": 6509874
+                }
+            ]
+        },
+        {
+            "build_number": 1480,
+            "version": "fc4b13f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1480/artifact/build/libs/ViaVersion-5.12.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.2-SNAPSHOT.jar",
+                    "hash": "c5cb87d460e53749764848fd09e84cde",
+                    "size": 6509411
+                }
+            ]
+        },
+        {
+            "build_number": 1481,
+            "version": "28d16ec",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1481/artifact/build/libs/ViaVersion-5.12.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.2-SNAPSHOT.jar",
+                    "hash": "c92e30ccc5c60ec86bb828767e719cac",
+                    "size": 6509725
+                }
+            ]
+        },
+        {
+            "build_number": 1482,
+            "version": "66c064a",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1482/artifact/build/libs/ViaVersion-5.12.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.2-SNAPSHOT.jar",
+                    "hash": "a99b30af00650dbe4c3c8c7d2a28db5e",
+                    "size": 6501746
+                }
+            ]
+        },
+        {
+            "build_number": 1483,
+            "version": "73dc869",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1483/artifact/build/libs/ViaVersion-5.12.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.2-SNAPSHOT.jar",
+                    "hash": "461818cd3b7dcaca0b7165bb1ede268f",
+                    "size": 6501777
+                }
+            ]
+        },
+        {
+            "build_number": 1484,
+            "version": "5.12.2",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1484/artifact/build/libs/ViaVersion-5.12.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.2-SNAPSHOT.jar",
+                    "hash": "461818cd3b7dcaca0b7165bb1ede268f",
+                    "size": 6501777
+                }
+            ]
+        },
+        {
+            "build_number": 1485,
+            "version": "3487e8c",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1485/artifact/build/libs/ViaVersion-5.12.2-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.2-SNAPSHOT.jar",
+                    "hash": "a3f2a89e10c70abc910eb6e5e1c9f38a",
+                    "size": 6508871
+                }
+            ]
+        },
+        {
+            "build_number": 1486,
+            "version": "5.12.2",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1486/artifact/build/libs/ViaVersion-5.12.2.jar",
+                    "file_name": "ViaVersion-5.12.2.jar",
+                    "hash": "1f9719fee58d5d9d2f030f4291754129",
+                    "size": 6508813
+                }
+            ]
+        },
+        {
+            "build_number": 1487,
+            "version": "eb00c5e",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1487/artifact/build/libs/ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "hash": "653d17101cc809f75e22f3b6edc25eda",
+                    "size": 6508887
+                }
+            ]
+        },
+        {
+            "build_number": 1488,
+            "version": "4d5d5e3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1488/artifact/build/libs/ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "hash": "f59418d6c174deddd4801cd73a473b85",
+                    "size": 6518459
+                }
+            ]
+        },
+        {
+            "build_number": 1489,
+            "version": "c6f5bb3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1489/artifact/build/libs/ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "hash": "e458f6316ed9d49b5856c1478832e20e",
+                    "size": 6518470
+                }
+            ]
+        },
+        {
+            "build_number": 1490,
+            "version": "94931ee",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1490/artifact/build/libs/ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "hash": "7dd06b0cda15010066fb53027cee6750",
+                    "size": 6518911
+                }
+            ]
+        },
+        {
+            "build_number": 1491,
+            "version": "e7416d7",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1491/artifact/build/libs/ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "hash": "828db3d01e2474df8e781d4c845e0302",
+                    "size": 6519508
+                }
+            ]
+        },
+        {
+            "build_number": 1492,
+            "version": "22ea5af",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1492/artifact/build/libs/ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "hash": "744516f9b0caccbea0dc5efd0c6960b8",
+                    "size": 6519553
+                }
+            ]
+        },
+        {
+            "build_number": 1493,
+            "version": "f6b42af",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1493/artifact/build/libs/ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "hash": "3dd13ee303fc03dbefd263710c1ba68f",
+                    "size": 6521257
+                }
+            ]
+        },
+        {
+            "build_number": 1494,
+            "version": "430eb0f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1494/artifact/build/libs/ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "hash": "8bc33365788f8ff6d78d06647d5f2cdc",
+                    "size": 6522667
+                }
+            ]
+        },
+        {
+            "build_number": 1495,
+            "version": "97f344a",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1495/artifact/build/libs/ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "hash": "ca8ba0ec95c770d27ab56953d99f6851",
+                    "size": 6522870
+                }
+            ]
+        },
+        {
+            "build_number": 1496,
+            "version": "d3baca4",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1496/artifact/build/libs/ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "hash": "de0a5ec33efdb70fc917c233264c1b2e",
+                    "size": 6523670
+                }
+            ]
+        },
+        {
+            "build_number": 1497,
+            "version": "2e1921f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1497/artifact/build/libs/ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "hash": "2b770e4bde8cd56f7da0697bc3d0d30f",
+                    "size": 6523764
+                }
+            ]
+        },
+        {
+            "build_number": 1498,
+            "version": "e7ef0ae",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1498/artifact/build/libs/ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "hash": "9650f619077032bac8a12f3733d408c9",
+                    "size": 6526411
+                }
+            ]
+        },
+        {
+            "build_number": 1499,
+            "version": "5118f01",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1499/artifact/build/libs/ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "hash": "c94d735ac0eeaafb0a2cf18bce593520",
+                    "size": 6528127
+                }
+            ]
+        },
+        {
+            "build_number": 1500,
+            "version": "644edb2",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1500/artifact/build/libs/ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "hash": "fd84599655bc2a93b67c41de35484958",
+                    "size": 6529844
+                }
+            ]
+        },
+        {
+            "build_number": 1501,
+            "version": "b0b6952",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1501/artifact/build/libs/ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "hash": "7fc891641c86b04f87c46fd5b9867267",
+                    "size": 6532695
+                }
+            ]
+        },
+        {
+            "build_number": 1502,
+            "version": "290d0ab",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1502/artifact/build/libs/ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "hash": "374daf116a9da73d8de09afba90b4b9e",
+                    "size": 6532703
+                }
+            ]
+        },
+        {
+            "build_number": 1503,
+            "version": "71ed38a",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1503/artifact/build/libs/ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "hash": "48d4df512d68a20dffe5592467382357",
+                    "size": 6534081
+                }
+            ]
+        },
+        {
+            "build_number": 1504,
+            "version": "0498883",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1504/artifact/build/libs/ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "hash": "3ac78b2b3ad0dc2f66e7b2a35d3c1809",
+                    "size": 6541671
+                }
+            ]
+        },
+        {
+            "build_number": 1505,
+            "version": "be06046",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1505/artifact/build/libs/ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.3-SNAPSHOT.jar",
+                    "hash": "4732a92e9b160401aa8d99421c32bb89",
+                    "size": 6542465
+                }
+            ]
+        },
+        {
+            "build_number": 1506,
+            "version": "5.12.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1506/artifact/build/libs/ViaVersion-5.12.3.jar",
+                    "file_name": "ViaVersion-5.12.3.jar",
+                    "hash": "3b49896265fad205a57d87948c9554cf",
+                    "size": 6542410
+                }
+            ]
+        },
+        {
+            "build_number": 1507,
+            "version": "04613ec",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1507/artifact/build/libs/ViaVersion-5.12.4-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.4-SNAPSHOT.jar",
+                    "hash": "6551a57b73f9f07bebfd8bb0bf4540ab",
+                    "size": 6542463
+                }
+            ]
+        },
+        {
+            "build_number": 1508,
+            "version": "b411379",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1508/artifact/build/libs/ViaVersion-5.12.4-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.4-SNAPSHOT.jar",
+                    "hash": "9eed759532d212b52f8b44ce471cec6e",
+                    "size": 6542463
+                }
+            ]
+        },
+        {
+            "build_number": 1509,
+            "version": "4116f44",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1509/artifact/build/libs/ViaVersion-5.12.4-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.4-SNAPSHOT.jar",
+                    "hash": "c4cf10e58aa8b26fab3405e9ee1e24f4",
+                    "size": 6542704
+                }
+            ]
         }
     ],
-    "prev_build_number": 1125
+    "prev_build_number": 1509
 }

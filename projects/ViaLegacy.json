@@ -4859,24 +4859,6 @@
             ]
         },
         {
-            "build_number": 227,
-            "version": "3e7116e",
-            "artifacts": [
-                {
-                    "url": "https://ci.viaversion.com/job/ViaLegacy/227/artifact/build/libs/ViaLegacy-3.0.8-SNAPSHOT-sources.jar",
-                    "file_name": "ViaLegacy-3.0.8-SNAPSHOT-sources.jar",
-                    "hash": "31f8a90efe60ff08a710611461392fed",
-                    "size": 521137
-                },
-                {
-                    "url": "https://ci.viaversion.com/job/ViaLegacy/227/artifact/build/libs/ViaLegacy-3.0.8-SNAPSHOT.jar",
-                    "file_name": "ViaLegacy-3.0.8-SNAPSHOT.jar",
-                    "hash": "5c2eea50ac311d91a26b0c03d20ad587",
-                    "size": 1168520
-                }
-            ]
-        },
-        {
             "build_number": 228,
             "version": "a83bbb6",
             "artifacts": [
@@ -4967,24 +4949,6 @@
             ]
         },
         {
-            "build_number": 232,
-            "version": "fa18afe",
-            "artifacts": [
-                {
-                    "url": "https://ci.viaversion.com/job/ViaLegacy/232/artifact/build/libs/ViaLegacy-3.0.8-SNAPSHOT-sources.jar",
-                    "file_name": "ViaLegacy-3.0.8-SNAPSHOT-sources.jar",
-                    "hash": "da91ff70e4d52657e43dcfdb6ba931b5",
-                    "size": 521085
-                },
-                {
-                    "url": "https://ci.viaversion.com/job/ViaLegacy/232/artifact/build/libs/ViaLegacy-3.0.8-SNAPSHOT.jar",
-                    "file_name": "ViaLegacy-3.0.8-SNAPSHOT.jar",
-                    "hash": "41e535a320a896d1f1a621ebd02b252a",
-                    "size": 1168510
-                }
-            ]
-        },
-        {
             "build_number": 233,
             "version": "6eec656",
             "artifacts": [
@@ -4999,24 +4963,6 @@
                     "file_name": "ViaLegacy-3.0.8-SNAPSHOT.jar",
                     "hash": "da2905ccb7b071c4ee3f69a88d9c48a9",
                     "size": 1168510
-                }
-            ]
-        },
-        {
-            "build_number": 234,
-            "version": "3.0.8",
-            "artifacts": [
-                {
-                    "url": "https://ci.viaversion.com/job/ViaLegacy/234/artifact/build/libs/ViaLegacy-3.0.8-sources.jar",
-                    "file_name": "ViaLegacy-3.0.8-sources.jar",
-                    "hash": "9f2c0c70bbf76d503945cd44faadedb0",
-                    "size": 521085
-                },
-                {
-                    "url": "https://ci.viaversion.com/job/ViaLegacy/234/artifact/build/libs/ViaLegacy-3.0.8.jar",
-                    "file_name": "ViaLegacy-3.0.8.jar",
-                    "hash": "4725e3d5c94e43ecfe2011ab9009ec5a",
-                    "size": 1168506
                 }
             ]
         },
@@ -5253,7 +5199,1710 @@
                     "size": 1168754
                 }
             ]
+        },
+        {
+            "build_number": 247,
+            "version": "2b78d8d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/247/artifact/build/libs/ViaLegacy-3.0.10-SNAPSHOT-sources.jar",
+                    "file_name": "ViaLegacy-3.0.10-SNAPSHOT-sources.jar",
+                    "hash": "ae1f9931a33f2b707c2c09ea676c6f60",
+                    "size": 521273
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/247/artifact/build/libs/ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "hash": "3dde86e59b0ab44df9b5e8065ccce847",
+                    "size": 1168755
+                }
+            ]
+        },
+        {
+            "build_number": 248,
+            "version": "fa6cc65",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/248/artifact/build/libs/ViaLegacy-3.0.10-SNAPSHOT-sources.jar",
+                    "file_name": "ViaLegacy-3.0.10-SNAPSHOT-sources.jar",
+                    "hash": "aa611f40cdebd2e0542fae973ab0df40",
+                    "size": 521289
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/248/artifact/build/libs/ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "hash": "eb0ca10584af8c66ddd356f4720e3462",
+                    "size": 1168756
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/248/artifact/build/libs/ViaLegacy-3.0.10-SNAPSHOT-javadoc.jar",
+                    "file_name": "ViaLegacy-3.0.10-SNAPSHOT-javadoc.jar",
+                    "hash": "317192e504de172586dcdbac082ac01d",
+                    "size": 1759604
+                }
+            ]
+        },
+        {
+            "build_number": 249,
+            "version": "8fe4940",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/249/artifact/build/libs/ViaLegacy-3.0.10-SNAPSHOT-sources.jar",
+                    "file_name": "ViaLegacy-3.0.10-SNAPSHOT-sources.jar",
+                    "hash": "c29c9ac466eb50117c18bc7a8f36913c",
+                    "size": 521289
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/249/artifact/build/libs/ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "hash": "6cc12a4ab65b99069f2bf37699ada22e",
+                    "size": 1168754
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/249/artifact/build/libs/ViaLegacy-3.0.10-SNAPSHOT-javadoc.jar",
+                    "file_name": "ViaLegacy-3.0.10-SNAPSHOT-javadoc.jar",
+                    "hash": "0724a802e88c4d89dcf4d5704a1677ec",
+                    "size": 1759604
+                }
+            ]
+        },
+        {
+            "build_number": 250,
+            "version": "476515f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/250/artifact/build/libs/ViaLegacy-3.0.10-SNAPSHOT-sources.jar",
+                    "file_name": "ViaLegacy-3.0.10-SNAPSHOT-sources.jar",
+                    "hash": "54fdd67e75b8d859950f76cc87e7912c",
+                    "size": 521289
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/250/artifact/build/libs/ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "hash": "7a0e36d233bda1b47eb06fd17ae9d1d4",
+                    "size": 1168756
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/250/artifact/build/libs/ViaLegacy-3.0.10-SNAPSHOT-javadoc.jar",
+                    "file_name": "ViaLegacy-3.0.10-SNAPSHOT-javadoc.jar",
+                    "hash": "dd032bf9c66fc216cd4dca2481d3517e",
+                    "size": 1759604
+                }
+            ]
+        },
+        {
+            "build_number": 251,
+            "version": "f1cfea0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/251/artifact/build/libs/ViaLegacy-3.0.10-SNAPSHOT-sources.jar",
+                    "file_name": "ViaLegacy-3.0.10-SNAPSHOT-sources.jar",
+                    "hash": "25894a4649b3ec3b9056a9e7984eb6a9",
+                    "size": 521289
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/251/artifact/build/libs/ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "hash": "67567b97bedc5df34955cb376d21e8ca",
+                    "size": 1168752
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/251/artifact/build/libs/ViaLegacy-3.0.10-SNAPSHOT-javadoc.jar",
+                    "file_name": "ViaLegacy-3.0.10-SNAPSHOT-javadoc.jar",
+                    "hash": "070e6d177c26cd7e34e88fc32900cb30",
+                    "size": 1759604
+                }
+            ]
+        },
+        {
+            "build_number": 252,
+            "version": "98b5865",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/252/artifact/build/libs/ViaLegacy-3.0.10-SNAPSHOT-sources.jar",
+                    "file_name": "ViaLegacy-3.0.10-SNAPSHOT-sources.jar",
+                    "hash": "1cce0f7fa825604876bee1a5ad009acf",
+                    "size": 521332
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/252/artifact/build/libs/ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "hash": "a1aef789de0ffe3aa83df63cde1f3766",
+                    "size": 1168841
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/252/artifact/build/libs/ViaLegacy-3.0.10-SNAPSHOT-javadoc.jar",
+                    "file_name": "ViaLegacy-3.0.10-SNAPSHOT-javadoc.jar",
+                    "hash": "c82f2fa97fb35b78170105efaaf8069b",
+                    "size": 1760591
+                }
+            ]
+        },
+        {
+            "build_number": 253,
+            "version": "439fe1a",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/253/artifact/build/libs/ViaLegacy-3.0.10-SNAPSHOT-sources.jar",
+                    "file_name": "ViaLegacy-3.0.10-SNAPSHOT-sources.jar",
+                    "hash": "33e939de96e432f87012b86d3c013981",
+                    "size": 521332
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/253/artifact/build/libs/ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "hash": "6d138b22b7d16a782e357f775c7ea4db",
+                    "size": 1168843
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/253/artifact/build/libs/ViaLegacy-3.0.10-SNAPSHOT-javadoc.jar",
+                    "file_name": "ViaLegacy-3.0.10-SNAPSHOT-javadoc.jar",
+                    "hash": "42e8fd574399cfb3bc28e35f9892beef",
+                    "size": 1760591
+                }
+            ]
+        },
+        {
+            "build_number": 254,
+            "version": "07da3a4",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/254/artifact/build/libs/ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "hash": "6d138b22b7d16a782e357f775c7ea4db",
+                    "size": 1168843
+                }
+            ]
+        },
+        {
+            "build_number": 255,
+            "version": "3.0.10",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/255/artifact/build/libs/ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "hash": "ded52fb508a8bfa0c5efe35df2d44f42",
+                    "size": 1168841
+                }
+            ]
+        },
+        {
+            "build_number": 256,
+            "version": "037ec0f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/256/artifact/build/libs/ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "hash": "87295e39943cccfb1f4e4f9ade1beaca",
+                    "size": 1168839
+                }
+            ]
+        },
+        {
+            "build_number": 257,
+            "version": "4816ee1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/257/artifact/build/libs/ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "hash": "d8bc5e8035f1afd63667b11032e1fc49",
+                    "size": 1168981
+                }
+            ]
+        },
+        {
+            "build_number": 258,
+            "version": "5a7a965",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/258/artifact/build/libs/ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "hash": "b8de5293053997e270f9e047fa13a892",
+                    "size": 1165409
+                }
+            ]
+        },
+        {
+            "build_number": 259,
+            "version": "0804cea",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/259/artifact/build/libs/ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "hash": "b3b87296105cb8fa3d4b66191b41a139",
+                    "size": 1165389
+                }
+            ]
+        },
+        {
+            "build_number": 260,
+            "version": "7ee04ec",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/260/artifact/build/libs/ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.10-SNAPSHOT.jar",
+                    "hash": "9067eea9dfa549c5926aa65d22074176",
+                    "size": 1165390
+                }
+            ]
+        },
+        {
+            "build_number": 261,
+            "version": "3.0.10",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/261/artifact/build/libs/ViaLegacy-3.0.10.jar",
+                    "file_name": "ViaLegacy-3.0.10.jar",
+                    "hash": "322d12b3f24d69a5d8bc87628ab3cde0",
+                    "size": 1165367
+                }
+            ]
+        },
+        {
+            "build_number": 262,
+            "version": "6b84842",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/262/artifact/build/libs/ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "hash": "313cd963e66ddbbc8edbebdc66bf34fd",
+                    "size": 1165392
+                }
+            ]
+        },
+        {
+            "build_number": 263,
+            "version": "72ed1b6",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/263/artifact/build/libs/ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "hash": "8f28c4fe67f4726b4616ec7cb3bff76f",
+                    "size": 1165390
+                }
+            ]
+        },
+        {
+            "build_number": 264,
+            "version": "40337a4",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/264/artifact/build/libs/ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "hash": "5f87c297ac8477436c7363cec00b7973",
+                    "size": 1165391
+                }
+            ]
+        },
+        {
+            "build_number": 265,
+            "version": "bb4dc31",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/265/artifact/build/libs/ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "hash": "c837c59119fc847ce6eaf9d764663b01",
+                    "size": 1165389
+                }
+            ]
+        },
+        {
+            "build_number": 266,
+            "version": "3.0.11",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/266/artifact/build/libs/ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "hash": "35551a4a667ca2ef9cf47dad7e0a5ca2",
+                    "size": 1165389
+                }
+            ]
+        },
+        {
+            "build_number": 267,
+            "version": "3.0.11",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/267/artifact/build/libs/ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "hash": "35551a4a667ca2ef9cf47dad7e0a5ca2",
+                    "size": 1165389
+                }
+            ]
+        },
+        {
+            "build_number": 268,
+            "version": "3.0.11",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/268/artifact/build/libs/ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "hash": "35551a4a667ca2ef9cf47dad7e0a5ca2",
+                    "size": 1165389
+                }
+            ]
+        },
+        {
+            "build_number": 269,
+            "version": "a4155e5",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/269/artifact/build/libs/ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "hash": "6ffcb6bf3518db08eaaec27821536111",
+                    "size": 1165389
+                }
+            ]
+        },
+        {
+            "build_number": 270,
+            "version": "9606f6d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/270/artifact/build/libs/ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "hash": "dc5526479a5f08a3ea47a4def4d2d404",
+                    "size": 1165391
+                }
+            ]
+        },
+        {
+            "build_number": 271,
+            "version": "214fa46",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/271/artifact/build/libs/ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "hash": "7cf1cbbcfa7669fde01ff1fddcaab035",
+                    "size": 1165390
+                }
+            ]
+        },
+        {
+            "build_number": 272,
+            "version": "53b1fe5",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/272/artifact/build/libs/ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "hash": "a9fb74cf1b9ef5466aeaf595660ea38c",
+                    "size": 1165390
+                }
+            ]
+        },
+        {
+            "build_number": 273,
+            "version": "e452cbe",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/273/artifact/build/libs/ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "hash": "f79a95183ea49aa7d811fcecc4b81e6d",
+                    "size": 1165388
+                }
+            ]
+        },
+        {
+            "build_number": 274,
+            "version": "3de1a6a",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/274/artifact/build/libs/ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "hash": "7f887a94ba00e929f7082d56b6732fc1",
+                    "size": 1165388
+                }
+            ]
+        },
+        {
+            "build_number": 275,
+            "version": "a419152",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/275/artifact/build/libs/ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "hash": "afd975cf960f4d9e028eec78b4caf5ef",
+                    "size": 1165389
+                }
+            ]
+        },
+        {
+            "build_number": 276,
+            "version": "d08bcf2",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/276/artifact/build/libs/ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "hash": "004117b96a6ce66d513d3831354bf212",
+                    "size": 1165391
+                }
+            ]
+        },
+        {
+            "build_number": 277,
+            "version": "6d42cd8",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/277/artifact/build/libs/ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "hash": "aa50aab319d05724e659318b06d91114",
+                    "size": 1165392
+                }
+            ]
+        },
+        {
+            "build_number": 278,
+            "version": "fdd4ba4",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/278/artifact/build/libs/ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.11-SNAPSHOT.jar",
+                    "hash": "87326ed59ac9ecbf2dd53d9d2c0335d5",
+                    "size": 1165390
+                }
+            ]
+        },
+        {
+            "build_number": 279,
+            "version": "3.0.11",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/279/artifact/build/libs/ViaLegacy-3.0.11.jar",
+                    "file_name": "ViaLegacy-3.0.11.jar",
+                    "hash": "61965c923a89f0162231d52b31cef1f4",
+                    "size": 1165367
+                }
+            ]
+        },
+        {
+            "build_number": 280,
+            "version": "f7017d9",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/280/artifact/build/libs/ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "hash": "acc60857fc144800d1d4dda313602f3a",
+                    "size": 1165390
+                }
+            ]
+        },
+        {
+            "build_number": 281,
+            "version": "6ca5080",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/281/artifact/build/libs/ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "hash": "09405c726e7b562690c8a96413cfd2d3",
+                    "size": 1165388
+                }
+            ]
+        },
+        {
+            "build_number": 282,
+            "version": "79e441b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/282/artifact/build/libs/ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "hash": "2a2d4df7e3b01c1f64daede118a2562a",
+                    "size": 1165388
+                }
+            ]
+        },
+        {
+            "build_number": 283,
+            "version": "d22a243",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/283/artifact/build/libs/ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "hash": "a5770e5afe3500f1dfde3b0efd99b519",
+                    "size": 1165389
+                }
+            ]
+        },
+        {
+            "build_number": 284,
+            "version": "6b40024",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/284/artifact/build/libs/ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "hash": "98f6ec97284792de42372123d4e750ef",
+                    "size": 1165390
+                }
+            ]
+        },
+        {
+            "build_number": 285,
+            "version": "1cb44e8",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/285/artifact/build/libs/ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "hash": "5a6a53192b122d3a89216b0b83f17750",
+                    "size": 1165391
+                }
+            ]
+        },
+        {
+            "build_number": 286,
+            "version": "fc6bfd6",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/286/artifact/build/libs/ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "hash": "73176179c1983598c586845e41fdae2f",
+                    "size": 1165391
+                }
+            ]
+        },
+        {
+            "build_number": 287,
+            "version": "421d751",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/287/artifact/build/libs/ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "hash": "2a6ed297adcd70a75677691a47707232",
+                    "size": 1165391
+                }
+            ]
+        },
+        {
+            "build_number": 288,
+            "version": "fe71a90",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/288/artifact/build/libs/ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "hash": "e7375f07679b7abdf32c80a25a95d7c5",
+                    "size": 1165388
+                }
+            ]
+        },
+        {
+            "build_number": 289,
+            "version": "a0f5ec8",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/289/artifact/build/libs/ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "hash": "529a97fa2c6222e6487f4eb40cc473ab",
+                    "size": 1165389
+                }
+            ]
+        },
+        {
+            "build_number": 290,
+            "version": "c90731b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/290/artifact/build/libs/ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "hash": "5ae699f280cab723c3c2947c8dbef19a",
+                    "size": 1165389
+                }
+            ]
+        },
+        {
+            "build_number": 291,
+            "version": "9d13cd3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/291/artifact/build/libs/ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "hash": "3e5a6b728c05e80be96a79be9d22d452",
+                    "size": 1165390
+                }
+            ]
+        },
+        {
+            "build_number": 292,
+            "version": "dae0824",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/292/artifact/build/libs/ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "hash": "eaaa0becc93f7554c02f00b306b7d024",
+                    "size": 1165390
+                }
+            ]
+        },
+        {
+            "build_number": 293,
+            "version": "71f6cfd",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/293/artifact/build/libs/ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "hash": "935a01beba34e1fa5e906b58668675a2",
+                    "size": 1165389
+                }
+            ]
+        },
+        {
+            "build_number": 294,
+            "version": "8f4247d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/294/artifact/build/libs/ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.12-SNAPSHOT.jar",
+                    "hash": "a06b7a0fc89c119b392a281002682c82",
+                    "size": 1165368
+                }
+            ]
+        },
+        {
+            "build_number": 295,
+            "version": "3.0.12",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/295/artifact/build/libs/ViaLegacy-3.0.12.jar",
+                    "file_name": "ViaLegacy-3.0.12.jar",
+                    "hash": "44de6b75db09cbdc44603b5ef37b46bc",
+                    "size": 1165344
+                }
+            ]
+        },
+        {
+            "build_number": 296,
+            "version": "454196f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/296/artifact/build/libs/ViaLegacy-3.0.13-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.13-SNAPSHOT.jar",
+                    "hash": "187d1c2030630404e1f38bb59c4c6046",
+                    "size": 1165369
+                }
+            ]
+        },
+        {
+            "build_number": 297,
+            "version": "a4f7f34",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/297/artifact/build/libs/ViaLegacy-3.0.13-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.13-SNAPSHOT.jar",
+                    "hash": "c3e1b0d4bedf47029a464968b2e3ea50",
+                    "size": 1165775
+                }
+            ]
+        },
+        {
+            "build_number": 298,
+            "version": "8d99206",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/298/artifact/build/libs/ViaLegacy-3.0.13-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.13-SNAPSHOT.jar",
+                    "hash": "7c0aa10d13f0cd88203e86558a4c4f64",
+                    "size": 1166009
+                }
+            ]
+        },
+        {
+            "build_number": 299,
+            "version": "ddf3975",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/299/artifact/build/libs/ViaLegacy-3.0.13-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.13-SNAPSHOT.jar",
+                    "hash": "35425c58e5c1b0740319124827ae5847",
+                    "size": 1166058
+                }
+            ]
+        },
+        {
+            "build_number": 300,
+            "version": "0f3706b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/300/artifact/build/libs/ViaLegacy-3.0.13-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.13-SNAPSHOT.jar",
+                    "hash": "868475d71b08d1203d94fc35408ef8e0",
+                    "size": 1167405
+                }
+            ]
+        },
+        {
+            "build_number": 301,
+            "version": "3.0.13",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/301/artifact/build/libs/ViaLegacy-3.0.13.jar",
+                    "file_name": "ViaLegacy-3.0.13.jar",
+                    "hash": "bedbb0b45fc76eeb5b62d105413c1063",
+                    "size": 1167382
+                }
+            ]
+        },
+        {
+            "build_number": 302,
+            "version": "d3c644b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/302/artifact/build/libs/ViaLegacy-3.0.14-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.14-SNAPSHOT.jar",
+                    "hash": "63c785cc73fa7fd6bb3abb683a4156ac",
+                    "size": 1167404
+                }
+            ]
+        },
+        {
+            "build_number": 303,
+            "version": "e5babf4",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/303/artifact/build/libs/ViaLegacy-3.0.14-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.14-SNAPSHOT.jar",
+                    "hash": "06ed754136bdac38fce59d9893816d73",
+                    "size": 1167376
+                }
+            ]
+        },
+        {
+            "build_number": 304,
+            "version": "f19fa2d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/304/artifact/build/libs/ViaLegacy-3.0.14-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.14-SNAPSHOT.jar",
+                    "hash": "f9c46a24a0bc532ee54ad44a15d990f7",
+                    "size": 1167328
+                }
+            ]
+        },
+        {
+            "build_number": 305,
+            "version": "e184d84",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/305/artifact/build/libs/ViaLegacy-3.0.14-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.14-SNAPSHOT.jar",
+                    "hash": "93311fd10662ccc2fc7f066a504aa0b5",
+                    "size": 1123230
+                }
+            ]
+        },
+        {
+            "build_number": 306,
+            "version": "05ef4de",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/306/artifact/build/libs/ViaLegacy-3.0.14-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.14-SNAPSHOT.jar",
+                    "hash": "3f255620ff17ae5b42afa3e41ca91419",
+                    "size": 1123231
+                }
+            ]
+        },
+        {
+            "build_number": 307,
+            "version": "a408d9f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/307/artifact/build/libs/ViaLegacy-3.0.14-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.14-SNAPSHOT.jar",
+                    "hash": "ea2e45ee6846e0b43f9a13a145d3a607",
+                    "size": 1123229
+                }
+            ]
+        },
+        {
+            "build_number": 308,
+            "version": "cbed69a",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/308/artifact/build/libs/ViaLegacy-3.0.14-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.14-SNAPSHOT.jar",
+                    "hash": "d7948f0ed1f88979dfee0a8dc29ab88b",
+                    "size": 1123229
+                }
+            ]
+        },
+        {
+            "build_number": 309,
+            "version": "22c7c98",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/309/artifact/build/libs/ViaLegacy-3.0.14-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.14-SNAPSHOT.jar",
+                    "hash": "b9603fb70613444675004d8182937f16",
+                    "size": 1123231
+                }
+            ]
+        },
+        {
+            "build_number": 310,
+            "version": "e3b4340",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/310/artifact/build/libs/ViaLegacy-3.0.14-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.14-SNAPSHOT.jar",
+                    "hash": "df64d60f1f2404926d8191db2c1ff938",
+                    "size": 1123228
+                }
+            ]
+        },
+        {
+            "build_number": 311,
+            "version": "9e60939",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/311/artifact/build/libs/ViaLegacy-3.0.14-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.14-SNAPSHOT.jar",
+                    "hash": "51e6152e167c26a2959a3cd8d9e53a73",
+                    "size": 1123231
+                }
+            ]
+        },
+        {
+            "build_number": 312,
+            "version": "8dd131c",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/312/artifact/build/libs/ViaLegacy-3.0.14-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.14-SNAPSHOT.jar",
+                    "hash": "e56e5f37b83e54f331de0d1f5409b9d0",
+                    "size": 1123231
+                }
+            ]
+        },
+        {
+            "build_number": 313,
+            "version": "ff083cd",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/313/artifact/build/libs/ViaLegacy-3.0.14-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.14-SNAPSHOT.jar",
+                    "hash": "5706b778a4e4df0e059fc866379ca4d3",
+                    "size": 1123231
+                }
+            ]
+        },
+        {
+            "build_number": 314,
+            "version": "3.0.14",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/314/artifact/build/libs/ViaLegacy-3.0.14.jar",
+                    "file_name": "ViaLegacy-3.0.14.jar",
+                    "hash": "8a025fbba4dc1ee35d384851dea730a4",
+                    "size": 1123208
+                }
+            ]
+        },
+        {
+            "build_number": 315,
+            "version": "d9eb75f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/315/artifact/build/libs/ViaLegacy-3.0.15-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.15-SNAPSHOT.jar",
+                    "hash": "88d507db7dfab4a77931b1e7dca6daf8",
+                    "size": 1123230
+                }
+            ]
+        },
+        {
+            "build_number": 316,
+            "version": "d431d28",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/316/artifact/build/libs/ViaLegacy-3.0.15-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.15-SNAPSHOT.jar",
+                    "hash": "71aed5b1f2a9bc1958bcb60b6cda27bc",
+                    "size": 1123232
+                }
+            ]
+        },
+        {
+            "build_number": 317,
+            "version": "18fac79",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/317/artifact/build/libs/ViaLegacy-3.0.15-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.15-SNAPSHOT.jar",
+                    "hash": "6ce6f4966ce0db056428a72e32604c3a",
+                    "size": 1123231
+                }
+            ]
+        },
+        {
+            "build_number": 318,
+            "version": "d855a4e",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/318/artifact/build/libs/ViaLegacy-3.0.15-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.15-SNAPSHOT.jar",
+                    "hash": "ebd2185008b657605a5108b593131ef6",
+                    "size": 1123231
+                }
+            ]
+        },
+        {
+            "build_number": 319,
+            "version": "6b81608",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/319/artifact/build/libs/ViaLegacy-3.0.15-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.15-SNAPSHOT.jar",
+                    "hash": "f0c4ce0054726acbb1546572a02f0e20",
+                    "size": 1123232
+                }
+            ]
+        },
+        {
+            "build_number": 320,
+            "version": "2106ad0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/320/artifact/build/libs/ViaLegacy-3.0.15-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.15-SNAPSHOT.jar",
+                    "hash": "e1b326dc02f59eae8e5e699d74a24fde",
+                    "size": 1123230
+                }
+            ]
+        },
+        {
+            "build_number": 321,
+            "version": "3.0.15",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/321/artifact/build/libs/ViaLegacy-3.0.15-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.15-SNAPSHOT.jar",
+                    "hash": "e1b326dc02f59eae8e5e699d74a24fde",
+                    "size": 1123230
+                }
+            ]
+        },
+        {
+            "build_number": 322,
+            "version": "584781b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/322/artifact/build/libs/ViaLegacy-3.0.15-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.15-SNAPSHOT.jar",
+                    "hash": "102f8d4b3703dcc9349fdc1eb86c3f50",
+                    "size": 1123238
+                }
+            ]
+        },
+        {
+            "build_number": 323,
+            "version": "eace7bf",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/323/artifact/build/libs/ViaLegacy-3.0.15-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.15-SNAPSHOT.jar",
+                    "hash": "5ac0fd8d05a2cd1520421b280a24ce2b",
+                    "size": 1123236
+                }
+            ]
+        },
+        {
+            "build_number": 324,
+            "version": "d0f3640",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/324/artifact/build/libs/ViaLegacy-3.0.15-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.15-SNAPSHOT.jar",
+                    "hash": "71f3bc1c9560df50a308104529dcfda0",
+                    "size": 1123239
+                }
+            ]
+        },
+        {
+            "build_number": 325,
+            "version": "1f233b5",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/325/artifact/build/libs/ViaLegacy-3.0.15-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.15-SNAPSHOT.jar",
+                    "hash": "87b229226747095c4412fa27a9ae07cb",
+                    "size": 1123236
+                }
+            ]
+        },
+        {
+            "build_number": 326,
+            "version": "3.0.15",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/326/artifact/build/libs/ViaLegacy-3.0.15.jar",
+                    "file_name": "ViaLegacy-3.0.15.jar",
+                    "hash": "0a0d3fb27f59668a4f24f5b7cd9f82a1",
+                    "size": 1123215
+                }
+            ]
+        },
+        {
+            "build_number": 327,
+            "version": "28492bd",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/327/artifact/build/libs/ViaLegacy-3.0.16-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.16-SNAPSHOT.jar",
+                    "hash": "077f5f9ba6f460c1c547efbe54dfcc7d",
+                    "size": 1123238
+                }
+            ]
+        },
+        {
+            "build_number": 328,
+            "version": "82ac7fe",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/328/artifact/build/libs/ViaLegacy-3.0.16-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.16-SNAPSHOT.jar",
+                    "hash": "9a35afc6435a5bad4682fd4bcc6d26fa",
+                    "size": 1123235
+                }
+            ]
+        },
+        {
+            "build_number": 329,
+            "version": "fdb0073",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/329/artifact/build/libs/ViaLegacy-3.0.16-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.16-SNAPSHOT.jar",
+                    "hash": "6bcbbc7645f273439e66025fd8ce7af7",
+                    "size": 1123237
+                }
+            ]
+        },
+        {
+            "build_number": 330,
+            "version": "339fb77",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/330/artifact/build/libs/ViaLegacy-3.0.16-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.16-SNAPSHOT.jar",
+                    "hash": "d874c11f58aea38d12c4d12e7b3252f6",
+                    "size": 1123238
+                }
+            ]
+        },
+        {
+            "build_number": 331,
+            "version": "0839f43",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/331/artifact/build/libs/ViaLegacy-3.0.16-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.16-SNAPSHOT.jar",
+                    "hash": "e62c1b23de0857f2da0559474b10c3f8",
+                    "size": 1123237
+                }
+            ]
+        },
+        {
+            "build_number": 332,
+            "version": "",
+            "artifacts": []
+        },
+        {
+            "build_number": 333,
+            "version": "055ad40",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/333/artifact/build/libs/ViaLegacy-3.0.16-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.16-SNAPSHOT.jar",
+                    "hash": "68f4954e80a316626a53a6c8e1d28cc9",
+                    "size": 1123213
+                }
+            ]
+        },
+        {
+            "build_number": 334,
+            "version": "3.0.16",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/334/artifact/build/libs/ViaLegacy-3.0.16.jar",
+                    "file_name": "ViaLegacy-3.0.16.jar",
+                    "hash": "2303700e7fcb98ee51dfeb1114134781",
+                    "size": 1123191
+                }
+            ]
+        },
+        {
+            "build_number": 335,
+            "version": "c6f1b9b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/335/artifact/build/libs/ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "hash": "c79f38870e958bc3f24924cb5ac64fe7",
+                    "size": 1123213
+                }
+            ]
+        },
+        {
+            "build_number": 336,
+            "version": "3.0.17",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/336/artifact/build/libs/ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "hash": "c79f38870e958bc3f24924cb5ac64fe7",
+                    "size": 1123213
+                }
+            ]
+        },
+        {
+            "build_number": 337,
+            "version": "3.0.17",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/337/artifact/build/libs/ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "hash": "c79f38870e958bc3f24924cb5ac64fe7",
+                    "size": 1123213
+                }
+            ]
+        },
+        {
+            "build_number": 338,
+            "version": "9f79583",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/338/artifact/build/libs/ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "hash": "20e4ac7a11dddb725aa9cbc9fa1b7fe8",
+                    "size": 1123214
+                }
+            ]
+        },
+        {
+            "build_number": 339,
+            "version": "2a24c59",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/339/artifact/build/libs/ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "hash": "51d243e4404838891a071d817afac295",
+                    "size": 1123213
+                }
+            ]
+        },
+        {
+            "build_number": 340,
+            "version": "abd882d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/340/artifact/build/libs/ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "hash": "f65e70600875aab074895d8fe59311d6",
+                    "size": 1123211
+                }
+            ]
+        },
+        {
+            "build_number": 341,
+            "version": "7ba2799",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/341/artifact/build/libs/ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "hash": "081ec487cc6852d463641d63d7bd2abd",
+                    "size": 1123214
+                }
+            ]
+        },
+        {
+            "build_number": 342,
+            "version": "62d8ef0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/342/artifact/build/libs/ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "hash": "25e3fbefd1c1ab7fe9a4b083c532a43d",
+                    "size": 1123212
+                }
+            ]
+        },
+        {
+            "build_number": 343,
+            "version": "f719f31",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/343/artifact/build/libs/ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "hash": "95c52e606b6c3c917033a06b1e9a517a",
+                    "size": 1123213
+                }
+            ]
+        },
+        {
+            "build_number": 344,
+            "version": "d37ec21",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/344/artifact/build/libs/ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "hash": "94ae98ce2e0d1949b58ee1132e811368",
+                    "size": 1123214
+                }
+            ]
+        },
+        {
+            "build_number": 345,
+            "version": "c99099f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/345/artifact/build/libs/ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "hash": "084322514892223bfc648e6a0fefe43a",
+                    "size": 1123213
+                }
+            ]
+        },
+        {
+            "build_number": 346,
+            "version": "b387679",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/346/artifact/build/libs/ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "hash": "e1b42c81b1139545bf08170381687b1a",
+                    "size": 1123215
+                }
+            ]
+        },
+        {
+            "build_number": 347,
+            "version": "79a423d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/347/artifact/build/libs/ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "hash": "daf3ba6f48a489c416f7dc5b059a0cb8",
+                    "size": 1123213
+                }
+            ]
+        },
+        {
+            "build_number": 348,
+            "version": "622e694",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/348/artifact/build/libs/ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "hash": "6f3d759a6c34eb8d5cee841e06abdd97",
+                    "size": 1123212
+                }
+            ]
+        },
+        {
+            "build_number": 349,
+            "version": "fb96e03",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/349/artifact/build/libs/ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "hash": "64946d583ac2951cfabf69b61b85295e",
+                    "size": 1123067
+                }
+            ]
+        },
+        {
+            "build_number": 350,
+            "version": "0186363",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/350/artifact/build/libs/ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "hash": "b8e026d756e485cd0006f3c4b20c76f2",
+                    "size": 1123068
+                }
+            ]
+        },
+        {
+            "build_number": 351,
+            "version": "a6e0dd2",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/351/artifact/build/libs/ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "hash": "7a747346715672fbcd7f9a66a9ff5281",
+                    "size": 1123066
+                }
+            ]
+        },
+        {
+            "build_number": 352,
+            "version": "654e9cc",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/352/artifact/build/libs/ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "hash": "25a6dbbca29966e4992a070d4d3bb509",
+                    "size": 1123066
+                }
+            ]
+        },
+        {
+            "build_number": 353,
+            "version": "5c4fa6a",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/353/artifact/build/libs/ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "hash": "cec43459c9b04f04587ea12180787db9",
+                    "size": 1123068
+                }
+            ]
+        },
+        {
+            "build_number": 354,
+            "version": "ab76277",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/354/artifact/build/libs/ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "hash": "f64a2bc819113129dce7b2de12cebc9f",
+                    "size": 1123066
+                }
+            ]
+        },
+        {
+            "build_number": 355,
+            "version": "540c934",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/355/artifact/build/libs/ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "hash": "7120df4d677fe12217652d5dde1ca507",
+                    "size": 1123067
+                }
+            ]
+        },
+        {
+            "build_number": 356,
+            "version": "15eda94",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/356/artifact/build/libs/ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.0.17-SNAPSHOT.jar",
+                    "hash": "5a7a770784923a548c54fdf3ee03f5d3",
+                    "size": 1123067
+                }
+            ]
+        },
+        {
+            "build_number": 357,
+            "version": "adbef03",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/357/artifact/build/libs/ViaLegacy-3.1.0-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.0-SNAPSHOT.jar",
+                    "hash": "eb8e27da6c55e8afda6616dd4937f7c6",
+                    "size": 1114608
+                }
+            ]
+        },
+        {
+            "build_number": 358,
+            "version": "7d765df",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/358/artifact/build/libs/ViaLegacy-3.1.0-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.0-SNAPSHOT.jar",
+                    "hash": "fba845b6512ef0348d128de1cfbf13db",
+                    "size": 1114612
+                }
+            ]
+        },
+        {
+            "build_number": 359,
+            "version": "bad7c67",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/359/artifact/build/libs/ViaLegacy-3.1.0-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.0-SNAPSHOT.jar",
+                    "hash": "dddb53febf3b0ddfb0f00e25af58312e",
+                    "size": 1114610
+                }
+            ]
+        },
+        {
+            "build_number": 360,
+            "version": "1de61fb",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/360/artifact/build/libs/ViaLegacy-3.1.0-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.0-SNAPSHOT.jar",
+                    "hash": "7b24fbdb18175860ce4258445bff53bb",
+                    "size": 1115032
+                }
+            ]
+        },
+        {
+            "build_number": 361,
+            "version": "3ffae02",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/361/artifact/build/libs/ViaLegacy-3.1.0-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.0-SNAPSHOT.jar",
+                    "hash": "d5bdd63c797e3703c08a88b9ab9146d3",
+                    "size": 1115032
+                }
+            ]
+        },
+        {
+            "build_number": 362,
+            "version": "dcf9a31",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/362/artifact/build/libs/ViaLegacy-3.1.0-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.0-SNAPSHOT.jar",
+                    "hash": "ad377ffc43ab6fa1bfbbcb237034b0e9",
+                    "size": 1115034
+                }
+            ]
+        },
+        {
+            "build_number": 363,
+            "version": "00b746d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/363/artifact/build/libs/ViaLegacy-3.1.0-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.0-SNAPSHOT.jar",
+                    "hash": "1d37e04ddbf7b3dbf8ff038c538245ee",
+                    "size": 1115032
+                }
+            ]
+        },
+        {
+            "build_number": 364,
+            "version": "608bb73",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/364/artifact/build/libs/ViaLegacy-3.1.0-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.0-SNAPSHOT.jar",
+                    "hash": "d6d09e87c56679265e37ec164d0e0db1",
+                    "size": 1115035
+                }
+            ]
+        },
+        {
+            "build_number": 365,
+            "version": "b7ea244",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/365/artifact/build/libs/ViaLegacy-3.1.0-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.0-SNAPSHOT.jar",
+                    "hash": "bf4bb4e5b5b91b713dcee2ee431738a7",
+                    "size": 1115032
+                }
+            ]
+        },
+        {
+            "build_number": 366,
+            "version": "3.1.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/366/artifact/build/libs/ViaLegacy-3.1.0.jar",
+                    "file_name": "ViaLegacy-3.1.0.jar",
+                    "hash": "2c8d67f90009ca3b66d3f51511bd0bb3",
+                    "size": 1115117
+                }
+            ]
+        },
+        {
+            "build_number": 367,
+            "version": "81ddb5d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/367/artifact/build/libs/ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "hash": "50af8fcbdba2652b0a42fffa76a3d8c4",
+                    "size": 1115143
+                }
+            ]
+        },
+        {
+            "build_number": 368,
+            "version": "8af2a48",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/368/artifact/build/libs/ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "hash": "658eeac9cf731eaecec20517d6768215",
+                    "size": 1115142
+                }
+            ]
+        },
+        {
+            "build_number": 369,
+            "version": "453ed16",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/369/artifact/build/libs/ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "hash": "ec9149417b12a02d749602778c202933",
+                    "size": 1115143
+                }
+            ]
+        },
+        {
+            "build_number": 370,
+            "version": "772c503",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/370/artifact/build/libs/ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "hash": "4d7c615f9c69f580ab349cee067c2330",
+                    "size": 1115141
+                }
+            ]
+        },
+        {
+            "build_number": 371,
+            "version": "7c35840",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/371/artifact/build/libs/ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "hash": "2a4986ae102eed06166da3c26f5b00de",
+                    "size": 1115142
+                }
+            ]
+        },
+        {
+            "build_number": 372,
+            "version": "3ad8736",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/372/artifact/build/libs/ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "hash": "d82ed59f2d40975be7ea8aeb22677cc6",
+                    "size": 1115142
+                }
+            ]
+        },
+        {
+            "build_number": 373,
+            "version": "aa4e2d3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/373/artifact/build/libs/ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "hash": "18e19011276d6872d9400aa32be63ac6",
+                    "size": 1115142
+                }
+            ]
+        },
+        {
+            "build_number": 374,
+            "version": "28fde5f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/374/artifact/build/libs/ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "hash": "068e505aaee18b91960f3cd6f127ef73",
+                    "size": 1115142
+                }
+            ]
+        },
+        {
+            "build_number": 375,
+            "version": "eeb5a54",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/375/artifact/build/libs/ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "hash": "313e4e537321af1bade4967ef94bc1f5",
+                    "size": 1115138
+                }
+            ]
+        },
+        {
+            "build_number": 376,
+            "version": "33c84f8",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/376/artifact/build/libs/ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "hash": "b468a40a7662495b75f99ac789b9b4d1",
+                    "size": 1115144
+                }
+            ]
+        },
+        {
+            "build_number": 377,
+            "version": "8ebdc72",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/377/artifact/build/libs/ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "hash": "2df6e70cb03cccc4b8f4f7d958741e19",
+                    "size": 1115143
+                }
+            ]
+        },
+        {
+            "build_number": 378,
+            "version": "3f7ecf6",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/378/artifact/build/libs/ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "hash": "10cec0b9154599e2aacb56a9b912853b",
+                    "size": 1115143
+                }
+            ]
+        },
+        {
+            "build_number": 379,
+            "version": "b82ac55",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/379/artifact/build/libs/ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "hash": "5b978c05dfcb7c310bdf461c986e7154",
+                    "size": 1115141
+                }
+            ]
+        },
+        {
+            "build_number": 380,
+            "version": "2cde10c",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/380/artifact/build/libs/ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "hash": "e4b0d21a7c0484c2fcc6b21b41612abc",
+                    "size": 1115142
+                }
+            ]
+        },
+        {
+            "build_number": 381,
+            "version": "08854b0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/381/artifact/build/libs/ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "hash": "375d165e7783c5f937d954e265fe11b0",
+                    "size": 1115141
+                }
+            ]
+        },
+        {
+            "build_number": 382,
+            "version": "92cd26b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/382/artifact/build/libs/ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "hash": "32fc2834adabbe6988c7222c51c6f72b",
+                    "size": 1115142
+                }
+            ]
         }
     ],
-    "prev_build_number": 246
+    "prev_build_number": 382
 }

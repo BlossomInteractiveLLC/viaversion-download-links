@@ -1,0 +1,929 @@
+{
+    "builds": [
+        {
+            "build_number": 1,
+            "version": "mc1182",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/1/artifact/viaforge-mc1182/build/libs/viaforge-mc1182-4.3.3-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1182-4.3.3-SNAPSHOT.jar",
+                    "hash": "5e60cb091033e0faff69da645d7169b9",
+                    "size": 9084128
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/1/artifact/viaforge-mc1171/build/libs/viaforge-mc1171-4.3.3-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1171-4.3.3-SNAPSHOT.jar",
+                    "hash": "f327a88d5434ace5a2cb541012ebefc9",
+                    "size": 9084129
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/1/artifact/viaforge-mc1192/build/libs/viaforge-mc1192-4.3.3-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1192-4.3.3-SNAPSHOT.jar",
+                    "hash": "f39b31c2cc580ec2e9fdd3c3e00caf81",
+                    "size": 9084182
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/1/artifact/viaforge-mc1194/build/libs/viaforge-mc1194-4.3.3-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1194-4.3.3-SNAPSHOT.jar",
+                    "hash": "21b2c1658c3b0a610e658b1d03718f08",
+                    "size": 9084599
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/1/artifact/viaforge-mc1201/build/libs/viaforge-mc1201-4.3.3-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1201-4.3.3-SNAPSHOT.jar",
+                    "hash": "d919a772d0aedd7de54f1da459305b69",
+                    "size": 9084640
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/1/artifact/viaforge-mc1204/build/libs/viaforge-mc1204-4.3.3-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1204-4.3.3-SNAPSHOT.jar",
+                    "hash": "1f6b8b02e4ee1e53ee72ff1db2263d88",
+                    "size": 9084831
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/1/artifact/viaforge-mc1206/build/libs/viaforge-mc1206-4.3.3-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1206-4.3.3-SNAPSHOT.jar",
+                    "hash": "0ba48865209a79898d57e78360493512",
+                    "size": 9098229
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/1/artifact/viaforge-mc12111/build/libs/viaforge-mc12111-4.3.3-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc12111-4.3.3-SNAPSHOT.jar",
+                    "hash": "a957e5dfb50236767737b038110d64d6",
+                    "size": 9098915
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/1/artifact/viaforge-mc1165/build/libs/viaforge-mc1165-4.3.3-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1165-4.3.3-SNAPSHOT.jar",
+                    "hash": "9ddc1e7a0dfc072de1d3a019c16b4d5c",
+                    "size": 9312203
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/1/artifact/viaforge-mc1122/build/libs/viaforge-mc1122-4.3.3-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1122-4.3.3-SNAPSHOT.jar",
+                    "hash": "3cd20a68d7ecc9c74a43ff5824edcd42",
+                    "size": 10266767
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/1/artifact/viaforge-mc189/build/libs/viaforge-mc189-4.3.3-SNAPSHOT-dev.jar",
+                    "file_name": "viaforge-mc189-4.3.3-SNAPSHOT-dev.jar",
+                    "hash": "8eb48a55de24bdc6016110dea8a848df",
+                    "size": 12742566
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/1/artifact/viaforge-mc189/build/libs/viaforge-mc189-4.3.3-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc189-4.3.3-SNAPSHOT.jar",
+                    "hash": "9645e2cdf604c16a6f33364b7c7746c2",
+                    "size": 12743800
+                }
+            ]
+        },
+        {
+            "build_number": 2,
+            "version": "fc78c49",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/2/artifact/viaforge-mc1182/build/libs/viaforge-mc1182-4.3.3-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1182-4.3.3-SNAPSHOT.jar",
+                    "hash": "58fed02cf18d2e3cee50f0ccf4ee39e9",
+                    "size": 9084128
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/2/artifact/viaforge-mc1171/build/libs/viaforge-mc1171-4.3.3-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1171-4.3.3-SNAPSHOT.jar",
+                    "hash": "cf981278ef35f4a79779a23b91afb653",
+                    "size": 9084129
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/2/artifact/viaforge-mc1192/build/libs/viaforge-mc1192-4.3.3-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1192-4.3.3-SNAPSHOT.jar",
+                    "hash": "d3b590931701510eaf42074000d7e8aa",
+                    "size": 9084182
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/2/artifact/viaforge-mc1194/build/libs/viaforge-mc1194-4.3.3-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1194-4.3.3-SNAPSHOT.jar",
+                    "hash": "4666b9c7a50b198dbacd8e52cd30316a",
+                    "size": 9084599
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/2/artifact/viaforge-mc1201/build/libs/viaforge-mc1201-4.3.3-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1201-4.3.3-SNAPSHOT.jar",
+                    "hash": "ed5ec2a0773c0db1f583e9236b426e3e",
+                    "size": 9084640
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/2/artifact/viaforge-mc1204/build/libs/viaforge-mc1204-4.3.3-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1204-4.3.3-SNAPSHOT.jar",
+                    "hash": "c21485cc15a20554216448a8966cdaf2",
+                    "size": 9084831
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/2/artifact/viaforge-mc1206/build/libs/viaforge-mc1206-4.3.3-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1206-4.3.3-SNAPSHOT.jar",
+                    "hash": "3f13e26c50a92727cf6c6be173bd452f",
+                    "size": 9098229
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/2/artifact/viaforge-mc12111/build/libs/viaforge-mc12111-4.3.3-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc12111-4.3.3-SNAPSHOT.jar",
+                    "hash": "4f05dba27917f5e6839871ac98804278",
+                    "size": 9098915
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/2/artifact/viaforge-mc1165/build/libs/viaforge-mc1165-4.3.3-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1165-4.3.3-SNAPSHOT.jar",
+                    "hash": "72c62387f40df0af7350e82c62ebb092",
+                    "size": 9312203
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/2/artifact/viaforge-mc1122/build/libs/viaforge-mc1122-4.3.3-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1122-4.3.3-SNAPSHOT.jar",
+                    "hash": "b91c0fc3e2c3f962597372f5490be95d",
+                    "size": 10266767
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/2/artifact/viaforge-mc189/build/libs/viaforge-mc189-4.3.3-SNAPSHOT-dev.jar",
+                    "file_name": "viaforge-mc189-4.3.3-SNAPSHOT-dev.jar",
+                    "hash": "46c192d2b768d4106e6d2f818ee556df",
+                    "size": 12742566
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/2/artifact/viaforge-mc189/build/libs/viaforge-mc189-4.3.3-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc189-4.3.3-SNAPSHOT.jar",
+                    "hash": "be38d689a9fe77e85e869b9fc9e8cf18",
+                    "size": 12743800
+                }
+            ]
+        },
+        {
+            "build_number": 3,
+            "version": "f0e7a3b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/3/artifact/viaforge-mc1182/build/libs/viaforge-mc1182-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1182-4.4.0-SNAPSHOT.jar",
+                    "hash": "82cb25b1dcaabd7cd532a03da047d0ca",
+                    "size": 9084128
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/3/artifact/viaforge-mc1171/build/libs/viaforge-mc1171-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1171-4.4.0-SNAPSHOT.jar",
+                    "hash": "50e6e7e2435cbe8f50329cd822783a94",
+                    "size": 9084130
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/3/artifact/viaforge-mc1192/build/libs/viaforge-mc1192-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1192-4.4.0-SNAPSHOT.jar",
+                    "hash": "0a21fcbf38821f0f5367e47f3827ce7c",
+                    "size": 9084182
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/3/artifact/viaforge-mc1194/build/libs/viaforge-mc1194-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1194-4.4.0-SNAPSHOT.jar",
+                    "hash": "f02026d82d61afe5feb1285f58b58601",
+                    "size": 9084599
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/3/artifact/viaforge-mc1201/build/libs/viaforge-mc1201-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1201-4.4.0-SNAPSHOT.jar",
+                    "hash": "b58b8e27ca70c57c0945de5f2f470694",
+                    "size": 9084640
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/3/artifact/viaforge-mc1204/build/libs/viaforge-mc1204-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1204-4.4.0-SNAPSHOT.jar",
+                    "hash": "9b5cdcf2d3d60d5b447d253de6f5a8cf",
+                    "size": 9084831
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/3/artifact/viaforge-mc1206/build/libs/viaforge-mc1206-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1206-4.4.0-SNAPSHOT.jar",
+                    "hash": "27b956bda52722f3ef26d71a3ef57170",
+                    "size": 9098230
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/3/artifact/viaforge-mc12111/build/libs/viaforge-mc12111-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc12111-4.4.0-SNAPSHOT.jar",
+                    "hash": "ad5bfa853ea8c9cf0e240f90b54c0015",
+                    "size": 9098915
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/3/artifact/viaforge-mc1165/build/libs/viaforge-mc1165-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1165-4.4.0-SNAPSHOT.jar",
+                    "hash": "7f956288485f039cd8ab459052a723b8",
+                    "size": 9312206
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/3/artifact/viaforge-mc1122/build/libs/viaforge-mc1122-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1122-4.4.0-SNAPSHOT.jar",
+                    "hash": "2380ef1f7eb223b0bd52904f1a14bbf8",
+                    "size": 10266769
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/3/artifact/viaforge-mc189/build/libs/viaforge-mc189-4.4.0-SNAPSHOT-dev.jar",
+                    "file_name": "viaforge-mc189-4.4.0-SNAPSHOT-dev.jar",
+                    "hash": "ab3a17a218d194efe4ff32ce45d85f6e",
+                    "size": 12742568
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/3/artifact/viaforge-mc189/build/libs/viaforge-mc189-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc189-4.4.0-SNAPSHOT.jar",
+                    "hash": "1309c525433162abab4ac588ded6686a",
+                    "size": 12743802
+                }
+            ]
+        },
+        {
+            "build_number": 4,
+            "version": "ce217e9",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/4/artifact/viaforge-mc1182/build/libs/viaforge-mc1182-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1182-4.4.0-SNAPSHOT.jar",
+                    "hash": "82cb25b1dcaabd7cd532a03da047d0ca",
+                    "size": 9084128
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/4/artifact/viaforge-mc1171/build/libs/viaforge-mc1171-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1171-4.4.0-SNAPSHOT.jar",
+                    "hash": "50e6e7e2435cbe8f50329cd822783a94",
+                    "size": 9084130
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/4/artifact/viaforge-mc1192/build/libs/viaforge-mc1192-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1192-4.4.0-SNAPSHOT.jar",
+                    "hash": "0a21fcbf38821f0f5367e47f3827ce7c",
+                    "size": 9084182
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/4/artifact/viaforge-mc1194/build/libs/viaforge-mc1194-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1194-4.4.0-SNAPSHOT.jar",
+                    "hash": "f02026d82d61afe5feb1285f58b58601",
+                    "size": 9084599
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/4/artifact/viaforge-mc1201/build/libs/viaforge-mc1201-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1201-4.4.0-SNAPSHOT.jar",
+                    "hash": "b58b8e27ca70c57c0945de5f2f470694",
+                    "size": 9084640
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/4/artifact/viaforge-mc1204/build/libs/viaforge-mc1204-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1204-4.4.0-SNAPSHOT.jar",
+                    "hash": "9b5cdcf2d3d60d5b447d253de6f5a8cf",
+                    "size": 9084831
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/4/artifact/viaforge-mc1206/build/libs/viaforge-mc1206-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1206-4.4.0-SNAPSHOT.jar",
+                    "hash": "27b956bda52722f3ef26d71a3ef57170",
+                    "size": 9098230
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/4/artifact/viaforge-mc12111/build/libs/viaforge-mc12111-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc12111-4.4.0-SNAPSHOT.jar",
+                    "hash": "ad5bfa853ea8c9cf0e240f90b54c0015",
+                    "size": 9098915
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/4/artifact/viaforge-mc1165/build/libs/viaforge-mc1165-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1165-4.4.0-SNAPSHOT.jar",
+                    "hash": "7f956288485f039cd8ab459052a723b8",
+                    "size": 9312206
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/4/artifact/viaforge-mc1122/build/libs/viaforge-mc1122-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1122-4.4.0-SNAPSHOT.jar",
+                    "hash": "2380ef1f7eb223b0bd52904f1a14bbf8",
+                    "size": 10266769
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/4/artifact/viaforge-mc189/build/libs/viaforge-mc189-4.4.0-SNAPSHOT-dev.jar",
+                    "file_name": "viaforge-mc189-4.4.0-SNAPSHOT-dev.jar",
+                    "hash": "ab3a17a218d194efe4ff32ce45d85f6e",
+                    "size": 12742568
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/4/artifact/viaforge-mc189/build/libs/viaforge-mc189-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc189-4.4.0-SNAPSHOT.jar",
+                    "hash": "1309c525433162abab4ac588ded6686a",
+                    "size": 12743802
+                }
+            ]
+        },
+        {
+            "build_number": 5,
+            "version": "mc1182",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/5/artifact/viaforge-mc1182/build/libs/viaforge-mc1182-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1182-4.4.0+unknown.jar",
+                    "hash": "6814e66406d8c65cdf66d0d23c02809e",
+                    "size": 9627110
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/5/artifact/viaforge-mc1171/build/libs/viaforge-mc1171-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1171-4.4.0+unknown.jar",
+                    "hash": "3bc0a5d6b33993120de165926f1ce0c1",
+                    "size": 9627112
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/5/artifact/viaforge-mc1192/build/libs/viaforge-mc1192-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1192-4.4.0+unknown.jar",
+                    "hash": "4e010b566e483ea10e21113d79ce0d64",
+                    "size": 9627164
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/5/artifact/viaforge-mc1194/build/libs/viaforge-mc1194-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1194-4.4.0+unknown.jar",
+                    "hash": "1fde3f6514de7416d8871e1d0880269a",
+                    "size": 9627582
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/5/artifact/viaforge-mc1201/build/libs/viaforge-mc1201-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1201-4.4.0+unknown.jar",
+                    "hash": "2d8448b469b355026fc873fb0fb65bbf",
+                    "size": 9627621
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/5/artifact/viaforge-mc1204/build/libs/viaforge-mc1204-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1204-4.4.0+unknown.jar",
+                    "hash": "a1a788385c485a5a518e0e2a8577281a",
+                    "size": 9627813
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/5/artifact/viaforge-mc1206/build/libs/viaforge-mc1206-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1206-4.4.0+unknown.jar",
+                    "hash": "3565a47e93ec1a9456dfa567bb8f2922",
+                    "size": 9640683
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/5/artifact/viaforge-mc12111/build/libs/viaforge-mc12111-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc12111-4.4.0+unknown.jar",
+                    "hash": "3d0a7f958fd91384216d324945e2f33c",
+                    "size": 9641370
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/5/artifact/viaforge-mc1165/build/libs/viaforge-mc1165-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1165-4.4.0+unknown.jar",
+                    "hash": "f978a08bacf636edb95c4ca5a892fe2e",
+                    "size": 9856987
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/5/artifact/viaforge-mc1122/build/libs/viaforge-mc1122-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1122-4.4.0-SNAPSHOT.jar",
+                    "hash": "2380ef1f7eb223b0bd52904f1a14bbf8",
+                    "size": 10266769
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/5/artifact/viaforge-mc189/build/libs/viaforge-mc189-4.4.0-SNAPSHOT-dev.jar",
+                    "file_name": "viaforge-mc189-4.4.0-SNAPSHOT-dev.jar",
+                    "hash": "ab3a17a218d194efe4ff32ce45d85f6e",
+                    "size": 12742568
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/5/artifact/viaforge-mc189/build/libs/viaforge-mc189-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc189-4.4.0-SNAPSHOT.jar",
+                    "hash": "1309c525433162abab4ac588ded6686a",
+                    "size": 12743802
+                }
+            ]
+        },
+        {
+            "build_number": 6,
+            "version": "mc1182",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/6/artifact/viaforge-mc1182/build/libs/viaforge-mc1182-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1182-4.4.0+unknown.jar",
+                    "hash": "fe69dcad9218b51c02976ff090e5f12a",
+                    "size": 9627110
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/6/artifact/viaforge-mc1171/build/libs/viaforge-mc1171-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1171-4.4.0+unknown.jar",
+                    "hash": "5e1a9c6bfb0b5753deb0fc788f572cf5",
+                    "size": 9627112
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/6/artifact/viaforge-mc1192/build/libs/viaforge-mc1192-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1192-4.4.0+unknown.jar",
+                    "hash": "551e09340a61ede2b58b1a448504e189",
+                    "size": 9627164
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/6/artifact/viaforge-mc1194/build/libs/viaforge-mc1194-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1194-4.4.0+unknown.jar",
+                    "hash": "e635bd16de00a164822e3b49d2af76e9",
+                    "size": 9627582
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/6/artifact/viaforge-mc1201/build/libs/viaforge-mc1201-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1201-4.4.0+unknown.jar",
+                    "hash": "790a852c4cb6f760ebe651638d2f143c",
+                    "size": 9627621
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/6/artifact/viaforge-mc1204/build/libs/viaforge-mc1204-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1204-4.4.0+unknown.jar",
+                    "hash": "868048afe4c0718245fde136a2b37c7e",
+                    "size": 9627813
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/6/artifact/viaforge-mc1206/build/libs/viaforge-mc1206-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1206-4.4.0+unknown.jar",
+                    "hash": "b165f5aa110d1cc898410c108cb9887b",
+                    "size": 9640683
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/6/artifact/viaforge-mc12111/build/libs/viaforge-mc12111-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc12111-4.4.0+unknown.jar",
+                    "hash": "16e97e70e9f38713f76ae6df900d7451",
+                    "size": 9641370
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/6/artifact/viaforge-mc1165/build/libs/viaforge-mc1165-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1165-4.4.0+unknown.jar",
+                    "hash": "5ee660d8295cc25aa2ce02f7fd9ad185",
+                    "size": 9856987
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/6/artifact/viaforge-mc1122/build/libs/viaforge-mc1122-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1122-4.4.0-SNAPSHOT.jar",
+                    "hash": "2380ef1f7eb223b0bd52904f1a14bbf8",
+                    "size": 10266769
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/6/artifact/viaforge-mc189/build/libs/viaforge-mc189-4.4.0-SNAPSHOT-dev.jar",
+                    "file_name": "viaforge-mc189-4.4.0-SNAPSHOT-dev.jar",
+                    "hash": "ab3a17a218d194efe4ff32ce45d85f6e",
+                    "size": 12742568
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/6/artifact/viaforge-mc189/build/libs/viaforge-mc189-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc189-4.4.0-SNAPSHOT.jar",
+                    "hash": "1309c525433162abab4ac588ded6686a",
+                    "size": 12743802
+                }
+            ]
+        },
+        {
+            "build_number": 7,
+            "version": "mc1182",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/7/artifact/viaforge-mc1182/build/libs/viaforge-mc1182-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1182-4.4.0+unknown.jar",
+                    "hash": "fe69dcad9218b51c02976ff090e5f12a",
+                    "size": 9627110
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/7/artifact/viaforge-mc1171/build/libs/viaforge-mc1171-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1171-4.4.0+unknown.jar",
+                    "hash": "5e1a9c6bfb0b5753deb0fc788f572cf5",
+                    "size": 9627112
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/7/artifact/viaforge-mc1192/build/libs/viaforge-mc1192-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1192-4.4.0+unknown.jar",
+                    "hash": "551e09340a61ede2b58b1a448504e189",
+                    "size": 9627164
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/7/artifact/viaforge-mc1194/build/libs/viaforge-mc1194-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1194-4.4.0+unknown.jar",
+                    "hash": "e635bd16de00a164822e3b49d2af76e9",
+                    "size": 9627582
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/7/artifact/viaforge-mc1201/build/libs/viaforge-mc1201-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1201-4.4.0+unknown.jar",
+                    "hash": "790a852c4cb6f760ebe651638d2f143c",
+                    "size": 9627621
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/7/artifact/viaforge-mc1204/build/libs/viaforge-mc1204-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1204-4.4.0+unknown.jar",
+                    "hash": "868048afe4c0718245fde136a2b37c7e",
+                    "size": 9627813
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/7/artifact/viaforge-mc1206/build/libs/viaforge-mc1206-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1206-4.4.0+unknown.jar",
+                    "hash": "b165f5aa110d1cc898410c108cb9887b",
+                    "size": 9640683
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/7/artifact/viaforge-mc12111/build/libs/viaforge-mc12111-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc12111-4.4.0+unknown.jar",
+                    "hash": "16e97e70e9f38713f76ae6df900d7451",
+                    "size": 9641370
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/7/artifact/viaforge-mc1165/build/libs/viaforge-mc1165-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1165-4.4.0+unknown.jar",
+                    "hash": "5ee660d8295cc25aa2ce02f7fd9ad185",
+                    "size": 9856987
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/7/artifact/viaforge-mc1122/build/libs/viaforge-mc1122-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1122-4.4.0-SNAPSHOT.jar",
+                    "hash": "2380ef1f7eb223b0bd52904f1a14bbf8",
+                    "size": 10266769
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/7/artifact/viaforge-mc189/build/libs/viaforge-mc189-4.4.0-SNAPSHOT-dev.jar",
+                    "file_name": "viaforge-mc189-4.4.0-SNAPSHOT-dev.jar",
+                    "hash": "ab3a17a218d194efe4ff32ce45d85f6e",
+                    "size": 12742568
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/7/artifact/viaforge-mc189/build/libs/viaforge-mc189-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc189-4.4.0-SNAPSHOT.jar",
+                    "hash": "1309c525433162abab4ac588ded6686a",
+                    "size": 12743802
+                }
+            ]
+        },
+        {
+            "build_number": 8,
+            "version": "mc1182",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/8/artifact/viaforge-mc1182/build/libs/viaforge-mc1182-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1182-4.4.0+unknown.jar",
+                    "hash": "793e74366b76db74f246e02554c584b5",
+                    "size": 9627110
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/8/artifact/viaforge-mc1171/build/libs/viaforge-mc1171-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1171-4.4.0+unknown.jar",
+                    "hash": "958daa637990ebb28a4603ea304cafba",
+                    "size": 9627112
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/8/artifact/viaforge-mc1192/build/libs/viaforge-mc1192-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1192-4.4.0+unknown.jar",
+                    "hash": "ad368cf38f08c8b6c8540a7a25fc8791",
+                    "size": 9627164
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/8/artifact/viaforge-mc1194/build/libs/viaforge-mc1194-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1194-4.4.0+unknown.jar",
+                    "hash": "8d230b940841f6dad804ad5d3fc5d9ef",
+                    "size": 9627582
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/8/artifact/viaforge-mc1201/build/libs/viaforge-mc1201-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1201-4.4.0+unknown.jar",
+                    "hash": "6a57c43170842a3741ad4a731db52b9a",
+                    "size": 9627621
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/8/artifact/viaforge-mc1204/build/libs/viaforge-mc1204-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1204-4.4.0+unknown.jar",
+                    "hash": "8ee64cdd78fc001bebc4825c35ad2bd7",
+                    "size": 9627813
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/8/artifact/viaforge-mc1206/build/libs/viaforge-mc1206-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1206-4.4.0+unknown.jar",
+                    "hash": "9da8349fc5c977b0d3eb4e42cfa08105",
+                    "size": 9640683
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/8/artifact/viaforge-mc12111/build/libs/viaforge-mc12111-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc12111-4.4.0+unknown.jar",
+                    "hash": "7406420a0f0a9accef81153c6f5d9396",
+                    "size": 9641370
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/8/artifact/viaforge-mc1165/build/libs/viaforge-mc1165-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1165-4.4.0+unknown.jar",
+                    "hash": "9ffda4b2b3b878332f8c5c2fe659130c",
+                    "size": 9856987
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/8/artifact/viaforge-mc1122/build/libs/viaforge-mc1122-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc1122-4.4.0-SNAPSHOT.jar",
+                    "hash": "2380ef1f7eb223b0bd52904f1a14bbf8",
+                    "size": 10266769
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/8/artifact/viaforge-mc189/build/libs/viaforge-mc189-4.4.0-SNAPSHOT-dev.jar",
+                    "file_name": "viaforge-mc189-4.4.0-SNAPSHOT-dev.jar",
+                    "hash": "ab3a17a218d194efe4ff32ce45d85f6e",
+                    "size": 12742568
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/8/artifact/viaforge-mc189/build/libs/viaforge-mc189-4.4.0-SNAPSHOT.jar",
+                    "file_name": "viaforge-mc189-4.4.0-SNAPSHOT.jar",
+                    "hash": "1309c525433162abab4ac588ded6686a",
+                    "size": 12743802
+                }
+            ]
+        },
+        {
+            "build_number": 9,
+            "version": "mc1182",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/9/artifact/viaforge-mc1182/build/libs/viaforge-mc1182-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1182-4.4.0+unknown.jar",
+                    "hash": "955a23d858aeb674b2f854062fb4f01c",
+                    "size": 9627110
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/9/artifact/viaforge-mc1171/build/libs/viaforge-mc1171-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1171-4.4.0+unknown.jar",
+                    "hash": "ae31062ed9c72b7154f658db92a8f674",
+                    "size": 9627112
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/9/artifact/viaforge-mc1192/build/libs/viaforge-mc1192-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1192-4.4.0+unknown.jar",
+                    "hash": "aba49e5e19238e35aa8f59aa9005f474",
+                    "size": 9627164
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/9/artifact/viaforge-mc1194/build/libs/viaforge-mc1194-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1194-4.4.0+unknown.jar",
+                    "hash": "9244722b7e2f5e9d82ed1c6862c9f7e1",
+                    "size": 9627582
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/9/artifact/viaforge-mc1201/build/libs/viaforge-mc1201-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1201-4.4.0+unknown.jar",
+                    "hash": "c0d5e7ae3569f3a7ac96f0c6e7a9fbe2",
+                    "size": 9627621
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/9/artifact/viaforge-mc1204/build/libs/viaforge-mc1204-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1204-4.4.0+unknown.jar",
+                    "hash": "fbe5cd266252a16399e179598b8d96dc",
+                    "size": 9627813
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/9/artifact/viaforge-mc1206/build/libs/viaforge-mc1206-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1206-4.4.0+unknown.jar",
+                    "hash": "112b8fdf405949c8acc515bfc38c599b",
+                    "size": 9640683
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/9/artifact/viaforge-mc12111/build/libs/viaforge-mc12111-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc12111-4.4.0+unknown.jar",
+                    "hash": "aeb7631c7e3061fefa0d3291e2442137",
+                    "size": 9641370
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/9/artifact/viaforge-mc1165/build/libs/viaforge-mc1165-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1165-4.4.0+unknown.jar",
+                    "hash": "fd28f6f94757aa1e18253da93431df9e",
+                    "size": 9856987
+                }
+            ]
+        },
+        {
+            "build_number": 10,
+            "version": "mc1182",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/10/artifact/viaforge-mc1182/build/libs/viaforge-mc1182-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1182-4.4.0+unknown.jar",
+                    "hash": "955a23d858aeb674b2f854062fb4f01c",
+                    "size": 9627110
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/10/artifact/viaforge-mc1171/build/libs/viaforge-mc1171-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1171-4.4.0+unknown.jar",
+                    "hash": "ae31062ed9c72b7154f658db92a8f674",
+                    "size": 9627112
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/10/artifact/viaforge-mc1192/build/libs/viaforge-mc1192-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1192-4.4.0+unknown.jar",
+                    "hash": "aba49e5e19238e35aa8f59aa9005f474",
+                    "size": 9627164
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/10/artifact/viaforge-mc1194/build/libs/viaforge-mc1194-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1194-4.4.0+unknown.jar",
+                    "hash": "9244722b7e2f5e9d82ed1c6862c9f7e1",
+                    "size": 9627582
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/10/artifact/viaforge-mc1201/build/libs/viaforge-mc1201-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1201-4.4.0+unknown.jar",
+                    "hash": "c0d5e7ae3569f3a7ac96f0c6e7a9fbe2",
+                    "size": 9627621
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/10/artifact/viaforge-mc1204/build/libs/viaforge-mc1204-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1204-4.4.0+unknown.jar",
+                    "hash": "fbe5cd266252a16399e179598b8d96dc",
+                    "size": 9627813
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/10/artifact/viaforge-mc1206/build/libs/viaforge-mc1206-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1206-4.4.0+unknown.jar",
+                    "hash": "112b8fdf405949c8acc515bfc38c599b",
+                    "size": 9640683
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/10/artifact/viaforge-mc12111/build/libs/viaforge-mc12111-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc12111-4.4.0+unknown.jar",
+                    "hash": "aeb7631c7e3061fefa0d3291e2442137",
+                    "size": 9641370
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/10/artifact/viaforge-mc1165/build/libs/viaforge-mc1165-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1165-4.4.0+unknown.jar",
+                    "hash": "fd28f6f94757aa1e18253da93431df9e",
+                    "size": 9856987
+                }
+            ]
+        },
+        {
+            "build_number": 11,
+            "version": "mc1182",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/11/artifact/viaforge-mc1182/build/libs/viaforge-mc1182-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1182-4.4.0+unknown.jar",
+                    "hash": "955a23d858aeb674b2f854062fb4f01c",
+                    "size": 9627110
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/11/artifact/viaforge-mc1171/build/libs/viaforge-mc1171-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1171-4.4.0+unknown.jar",
+                    "hash": "ae31062ed9c72b7154f658db92a8f674",
+                    "size": 9627112
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/11/artifact/viaforge-mc1192/build/libs/viaforge-mc1192-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1192-4.4.0+unknown.jar",
+                    "hash": "aba49e5e19238e35aa8f59aa9005f474",
+                    "size": 9627164
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/11/artifact/viaforge-mc1194/build/libs/viaforge-mc1194-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1194-4.4.0+unknown.jar",
+                    "hash": "9244722b7e2f5e9d82ed1c6862c9f7e1",
+                    "size": 9627582
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/11/artifact/viaforge-mc1201/build/libs/viaforge-mc1201-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1201-4.4.0+unknown.jar",
+                    "hash": "c0d5e7ae3569f3a7ac96f0c6e7a9fbe2",
+                    "size": 9627621
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/11/artifact/viaforge-mc1204/build/libs/viaforge-mc1204-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1204-4.4.0+unknown.jar",
+                    "hash": "fbe5cd266252a16399e179598b8d96dc",
+                    "size": 9627813
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/11/artifact/viaforge-mc1206/build/libs/viaforge-mc1206-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1206-4.4.0+unknown.jar",
+                    "hash": "112b8fdf405949c8acc515bfc38c599b",
+                    "size": 9640683
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/11/artifact/viaforge-mc12111/build/libs/viaforge-mc12111-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc12111-4.4.0+unknown.jar",
+                    "hash": "aeb7631c7e3061fefa0d3291e2442137",
+                    "size": 9641370
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/11/artifact/viaforge-mc1165/build/libs/viaforge-mc1165-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1165-4.4.0+unknown.jar",
+                    "hash": "fd28f6f94757aa1e18253da93431df9e",
+                    "size": 9856987
+                }
+            ]
+        },
+        {
+            "build_number": 12,
+            "version": "mc1182",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/12/artifact/viaforge-mc1182/build/libs/viaforge-mc1182-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1182-4.4.0+unknown.jar",
+                    "hash": "955a23d858aeb674b2f854062fb4f01c",
+                    "size": 9627110
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/12/artifact/viaforge-mc1171/build/libs/viaforge-mc1171-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1171-4.4.0+unknown.jar",
+                    "hash": "ae31062ed9c72b7154f658db92a8f674",
+                    "size": 9627112
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/12/artifact/viaforge-mc1192/build/libs/viaforge-mc1192-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1192-4.4.0+unknown.jar",
+                    "hash": "aba49e5e19238e35aa8f59aa9005f474",
+                    "size": 9627164
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/12/artifact/viaforge-mc1194/build/libs/viaforge-mc1194-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1194-4.4.0+unknown.jar",
+                    "hash": "9244722b7e2f5e9d82ed1c6862c9f7e1",
+                    "size": 9627582
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/12/artifact/viaforge-mc1201/build/libs/viaforge-mc1201-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1201-4.4.0+unknown.jar",
+                    "hash": "c0d5e7ae3569f3a7ac96f0c6e7a9fbe2",
+                    "size": 9627621
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/12/artifact/viaforge-mc1204/build/libs/viaforge-mc1204-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1204-4.4.0+unknown.jar",
+                    "hash": "fbe5cd266252a16399e179598b8d96dc",
+                    "size": 9627813
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/12/artifact/viaforge-mc1206/build/libs/viaforge-mc1206-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1206-4.4.0+unknown.jar",
+                    "hash": "112b8fdf405949c8acc515bfc38c599b",
+                    "size": 9640683
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/12/artifact/viaforge-mc12111/build/libs/viaforge-mc12111-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc12111-4.4.0+unknown.jar",
+                    "hash": "aeb7631c7e3061fefa0d3291e2442137",
+                    "size": 9641370
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/12/artifact/viaforge-mc1165/build/libs/viaforge-mc1165-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1165-4.4.0+unknown.jar",
+                    "hash": "fd28f6f94757aa1e18253da93431df9e",
+                    "size": 9856987
+                }
+            ]
+        },
+        {
+            "build_number": 13,
+            "version": "mc1182",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/13/artifact/viaforge-mc1182/build/libs/viaforge-mc1182-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1182-4.4.0+unknown.jar",
+                    "hash": "955a23d858aeb674b2f854062fb4f01c",
+                    "size": 9627110
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/13/artifact/viaforge-mc1171/build/libs/viaforge-mc1171-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1171-4.4.0+unknown.jar",
+                    "hash": "ae31062ed9c72b7154f658db92a8f674",
+                    "size": 9627112
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/13/artifact/viaforge-mc1192/build/libs/viaforge-mc1192-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1192-4.4.0+unknown.jar",
+                    "hash": "aba49e5e19238e35aa8f59aa9005f474",
+                    "size": 9627164
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/13/artifact/viaforge-mc1194/build/libs/viaforge-mc1194-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1194-4.4.0+unknown.jar",
+                    "hash": "9244722b7e2f5e9d82ed1c6862c9f7e1",
+                    "size": 9627582
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/13/artifact/viaforge-mc1201/build/libs/viaforge-mc1201-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1201-4.4.0+unknown.jar",
+                    "hash": "c0d5e7ae3569f3a7ac96f0c6e7a9fbe2",
+                    "size": 9627621
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/13/artifact/viaforge-mc1204/build/libs/viaforge-mc1204-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1204-4.4.0+unknown.jar",
+                    "hash": "fbe5cd266252a16399e179598b8d96dc",
+                    "size": 9627813
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/13/artifact/viaforge-mc1206/build/libs/viaforge-mc1206-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1206-4.4.0+unknown.jar",
+                    "hash": "112b8fdf405949c8acc515bfc38c599b",
+                    "size": 9640683
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/13/artifact/viaforge-mc12111/build/libs/viaforge-mc12111-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc12111-4.4.0+unknown.jar",
+                    "hash": "aeb7631c7e3061fefa0d3291e2442137",
+                    "size": 9641370
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaForge%20%281.16-1.21%29/13/artifact/viaforge-mc1165/build/libs/viaforge-mc1165-4.4.0+unknown.jar",
+                    "file_name": "viaforge-mc1165-4.4.0+unknown.jar",
+                    "hash": "fd28f6f94757aa1e18253da93431df9e",
+                    "size": 9856987
+                }
+            ]
+        }
+    ],
+    "prev_build_number": 13
+}

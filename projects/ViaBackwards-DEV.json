@@ -7560,7 +7560,211 @@
                     "size": 1108103
                 }
             ]
+        },
+        {
+            "build_number": 649,
+            "version": "c5dacad",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBackwards-DEV/649/artifact/build/libs/ViaBackwards-5.4.1-SNAPSHOT.jar",
+                    "file_name": "ViaBackwards-5.4.1-SNAPSHOT.jar",
+                    "hash": "7b75bda8e701efd8707b88658633bb5d",
+                    "size": 1344860
+                }
+            ]
+        },
+        {
+            "build_number": 650,
+            "version": "8a1dc33",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBackwards-DEV/650/artifact/build/libs/ViaBackwards-5.4.1-1.21.7-rc1-SNAPSHOT.jar",
+                    "file_name": "ViaBackwards-5.4.1-1.21.7-rc1-SNAPSHOT.jar",
+                    "hash": "9417520bb423875a06a2ce4005c4f98f",
+                    "size": 1352650
+                }
+            ]
+        },
+        {
+            "build_number": 651,
+            "version": "4e32bf3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBackwards-DEV/651/artifact/build/libs/ViaBackwards-5.4.1-1.21.7-rc1-SNAPSHOT.jar",
+                    "file_name": "ViaBackwards-5.4.1-1.21.7-rc1-SNAPSHOT.jar",
+                    "hash": "94cf0075535d5440220f0a4f4c67b63b",
+                    "size": 1352948
+                }
+            ]
+        },
+        {
+            "build_number": 652,
+            "version": "19525a6",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBackwards-DEV/652/artifact/build/libs/ViaBackwards-5.4.1-1.21.7-rc1-SNAPSHOT.jar",
+                    "file_name": "ViaBackwards-5.4.1-1.21.7-rc1-SNAPSHOT.jar",
+                    "hash": "84b362db933a562b4298d9d0a37c9a61",
+                    "size": 1352949
+                }
+            ]
+        },
+        {
+            "build_number": 653,
+            "version": "6288727",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBackwards-DEV/653/artifact/build/libs/ViaBackwards-5.4.1-1.21.7-rc1-SNAPSHOT.jar",
+                    "file_name": "ViaBackwards-5.4.1-1.21.7-rc1-SNAPSHOT.jar",
+                    "hash": "125a4fd7f7a770aa562e3f10e3386e19",
+                    "size": 1352956
+                }
+            ]
+        },
+        {
+            "build_number": 654,
+            "version": "4888a6a",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBackwards-DEV/654/artifact/build/libs/ViaBackwards-5.4.1-1.21.7-rc1-SNAPSHOT.jar",
+                    "file_name": "ViaBackwards-5.4.1-1.21.7-rc1-SNAPSHOT.jar",
+                    "hash": "330ec46ba8d05f0b561fba060423d9f7",
+                    "size": 1353066
+                }
+            ]
+        },
+        {
+            "build_number": 655,
+            "version": "9243468",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBackwards-DEV/655/artifact/build/libs/ViaBackwards-5.4.1-mc1.21.7-rc2-SNAPSHOT.jar",
+                    "file_name": "ViaBackwards-5.4.1-mc1.21.7-rc2-SNAPSHOT.jar",
+                    "hash": "4ee0d527c40df577e63f08e08c288269",
+                    "size": 1353099
+                }
+            ]
+        },
+        {
+            "build_number": 656,
+            "version": "5.4.1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBackwards-DEV/656/artifact/build/libs/ViaBackwards-5.4.1-mc1.21.7-rc2-SNAPSHOT.jar",
+                    "file_name": "ViaBackwards-5.4.1-mc1.21.7-rc2-SNAPSHOT.jar",
+                    "hash": "99846f3a3685a29dfc46e00315cbc423",
+                    "size": 1353099
+                }
+            ]
+        },
+        {
+            "build_number": 657,
+            "version": "81aad86",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBackwards-DEV/657/artifact/build/libs/ViaBackwards-5.4.1-mc1.21.7-rc2-SNAPSHOT.jar",
+                    "file_name": "ViaBackwards-5.4.1-mc1.21.7-rc2-SNAPSHOT.jar",
+                    "hash": "99846f3a3685a29dfc46e00315cbc423",
+                    "size": 1353099
+                }
+            ]
+        },
+        {
+            "build_number": 658,
+            "version": "5.9.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBackwards-DEV/658/artifact/build/libs/ViaBackwards-5.9.0-SNAPSHOT.jar",
+                    "file_name": "ViaBackwards-5.9.0-SNAPSHOT.jar",
+                    "hash": "6739ac49a15908309eedc176342fdcd8",
+                    "size": 1407088
+                }
+            ]
+        },
+        {
+            "build_number": 659,
+            "version": "ef004cf",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBackwards-DEV/659/artifact/build/libs/ViaBackwards-5.9.0-SNAPSHOT.jar",
+                    "file_name": "ViaBackwards-5.9.0-SNAPSHOT.jar",
+                    "hash": "75a08da188a0779026107a8253a9e260",
+                    "size": 1405830
+                }
+            ]
+        },
+        {
+            "build_number": 660,
+            "version": "3688810",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBackwards-DEV/660/artifact/build/libs/ViaBackwards-5.9.0-SNAPSHOT.jar",
+                    "file_name": "ViaBackwards-5.9.0-SNAPSHOT.jar",
+                    "hash": "daf688e0dc08f0f56b40e71b5cf70b0e",
+                    "size": 1405844
+                }
+            ]
+        },
+        {
+            "build_number": 661,
+            "version": "bd3877b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBackwards-DEV/661/artifact/build/libs/ViaBackwards-5.9.0-SNAPSHOT.jar",
+                    "file_name": "ViaBackwards-5.9.0-SNAPSHOT.jar",
+                    "hash": "322751b64618adc4ee2739f7e2a20e64",
+                    "size": 1405980
+                }
+            ]
+        },
+        {
+            "build_number": 662,
+            "version": "22e823e",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBackwards-DEV/662/artifact/build/libs/ViaBackwards-5.9.0-SNAPSHOT.jar",
+                    "file_name": "ViaBackwards-5.9.0-SNAPSHOT.jar",
+                    "hash": "741e633bcba1f5d863b80e596ece9654",
+                    "size": 1405898
+                }
+            ]
+        },
+        {
+            "build_number": 663,
+            "version": "14b3296",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBackwards-DEV/663/artifact/build/libs/ViaBackwards-5.9.0-SNAPSHOT.jar",
+                    "file_name": "ViaBackwards-5.9.0-SNAPSHOT.jar",
+                    "hash": "727123012a83a7dac1fc20174a664e05",
+                    "size": 1405741
+                }
+            ]
+        },
+        {
+            "build_number": 664,
+            "version": "51f061b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBackwards-DEV/664/artifact/build/libs/ViaBackwards-5.9.0-SNAPSHOT.jar",
+                    "file_name": "ViaBackwards-5.9.0-SNAPSHOT.jar",
+                    "hash": "1a886b28f83030df6b1165f2b371099b",
+                    "size": 1407152
+                }
+            ]
+        },
+        {
+            "build_number": 665,
+            "version": "757db4f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBackwards-DEV/665/artifact/build/libs/ViaBackwards-5.9.0-SNAPSHOT.jar",
+                    "file_name": "ViaBackwards-5.9.0-SNAPSHOT.jar",
+                    "hash": "f80ee3d1181819a84d17719c0fee7ceb",
+                    "size": 1407419
+                }
+            ]
         }
     ],
-    "prev_build_number": 648
+    "prev_build_number": 665
 }

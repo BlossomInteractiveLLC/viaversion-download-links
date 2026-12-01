@@ -952,7 +952,415 @@
                     "size": 319887
                 }
             ]
+        },
+        {
+            "build_number": 43,
+            "version": "5.1.2",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/43/artifact/target/nbt-5.1.2-sources.jar",
+                    "file_name": "nbt-5.1.2-sources.jar",
+                    "hash": "3b70743441b77ba5f420cd7a4c378d4d",
+                    "size": 45944
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/43/artifact/target/nbt-5.1.2.jar",
+                    "file_name": "nbt-5.1.2.jar",
+                    "hash": "903328d148e4079de61be533d5b0f324",
+                    "size": 69499
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/43/artifact/target/nbt-5.1.2-javadoc.jar",
+                    "file_name": "nbt-5.1.2-javadoc.jar",
+                    "hash": "e6ca0234b51b70f99b8d69aaff5dfdb4",
+                    "size": 320037
+                }
+            ]
+        },
+        {
+            "build_number": 44,
+            "version": "5.1.2",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/44/artifact/target/nbt-5.1.2-sources.jar",
+                    "file_name": "nbt-5.1.2-sources.jar",
+                    "hash": "c8253b7c2d1d4ad54c94d7b783cd905b",
+                    "size": 45944
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/44/artifact/target/nbt-5.1.2.jar",
+                    "file_name": "nbt-5.1.2.jar",
+                    "hash": "a76d6da66eabd19a334923bd01254d26",
+                    "size": 69767
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/44/artifact/target/nbt-5.1.2-javadoc.jar",
+                    "file_name": "nbt-5.1.2-javadoc.jar",
+                    "hash": "67708e31a4ca19c12550a5dfff2508d8",
+                    "size": 336478
+                }
+            ]
+        },
+        {
+            "build_number": 45,
+            "version": "5.1.2",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/45/artifact/target/nbt-5.1.2-sources.jar",
+                    "file_name": "nbt-5.1.2-sources.jar",
+                    "hash": "5d695d84c0caf5fa779c0202f473452f",
+                    "size": 45944
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/45/artifact/target/nbt-5.1.2.jar",
+                    "file_name": "nbt-5.1.2.jar",
+                    "hash": "8118571833998bcc312bb970b18d2d6a",
+                    "size": 69767
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/45/artifact/target/nbt-5.1.2-javadoc.jar",
+                    "file_name": "nbt-5.1.2-javadoc.jar",
+                    "hash": "1753f0cae50929175827536196c7f56d",
+                    "size": 336485
+                }
+            ]
+        },
+        {
+            "build_number": 46,
+            "version": "5.2.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/46/artifact/target/nbt-5.2.0-sources.jar",
+                    "file_name": "nbt-5.2.0-sources.jar",
+                    "hash": "435e7ea5a16f60026fff8d52e04116cf",
+                    "size": 46498
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/46/artifact/target/nbt-5.2.0.jar",
+                    "file_name": "nbt-5.2.0.jar",
+                    "hash": "aec41582e138eb78841193d1eb25620a",
+                    "size": 70105
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/46/artifact/target/nbt-5.2.0-javadoc.jar",
+                    "file_name": "nbt-5.2.0-javadoc.jar",
+                    "hash": "36ebb335ee75142a8c66d5c59a721d3c",
+                    "size": 337935
+                }
+            ]
+        },
+        {
+            "build_number": 47,
+            "version": "5.2.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/47/artifact/target/nbt-5.2.0-sources.jar",
+                    "file_name": "nbt-5.2.0-sources.jar",
+                    "hash": "9181dd4b71b165366d2d48639a48db47",
+                    "size": 46498
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/47/artifact/target/nbt-5.2.0.jar",
+                    "file_name": "nbt-5.2.0.jar",
+                    "hash": "ce729225f89107fbc7bf044d7bfa14cd",
+                    "size": 70105
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/47/artifact/target/nbt-5.2.0-javadoc.jar",
+                    "file_name": "nbt-5.2.0-javadoc.jar",
+                    "hash": "7b1731347eedf06f74a74092c650d745",
+                    "size": 337779
+                }
+            ]
+        },
+        {
+            "build_number": 48,
+            "version": "5.2.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/48/artifact/target/nbt-5.2.0-sources.jar",
+                    "file_name": "nbt-5.2.0-sources.jar",
+                    "hash": "34a54c9c5871c36663d0be953db092b8",
+                    "size": 46498
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/48/artifact/target/nbt-5.2.0.jar",
+                    "file_name": "nbt-5.2.0.jar",
+                    "hash": "75870269089424b78e202de0aa876117",
+                    "size": 70105
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/48/artifact/target/nbt-5.2.0-javadoc.jar",
+                    "file_name": "nbt-5.2.0-javadoc.jar",
+                    "hash": "daedfbd359b7069c1adc3ed08c84bfea",
+                    "size": 337817
+                }
+            ]
+        },
+        {
+            "build_number": 49,
+            "version": "5.2.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/49/artifact/target/nbt-5.2.0-sources.jar",
+                    "file_name": "nbt-5.2.0-sources.jar",
+                    "hash": "fd42c083b317356979e59e3ccc660c8d",
+                    "size": 46498
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/49/artifact/target/nbt-5.2.0.jar",
+                    "file_name": "nbt-5.2.0.jar",
+                    "hash": "b0646681c37c7beaa9252cf7cd3d8bb7",
+                    "size": 70105
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/49/artifact/target/nbt-5.2.0-javadoc.jar",
+                    "file_name": "nbt-5.2.0-javadoc.jar",
+                    "hash": "4ccfbf6a5eba5229f5a98f1f4b5f7284",
+                    "size": 337834
+                }
+            ]
+        },
+        {
+            "build_number": 50,
+            "version": "5.2.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/50/artifact/target/nbt-5.2.0-sources.jar",
+                    "file_name": "nbt-5.2.0-sources.jar",
+                    "hash": "d4aac1e18b819031fd457903e337a75f",
+                    "size": 46498
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/50/artifact/target/nbt-5.2.0.jar",
+                    "file_name": "nbt-5.2.0.jar",
+                    "hash": "60e86642c54b4883424d402d355bc7ba",
+                    "size": 70105
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/50/artifact/target/nbt-5.2.0-javadoc.jar",
+                    "file_name": "nbt-5.2.0-javadoc.jar",
+                    "hash": "22de1f0be9b5f64b6b786b40bf00c62a",
+                    "size": 337810
+                }
+            ]
+        },
+        {
+            "build_number": 51,
+            "version": "5.2.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/51/artifact/target/nbt-5.2.0-sources.jar",
+                    "file_name": "nbt-5.2.0-sources.jar",
+                    "hash": "d83c835667f62dfc792febd4df3ae2c5",
+                    "size": 46498
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/51/artifact/target/nbt-5.2.0.jar",
+                    "file_name": "nbt-5.2.0.jar",
+                    "hash": "063b40dd9624c6bb9d8bc6e593a10088",
+                    "size": 70105
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/51/artifact/target/nbt-5.2.0-javadoc.jar",
+                    "file_name": "nbt-5.2.0-javadoc.jar",
+                    "hash": "a6f184599986289b66b3178def3365ff",
+                    "size": 337781
+                }
+            ]
+        },
+        {
+            "build_number": 52,
+            "version": "5.2.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/52/artifact/target/nbt-5.2.0-sources.jar",
+                    "file_name": "nbt-5.2.0-sources.jar",
+                    "hash": "57bcf4b1b03204f6ef2f182de615af0c",
+                    "size": 46498
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/52/artifact/target/nbt-5.2.0.jar",
+                    "file_name": "nbt-5.2.0.jar",
+                    "hash": "a1ee4fc2b6d616ac3ee927fa80693f9a",
+                    "size": 70105
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/52/artifact/target/nbt-5.2.0-javadoc.jar",
+                    "file_name": "nbt-5.2.0-javadoc.jar",
+                    "hash": "0c8fa5fded64b640547ad7fc312bbf0e",
+                    "size": 337852
+                }
+            ]
+        },
+        {
+            "build_number": 53,
+            "version": "5.2.1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/53/artifact/target/nbt-5.2.1-sources.jar",
+                    "file_name": "nbt-5.2.1-sources.jar",
+                    "hash": "9bc3960fc520dbc7b25ccd1af80d825c",
+                    "size": 46560
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/53/artifact/target/nbt-5.2.1.jar",
+                    "file_name": "nbt-5.2.1.jar",
+                    "hash": "029dc2694cb1c779c823c46c8e861d92",
+                    "size": 70174
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/53/artifact/target/nbt-5.2.1-javadoc.jar",
+                    "file_name": "nbt-5.2.1-javadoc.jar",
+                    "hash": "7cd3581c5876b5b914efb9cc3e11ade5",
+                    "size": 338476
+                }
+            ]
+        },
+        {
+            "build_number": 54,
+            "version": "5.2.2",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/54/artifact/target/nbt-5.2.2-sources.jar",
+                    "file_name": "nbt-5.2.2-sources.jar",
+                    "hash": "4c92df76827e7a10b47a6db708c8bfe1",
+                    "size": 46536
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/54/artifact/target/nbt-5.2.2.jar",
+                    "file_name": "nbt-5.2.2.jar",
+                    "hash": "d28c27c76ff60e1974f1e01a8324e16e",
+                    "size": 70146
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/54/artifact/target/nbt-5.2.2-javadoc.jar",
+                    "file_name": "nbt-5.2.2-javadoc.jar",
+                    "hash": "65c93309dbfbf1d02a37815cc5c0d495",
+                    "size": 338394
+                }
+            ]
+        },
+        {
+            "build_number": 55,
+            "version": "c957d07",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/55/artifact/target/nbt-5.3.0-SNAPSHOT-sources.jar",
+                    "file_name": "nbt-5.3.0-SNAPSHOT-sources.jar",
+                    "hash": "7c92cfdc8c452a6faef3e4edf5009e6d",
+                    "size": 46556
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/55/artifact/target/nbt-5.3.0-SNAPSHOT.jar",
+                    "file_name": "nbt-5.3.0-SNAPSHOT.jar",
+                    "hash": "8fd2414e03f972e46b8ccb6b78d1b203",
+                    "size": 70171
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/55/artifact/target/nbt-5.3.0-SNAPSHOT-javadoc.jar",
+                    "file_name": "nbt-5.3.0-SNAPSHOT-javadoc.jar",
+                    "hash": "bdfb97c9180694664c669126a42dd611",
+                    "size": 339371
+                }
+            ]
+        },
+        {
+            "build_number": 56,
+            "version": "5.3.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/56/artifact/target/nbt-5.3.0-sources.jar",
+                    "file_name": "nbt-5.3.0-sources.jar",
+                    "hash": "40425c9eeb9c5a4db39c603ef6992847",
+                    "size": 47085
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/56/artifact/target/nbt-5.3.0.jar",
+                    "file_name": "nbt-5.3.0.jar",
+                    "hash": "81d19681e36f8d7b34c89966dafce444",
+                    "size": 70745
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/56/artifact/target/nbt-5.3.0-javadoc.jar",
+                    "file_name": "nbt-5.3.0-javadoc.jar",
+                    "hash": "07c423a4334c52b74c921fe78145742a",
+                    "size": 338990
+                }
+            ]
+        },
+        {
+            "build_number": 57,
+            "version": "5.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/57/artifact/target/nbt-5.4.0-sources.jar",
+                    "file_name": "nbt-5.4.0-sources.jar",
+                    "hash": "762717329762155769636a4107328aac",
+                    "size": 47104
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/57/artifact/target/nbt-5.4.0.jar",
+                    "file_name": "nbt-5.4.0.jar",
+                    "hash": "c1375fda730ef6ac4cb007ca35b34848",
+                    "size": 70878
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/57/artifact/target/nbt-5.4.0-javadoc.jar",
+                    "file_name": "nbt-5.4.0-javadoc.jar",
+                    "hash": "59c9b717c8ede53e0dd3b01907a8d9d0",
+                    "size": 339014
+                }
+            ]
+        },
+        {
+            "build_number": 58,
+            "version": "5.4.1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/58/artifact/target/nbt-5.4.1-sources.jar",
+                    "file_name": "nbt-5.4.1-sources.jar",
+                    "hash": "d876766426b6893c3c63fc1f07b7a7ca",
+                    "size": 47114
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/58/artifact/target/nbt-5.4.1.jar",
+                    "file_name": "nbt-5.4.1.jar",
+                    "hash": "c4eec371c7fb26916de2e8ef6aa1bb9d",
+                    "size": 70890
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/58/artifact/target/nbt-5.4.1-javadoc.jar",
+                    "file_name": "nbt-5.4.1-javadoc.jar",
+                    "hash": "e11649e579adf66660410ac42d15a5da",
+                    "size": 370908
+                }
+            ]
+        },
+        {
+            "build_number": 59,
+            "version": "5.4.2",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/59/artifact/target/nbt-5.4.2-sources.jar",
+                    "file_name": "nbt-5.4.2-sources.jar",
+                    "hash": "0cad5cf5dce378eecbf267bc852fbe92",
+                    "size": 47152
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/59/artifact/target/nbt-5.4.2.jar",
+                    "file_name": "nbt-5.4.2.jar",
+                    "hash": "4ecb20e5fb84291ac5d181fc4b0d07f6",
+                    "size": 70943
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaNBT/59/artifact/target/nbt-5.4.2-javadoc.jar",
+                    "file_name": "nbt-5.4.2-javadoc.jar",
+                    "hash": "8fd8f6e67efb4766324610c21a16caa1",
+                    "size": 370531
+                }
+            ]
         }
     ],
-    "prev_build_number": 42
+    "prev_build_number": 59
 }

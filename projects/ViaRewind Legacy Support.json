@@ -546,23 +546,971 @@
             ]
         },
         {
-            "build_number": 31,
+            "build_number": 32,
             "version": "Legacy",
             "artifacts": [
                 {
-                    "url": "https://ci.viaversion.com/job/ViaRewind Legacy Support/31/artifact/build/libs/ViaRewind-Legacy-Support-1.5.2-sources.jar",
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/32/artifact/build/libs/ViaRewind-Legacy-Support-1.5.2-sources.jar",
                     "file_name": "ViaRewind-Legacy-Support-1.5.2-sources.jar",
-                    "hash": "015dbadbc6930d00de846c59bc171525",
+                    "hash": "c41e5893c61d68f25ae1b1b1093612ec",
                     "size": 22390
                 },
                 {
-                    "url": "https://ci.viaversion.com/job/ViaRewind Legacy Support/31/artifact/build/libs/ViaRewind-Legacy-Support-1.5.2.jar",
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/32/artifact/build/libs/ViaRewind-Legacy-Support-1.5.2.jar",
                     "file_name": "ViaRewind-Legacy-Support-1.5.2.jar",
-                    "hash": "7df2b964febb8dabcddcddcd0685aee9",
+                    "hash": "e7865b76d9c75993029f119f38fac03b",
                     "size": 35161
+                }
+            ]
+        },
+        {
+            "build_number": 33,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/33/artifact/build/libs/ViaRewind-Legacy-Support-1.5.2.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.2.jar",
+                    "hash": "fd8dfd9b055162ca37d76c6a8bfbc17b",
+                    "size": 35161
+                }
+            ]
+        },
+        {
+            "build_number": 34,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/34/artifact/build/libs/ViaRewind-Legacy-Support-1.5.2.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.2.jar",
+                    "hash": "e5aa5e0393aed462b53e7e4f1085a50e",
+                    "size": 35161
+                }
+            ]
+        },
+        {
+            "build_number": 35,
+            "version": "c98f0f8",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/35/artifact/build/libs/ViaRewind-Legacy-Support-1.5.3-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.3-SNAPSHOT.jar",
+                    "hash": "2f23317d4fc624a5814fab041f889234",
+                    "size": 35170
+                }
+            ]
+        },
+        {
+            "build_number": 36,
+            "version": "b976056",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/36/artifact/build/libs/ViaRewind-Legacy-Support-1.5.3-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.3-SNAPSHOT.jar",
+                    "hash": "378dd953814fb62a34f3fffd65f84124",
+                    "size": 47231
+                }
+            ]
+        },
+        {
+            "build_number": 37,
+            "version": "b6f89c9",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/37/artifact/build/libs/ViaRewind-Legacy-Support-1.5.3-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.3-SNAPSHOT.jar",
+                    "hash": "ebd82e3f75841cb3433c20ef11559a1e",
+                    "size": 47231
+                }
+            ]
+        },
+        {
+            "build_number": 38,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/38/artifact/build/libs/ViaRewind-Legacy-Support-1.5.3-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.3-SNAPSHOT.jar",
+                    "hash": "a09c8e5eef3b6d1d41498403e256cd49",
+                    "size": 47231
+                }
+            ]
+        },
+        {
+            "build_number": 39,
+            "version": "e83dd73",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/39/artifact/build/libs/ViaRewind-Legacy-Support-1.5.3-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.3-SNAPSHOT.jar",
+                    "hash": "189f8e41be0bafca5ba99ab6df7759a1",
+                    "size": 49871
+                }
+            ]
+        },
+        {
+            "build_number": 40,
+            "version": "abf1eef",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/40/artifact/build/libs/ViaRewind-Legacy-Support-1.5.3-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.3-SNAPSHOT.jar",
+                    "hash": "189f8e41be0bafca5ba99ab6df7759a1",
+                    "size": 49871
+                }
+            ]
+        },
+        {
+            "build_number": 41,
+            "version": "8329a04",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/41/artifact/build/libs/ViaRewind-Legacy-Support-1.5.3-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.3-SNAPSHOT.jar",
+                    "hash": "2418cb23e408c2f492cbe99b9bf64e27",
+                    "size": 49871
+                }
+            ]
+        },
+        {
+            "build_number": 42,
+            "version": "054f899",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/42/artifact/build/libs/ViaRewind-Legacy-Support-1.5.3-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.3-SNAPSHOT.jar",
+                    "hash": "2418cb23e408c2f492cbe99b9bf64e27",
+                    "size": 49871
+                }
+            ]
+        },
+        {
+            "build_number": 43,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/43/artifact/build/libs/ViaRewind-Legacy-Support-1.5.3.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.3.jar",
+                    "hash": "4c2c2bc164059b6b21364fdb06193ab5",
+                    "size": 49862
+                }
+            ]
+        },
+        {
+            "build_number": 44,
+            "version": "2494d08",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/44/artifact/build/libs/ViaRewind-Legacy-Support-1.5.4-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.4-SNAPSHOT.jar",
+                    "hash": "ad8cf13881e3c1da2e82e2a315328a60",
+                    "size": 52723
+                }
+            ]
+        },
+        {
+            "build_number": 45,
+            "version": "91b9f6d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/45/artifact/build/libs/ViaRewind-Legacy-Support-1.5.4-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.4-SNAPSHOT.jar",
+                    "hash": "d1258a1f2fb18ec26aa1223857bea565",
+                    "size": 52729
+                }
+            ]
+        },
+        {
+            "build_number": 46,
+            "version": "ba47756",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/46/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "9cd6820dd54f00c0f54c8e00ffd51cfd",
+                    "size": 52729
+                }
+            ]
+        },
+        {
+            "build_number": 47,
+            "version": "33c3c4c",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/47/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "9cd6820dd54f00c0f54c8e00ffd51cfd",
+                    "size": 52729
+                }
+            ]
+        },
+        {
+            "build_number": 48,
+            "version": "54523d7",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/48/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "9cd6820dd54f00c0f54c8e00ffd51cfd",
+                    "size": 52729
+                }
+            ]
+        },
+        {
+            "build_number": 49,
+            "version": "03a6fe6",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/49/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "61c9a9f18ea767d4ab3f35ad9225776b",
+                    "size": 52719
+                }
+            ]
+        },
+        {
+            "build_number": 50,
+            "version": "788d870",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/50/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "61c9a9f18ea767d4ab3f35ad9225776b",
+                    "size": 52719
+                }
+            ]
+        },
+        {
+            "build_number": 51,
+            "version": "e68e15d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/51/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "61c9a9f18ea767d4ab3f35ad9225776b",
+                    "size": 52719
+                }
+            ]
+        },
+        {
+            "build_number": 52,
+            "version": "bcfa25e",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/52/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 53,
+            "version": "d3b6a41",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/53/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 54,
+            "version": "dc51b88",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/54/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 55,
+            "version": "34ce910",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/55/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 56,
+            "version": "3eac764",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/56/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 57,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/57/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 58,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/58/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 59,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/59/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 60,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/60/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 61,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/61/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 62,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/62/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 63,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/63/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 64,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/64/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 65,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/65/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 66,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/66/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 67,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/67/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 68,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/68/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 69,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/69/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 70,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/70/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 71,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/71/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 72,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/72/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 73,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/73/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 74,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/74/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 75,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/75/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 76,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/76/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 77,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/77/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 78,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/78/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 79,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/79/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 80,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/80/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 81,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/81/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 82,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/82/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 83,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/83/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 84,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/84/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 85,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/85/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 86,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/86/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 87,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/87/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 88,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/88/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 89,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/89/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 90,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/90/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 91,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/91/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 92,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/92/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 93,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/93/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 94,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/94/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 95,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/95/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 96,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/96/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 97,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/97/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 98,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/98/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 99,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/99/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 100,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/100/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 101,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/101/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 102,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/102/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 103,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/103/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 104,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/104/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 105,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/105/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 106,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/106/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 107,
+            "version": "53bde6b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/107/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 108,
+            "version": "c62c7ed",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/108/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 109,
+            "version": "ee90582",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/109/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 110,
+            "version": "15045d2",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/110/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
+        },
+        {
+            "build_number": 111,
+            "version": "18988d9",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/111/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
                 }
             ]
         }
     ],
-    "prev_build_number": 31
+    "prev_build_number": 111
 }

@@ -3253,24 +3253,6 @@
             ]
         },
         {
-            "build_number": 157,
-            "version": "3f28a14",
-            "artifacts": [
-                {
-                    "url": "https://ci.viaversion.com/job/ViaLoader/157/artifact/build/libs/ViaLoader-4.0.1-SNAPSHOT-sources.jar",
-                    "file_name": "ViaLoader-4.0.1-SNAPSHOT-sources.jar",
-                    "hash": "5fa75d5d1b4dbfa7e45bc128017a2ac4",
-                    "size": 32681
-                },
-                {
-                    "url": "https://ci.viaversion.com/job/ViaLoader/157/artifact/build/libs/ViaLoader-4.0.1-SNAPSHOT.jar",
-                    "file_name": "ViaLoader-4.0.1-SNAPSHOT.jar",
-                    "hash": "cb7a81b818146f22d72b828744c1e747",
-                    "size": 48455
-                }
-            ]
-        },
-        {
             "build_number": 158,
             "version": "93ae945",
             "artifacts": [
@@ -3357,24 +3339,6 @@
                     "file_name": "ViaLoader-4.0.1-SNAPSHOT.jar",
                     "hash": "214b58caf8ea3dfea61d3483d9f50e7b",
                     "size": 49725
-                }
-            ]
-        },
-        {
-            "build_number": 163,
-            "version": "4e2a8b5",
-            "artifacts": [
-                {
-                    "url": "https://ci.viaversion.com/job/ViaLoader/163/artifact/build/libs/ViaLoader-4.0.1-SNAPSHOT-sources.jar",
-                    "file_name": "ViaLoader-4.0.1-SNAPSHOT-sources.jar",
-                    "hash": "d11646347d6ee0eedab17e6a081d24a2",
-                    "size": 34084
-                },
-                {
-                    "url": "https://ci.viaversion.com/job/ViaLoader/163/artifact/build/libs/ViaLoader-4.0.1-SNAPSHOT.jar",
-                    "file_name": "ViaLoader-4.0.1-SNAPSHOT.jar",
-                    "hash": "291d24ef05a402af0f6cbf054580e68b",
-                    "size": 49376
                 }
             ]
         },
@@ -3683,7 +3647,650 @@
                     "size": 49573
                 }
             ]
+        },
+        {
+            "build_number": 180,
+            "version": "0c5e6fc",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/180/artifact/build/libs/ViaLoader-4.0.3-SNAPSHOT-sources.jar",
+                    "file_name": "ViaLoader-4.0.3-SNAPSHOT-sources.jar",
+                    "hash": "a274e9352682c13949a2832ccc52aaf4",
+                    "size": 34197
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/180/artifact/build/libs/ViaLoader-4.0.3-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.3-SNAPSHOT.jar",
+                    "hash": "c8ab60547e5af6e11ea4030ab183ac52",
+                    "size": 49573
+                }
+            ]
+        },
+        {
+            "build_number": 181,
+            "version": "",
+            "artifacts": []
+        },
+        {
+            "build_number": 182,
+            "version": "",
+            "artifacts": []
+        },
+        {
+            "build_number": 183,
+            "version": "",
+            "artifacts": []
+        },
+        {
+            "build_number": 184,
+            "version": "",
+            "artifacts": []
+        },
+        {
+            "build_number": 185,
+            "version": "c331d44",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/185/artifact/build/libs/ViaLoader-4.0.3-SNAPSHOT-sources.jar",
+                    "file_name": "ViaLoader-4.0.3-SNAPSHOT-sources.jar",
+                    "hash": "472b10fd0dcc52950836690b26ca6f38",
+                    "size": 34197
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/185/artifact/build/libs/ViaLoader-4.0.3-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.3-SNAPSHOT.jar",
+                    "hash": "f691411ea1a1d28b944430ce82fe527c",
+                    "size": 49573
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/185/artifact/build/libs/ViaLoader-4.0.3-SNAPSHOT-javadoc.jar",
+                    "file_name": "ViaLoader-4.0.3-SNAPSHOT-javadoc.jar",
+                    "hash": "917fa60fa01c9319f0e7cf3b0f9d8845",
+                    "size": 180502
+                }
+            ]
+        },
+        {
+            "build_number": 186,
+            "version": "6810e03",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/186/artifact/build/libs/ViaLoader-4.0.3-SNAPSHOT-sources.jar",
+                    "file_name": "ViaLoader-4.0.3-SNAPSHOT-sources.jar",
+                    "hash": "d0fa3ad00854f6f6f3c150c85d65932a",
+                    "size": 34197
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/186/artifact/build/libs/ViaLoader-4.0.3-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.3-SNAPSHOT.jar",
+                    "hash": "9451c33215cd9385bdf83b1ad7d6f823",
+                    "size": 49573
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/186/artifact/build/libs/ViaLoader-4.0.3-SNAPSHOT-javadoc.jar",
+                    "file_name": "ViaLoader-4.0.3-SNAPSHOT-javadoc.jar",
+                    "hash": "3329aa63027580c28847bba2642b543f",
+                    "size": 180502
+                }
+            ]
+        },
+        {
+            "build_number": 187,
+            "version": "1d88761",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/187/artifact/build/libs/ViaLoader-4.0.3-SNAPSHOT-sources.jar",
+                    "file_name": "ViaLoader-4.0.3-SNAPSHOT-sources.jar",
+                    "hash": "7f8af1a6de216df5c96a6aa93dec582f",
+                    "size": 34197
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/187/artifact/build/libs/ViaLoader-4.0.3-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.3-SNAPSHOT.jar",
+                    "hash": "b3c20f14758f76724e769671d3a8912f",
+                    "size": 49573
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/187/artifact/build/libs/ViaLoader-4.0.3-SNAPSHOT-javadoc.jar",
+                    "file_name": "ViaLoader-4.0.3-SNAPSHOT-javadoc.jar",
+                    "hash": "8fd682e68f423919a8207634d3624ace",
+                    "size": 180502
+                }
+            ]
+        },
+        {
+            "build_number": 188,
+            "version": "4429bd2",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/188/artifact/build/libs/ViaLoader-4.0.3-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.3-SNAPSHOT.jar",
+                    "hash": "b3c20f14758f76724e769671d3a8912f",
+                    "size": 49573
+                }
+            ]
+        },
+        {
+            "build_number": 189,
+            "version": "4.0.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/189/artifact/build/libs/ViaLoader-4.0.3-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.3-SNAPSHOT.jar",
+                    "hash": "28552fcfd9bc371b6b1b83a1e6d848c8",
+                    "size": 49573
+                }
+            ]
+        },
+        {
+            "build_number": 190,
+            "version": "bcd97d0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/190/artifact/build/libs/ViaLoader-4.0.3-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.3-SNAPSHOT.jar",
+                    "hash": "768b2560a259daab0d5f509812faf22b",
+                    "size": 49573
+                }
+            ]
+        },
+        {
+            "build_number": 191,
+            "version": "4.0.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/191/artifact/build/libs/ViaLoader-4.0.3.jar",
+                    "file_name": "ViaLoader-4.0.3.jar",
+                    "hash": "3f8c3e26aac728987ca2ecdd3a5e9b58",
+                    "size": 49554
+                }
+            ]
+        },
+        {
+            "build_number": 192,
+            "version": "d3b2431",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/192/artifact/build/libs/ViaLoader-4.0.4-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.4-SNAPSHOT.jar",
+                    "hash": "d3418b5a8b84e72cacf54bcaf013c264",
+                    "size": 49573
+                }
+            ]
+        },
+        {
+            "build_number": 193,
+            "version": "fc188f6",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/193/artifact/build/libs/ViaLoader-4.0.4-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.4-SNAPSHOT.jar",
+                    "hash": "065826bdc8eda702e7b86a85d5747aee",
+                    "size": 49573
+                }
+            ]
+        },
+        {
+            "build_number": 194,
+            "version": "bce05eb",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/194/artifact/build/libs/ViaLoader-4.0.4-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.4-SNAPSHOT.jar",
+                    "hash": "af28699716efa8eef090fedddbcafd5b",
+                    "size": 49535
+                }
+            ]
+        },
+        {
+            "build_number": 195,
+            "version": "4.0.4",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/195/artifact/build/libs/ViaLoader-4.0.4.jar",
+                    "file_name": "ViaLoader-4.0.4.jar",
+                    "hash": "d2f881a7ac5112d79d18909d22f62468",
+                    "size": 49516
+                }
+            ]
+        },
+        {
+            "build_number": 196,
+            "version": "d07badb",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/196/artifact/build/libs/ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "hash": "d28e3d0bb8bb36782932879254fe20d4",
+                    "size": 49536
+                }
+            ]
+        },
+        {
+            "build_number": 197,
+            "version": "758e642",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/197/artifact/build/libs/ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "hash": "98ab8f1e56c13d107b7d0a2b4be28056",
+                    "size": 49536
+                }
+            ]
+        },
+        {
+            "build_number": 198,
+            "version": "39b2fce",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/198/artifact/build/libs/ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "hash": "4900e0adf1e821a6fa1498f6ac24c018",
+                    "size": 49536
+                }
+            ]
+        },
+        {
+            "build_number": 199,
+            "version": "4.0.5",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/199/artifact/build/libs/ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "hash": "407131331349f492afa5a09ac3b09a4a",
+                    "size": 49536
+                }
+            ]
+        },
+        {
+            "build_number": 200,
+            "version": "17554ee",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/200/artifact/build/libs/ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "hash": "c32cec028faa6073a974504da94dd744",
+                    "size": 49536
+                }
+            ]
+        },
+        {
+            "build_number": 201,
+            "version": "",
+            "artifacts": []
+        },
+        {
+            "build_number": 202,
+            "version": "0b50587",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/202/artifact/build/libs/ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "hash": "d09533adde390cfa773be921460004ba",
+                    "size": 49536
+                }
+            ]
+        },
+        {
+            "build_number": 203,
+            "version": "95cd314",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/203/artifact/build/libs/ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "hash": "5222b35bb3fc44f69f6cd54909671278",
+                    "size": 49598
+                }
+            ]
+        },
+        {
+            "build_number": 204,
+            "version": "a138b6f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/204/artifact/build/libs/ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "hash": "b7e568b6ba89c2ec369f082de4a9eb4f",
+                    "size": 49598
+                }
+            ]
+        },
+        {
+            "build_number": 205,
+            "version": "8178438",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/205/artifact/build/libs/ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "hash": "b7e568b6ba89c2ec369f082de4a9eb4f",
+                    "size": 49598
+                }
+            ]
+        },
+        {
+            "build_number": 206,
+            "version": "3725caa",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/206/artifact/build/libs/ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "hash": "b7e568b6ba89c2ec369f082de4a9eb4f",
+                    "size": 49598
+                }
+            ]
+        },
+        {
+            "build_number": 207,
+            "version": "ad2a1b8",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/207/artifact/build/libs/ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "hash": "b7e568b6ba89c2ec369f082de4a9eb4f",
+                    "size": 49598
+                }
+            ]
+        },
+        {
+            "build_number": 208,
+            "version": "1cd667f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/208/artifact/build/libs/ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "hash": "b7e568b6ba89c2ec369f082de4a9eb4f",
+                    "size": 49598
+                }
+            ]
+        },
+        {
+            "build_number": 209,
+            "version": "d25d0be",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/209/artifact/build/libs/ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "hash": "b7e568b6ba89c2ec369f082de4a9eb4f",
+                    "size": 49598
+                }
+            ]
+        },
+        {
+            "build_number": 210,
+            "version": "7fdc6b8",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/210/artifact/build/libs/ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.5-SNAPSHOT.jar",
+                    "hash": "a97f052447c9c4ae720f892c466ae3cb",
+                    "size": 49816
+                }
+            ]
+        },
+        {
+            "build_number": 211,
+            "version": "4.0.5",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/211/artifact/build/libs/ViaLoader-4.0.5.jar",
+                    "file_name": "ViaLoader-4.0.5.jar",
+                    "hash": "f77755ecba12f1c6550f7e58ad7956d2",
+                    "size": 49798
+                }
+            ]
+        },
+        {
+            "build_number": 212,
+            "version": "b364976",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/212/artifact/build/libs/ViaLoader-4.0.6-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.6-SNAPSHOT.jar",
+                    "hash": "5e95b3e974ebcc92eae15375c13d8467",
+                    "size": 49816
+                }
+            ]
+        },
+        {
+            "build_number": 213,
+            "version": "fc6dce9",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/213/artifact/build/libs/ViaLoader-4.0.6-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.6-SNAPSHOT.jar",
+                    "hash": "5e95b3e974ebcc92eae15375c13d8467",
+                    "size": 49816
+                }
+            ]
+        },
+        {
+            "build_number": 214,
+            "version": "cb1872e",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/214/artifact/build/libs/ViaLoader-4.0.6-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.6-SNAPSHOT.jar",
+                    "hash": "5e95b3e974ebcc92eae15375c13d8467",
+                    "size": 49816
+                }
+            ]
+        },
+        {
+            "build_number": 215,
+            "version": "c91dbdd",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/215/artifact/build/libs/ViaLoader-4.0.6-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.6-SNAPSHOT.jar",
+                    "hash": "5e95b3e974ebcc92eae15375c13d8467",
+                    "size": 49816
+                }
+            ]
+        },
+        {
+            "build_number": 216,
+            "version": "5f0a10d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/216/artifact/build/libs/ViaLoader-4.0.6-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.6-SNAPSHOT.jar",
+                    "hash": "5e95b3e974ebcc92eae15375c13d8467",
+                    "size": 49816
+                }
+            ]
+        },
+        {
+            "build_number": 217,
+            "version": "2e9c17a",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/217/artifact/build/libs/ViaLoader-4.0.6-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.6-SNAPSHOT.jar",
+                    "hash": "5e95b3e974ebcc92eae15375c13d8467",
+                    "size": 49816
+                }
+            ]
+        },
+        {
+            "build_number": 218,
+            "version": "a36756f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/218/artifact/build/libs/ViaLoader-4.0.6-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.6-SNAPSHOT.jar",
+                    "hash": "5e95b3e974ebcc92eae15375c13d8467",
+                    "size": 49816
+                }
+            ]
+        },
+        {
+            "build_number": 219,
+            "version": "8528d51",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/219/artifact/build/libs/ViaLoader-4.0.6-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.6-SNAPSHOT.jar",
+                    "hash": "5e95b3e974ebcc92eae15375c13d8467",
+                    "size": 49816
+                }
+            ]
+        },
+        {
+            "build_number": 220,
+            "version": "4a97dbc",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/220/artifact/build/libs/ViaLoader-4.0.6-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.6-SNAPSHOT.jar",
+                    "hash": "f6132041692f22fc8c91e010fc566f66",
+                    "size": 49843
+                }
+            ]
+        },
+        {
+            "build_number": 221,
+            "version": "9125079",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/221/artifact/build/libs/ViaLoader-4.0.6-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.6-SNAPSHOT.jar",
+                    "hash": "f6132041692f22fc8c91e010fc566f66",
+                    "size": 49843
+                }
+            ]
+        },
+        {
+            "build_number": 222,
+            "version": "7919c95",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/222/artifact/build/libs/ViaLoader-4.0.6-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.6-SNAPSHOT.jar",
+                    "hash": "f6132041692f22fc8c91e010fc566f66",
+                    "size": 49843
+                }
+            ]
+        },
+        {
+            "build_number": 223,
+            "version": "cfa7aab",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/223/artifact/build/libs/ViaLoader-4.0.6-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.6-SNAPSHOT.jar",
+                    "hash": "0c4f185365e35f6ad13bb979c5cecc17",
+                    "size": 49958
+                }
+            ]
+        },
+        {
+            "build_number": 224,
+            "version": "4.0.6",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/224/artifact/build/libs/ViaLoader-4.0.6.jar",
+                    "file_name": "ViaLoader-4.0.6.jar",
+                    "hash": "ccc94b992e7f2de91d54597a8f10f29c",
+                    "size": 49938
+                }
+            ]
+        },
+        {
+            "build_number": 225,
+            "version": "6d573c9",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/225/artifact/build/libs/ViaLoader-4.0.7-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.7-SNAPSHOT.jar",
+                    "hash": "0500b5e92b3bd751fce34e2baccb70a8",
+                    "size": 49957
+                }
+            ]
+        },
+        {
+            "build_number": 226,
+            "version": "ef68f51",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/226/artifact/build/libs/ViaLoader-4.0.7-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.7-SNAPSHOT.jar",
+                    "hash": "0500b5e92b3bd751fce34e2baccb70a8",
+                    "size": 49957
+                }
+            ]
+        },
+        {
+            "build_number": 227,
+            "version": "f34012d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/227/artifact/build/libs/ViaLoader-4.0.7-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.7-SNAPSHOT.jar",
+                    "hash": "0500b5e92b3bd751fce34e2baccb70a8",
+                    "size": 49957
+                }
+            ]
+        },
+        {
+            "build_number": 228,
+            "version": "8134781",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/228/artifact/build/libs/ViaLoader-4.0.7-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.7-SNAPSHOT.jar",
+                    "hash": "0500b5e92b3bd751fce34e2baccb70a8",
+                    "size": 49957
+                }
+            ]
+        },
+        {
+            "build_number": 229,
+            "version": "c479205",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/229/artifact/build/libs/ViaLoader-4.0.7-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.7-SNAPSHOT.jar",
+                    "hash": "0500b5e92b3bd751fce34e2baccb70a8",
+                    "size": 49957
+                }
+            ]
+        },
+        {
+            "build_number": 230,
+            "version": "3e9bf26",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/230/artifact/build/libs/ViaLoader-4.0.7-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.7-SNAPSHOT.jar",
+                    "hash": "0500b5e92b3bd751fce34e2baccb70a8",
+                    "size": 49957
+                }
+            ]
+        },
+        {
+            "build_number": 231,
+            "version": "84a6a44",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/231/artifact/build/libs/ViaLoader-4.0.7-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.7-SNAPSHOT.jar",
+                    "hash": "0500b5e92b3bd751fce34e2baccb70a8",
+                    "size": 49957
+                }
+            ]
+        },
+        {
+            "build_number": 232,
+            "version": "6c64460",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLoader/232/artifact/build/libs/ViaLoader-4.0.7-SNAPSHOT.jar",
+                    "file_name": "ViaLoader-4.0.7-SNAPSHOT.jar",
+                    "hash": "0500b5e92b3bd751fce34e2baccb70a8",
+                    "size": 49957
+                }
+            ]
         }
     ],
-    "prev_build_number": 179
+    "prev_build_number": 232
 }

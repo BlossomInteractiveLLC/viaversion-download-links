@@ -448,18 +448,6 @@
             ]
         },
         {
-            "build_number": 39,
-            "version": "0.2.0",
-            "artifacts": [
-                {
-                    "url": "https://ci.viaversion.com/job/ViaBungee/39/artifact/build/libs/ViaBungee-0.2.0.jar",
-                    "file_name": "ViaBungee-0.2.0.jar",
-                    "hash": "161a73e8cb70fa5cc7c9c49867c2905b",
-                    "size": 216853
-                }
-            ]
-        },
-        {
             "build_number": 40,
             "version": "0.2.0",
             "artifacts": [
@@ -482,7 +470,787 @@
                     "size": 202244
                 }
             ]
+        },
+        {
+            "build_number": 42,
+            "version": "81b0b40",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/42/artifact/build/libs/ViaBungee-0.3.0-SNAPSHOT.jar",
+                    "file_name": "ViaBungee-0.3.0-SNAPSHOT.jar",
+                    "hash": "e4285f023bd854879efd8bbe526c3df7",
+                    "size": 202244
+                }
+            ]
+        },
+        {
+            "build_number": 43,
+            "version": "10277f0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/43/artifact/build/libs/ViaBungee-0.3.0-SNAPSHOT.jar",
+                    "file_name": "ViaBungee-0.3.0-SNAPSHOT.jar",
+                    "hash": "3c4ec4f65c868326a84ec87112d19166",
+                    "size": 202244
+                }
+            ]
+        },
+        {
+            "build_number": 44,
+            "version": "b83e5fd",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/44/artifact/build/libs/ViaBungee-0.3.0-SNAPSHOT.jar",
+                    "file_name": "ViaBungee-0.3.0-SNAPSHOT.jar",
+                    "hash": "18a0f088ccd6155659b026209c071a0d",
+                    "size": 202244
+                }
+            ]
+        },
+        {
+            "build_number": 45,
+            "version": "0.3.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/45/artifact/build/libs/ViaBungee-0.3.0-SNAPSHOT.jar",
+                    "file_name": "ViaBungee-0.3.0-SNAPSHOT.jar",
+                    "hash": "e2ddf203305aa2d5052944238b9f66e5",
+                    "size": 202244
+                }
+            ]
+        },
+        {
+            "build_number": 46,
+            "version": "5693f05",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/46/artifact/build/libs/ViaBungee-0.3.1-SNAPSHOT.jar",
+                    "file_name": "ViaBungee-0.3.1-SNAPSHOT.jar",
+                    "hash": "5e8c7fafe86fa9c1cc4b37b2b43dd0c4",
+                    "size": 260763
+                }
+            ]
+        },
+        {
+            "build_number": 47,
+            "version": "0.3.1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/47/artifact/build/libs/ViaBungee-0.3.1-SNAPSHOT.jar",
+                    "file_name": "ViaBungee-0.3.1-SNAPSHOT.jar",
+                    "hash": "5e8c7fafe86fa9c1cc4b37b2b43dd0c4",
+                    "size": 260763
+                }
+            ]
+        },
+        {
+            "build_number": 48,
+            "version": "0.3.1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/48/artifact/build/libs/ViaBungee-0.3.1.jar",
+                    "file_name": "ViaBungee-0.3.1.jar",
+                    "hash": "2e1af4544f473aaadfe3114f65428cd5",
+                    "size": 260791
+                }
+            ]
+        },
+        {
+            "build_number": 49,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/49/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "e2a0e9a7f7f3f65351d53a9bf9e5e589",
+                    "size": 259873
+                }
+            ]
+        },
+        {
+            "build_number": 50,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/50/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "e2a0e9a7f7f3f65351d53a9bf9e5e589",
+                    "size": 259873
+                }
+            ]
+        },
+        {
+            "build_number": 51,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/51/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "e2a0e9a7f7f3f65351d53a9bf9e5e589",
+                    "size": 259873
+                }
+            ]
+        },
+        {
+            "build_number": 52,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/52/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "e2a0e9a7f7f3f65351d53a9bf9e5e589",
+                    "size": 259873
+                }
+            ]
+        },
+        {
+            "build_number": 53,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/53/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "69879a7cc6c253133b8ea459a76743db",
+                    "size": 286080
+                }
+            ]
+        },
+        {
+            "build_number": 54,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/54/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 55,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/55/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 56,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/56/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 57,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/57/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 58,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/58/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 59,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/59/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 60,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/60/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 61,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/61/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 62,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/62/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 63,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/63/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 64,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/64/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 65,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/65/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 66,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/66/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 67,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/67/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 68,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/68/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 69,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/69/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 70,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/70/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 71,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/71/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 72,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/72/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 73,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/73/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 74,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/74/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 75,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/75/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 76,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/76/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 77,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/77/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 78,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/78/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 79,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/79/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 80,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/80/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 81,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/81/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 82,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/82/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 83,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/83/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 84,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/84/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 85,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/85/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 86,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/86/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 87,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/87/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 88,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/88/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 89,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/89/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 90,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/90/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 91,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/91/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 92,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/92/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 93,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/93/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 94,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/94/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 95,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/95/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 96,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/96/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 97,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/97/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 98,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/98/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 99,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/99/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 100,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/100/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 101,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/101/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 102,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/102/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 103,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/103/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 104,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/104/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 105,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/105/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 106,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/106/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
         }
     ],
-    "prev_build_number": 41
+    "prev_build_number": 106
 }

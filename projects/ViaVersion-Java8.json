@@ -193,18 +193,6 @@
             ]
         },
         {
-            "build_number": 24,
-            "version": "5.3.0",
-            "artifacts": [
-                {
-                    "url": "https://ci.viaversion.com/job/ViaVersion-Java8/24/artifact/build/libs/ViaVersion-5.3.0-downgraded.jar",
-                    "file_name": "ViaVersion-5.3.0-downgraded.jar",
-                    "hash": "d32c537e60651b49f82f83052a6bc9ed",
-                    "size": 5264709
-                }
-            ]
-        },
-        {
             "build_number": 25,
             "version": "5.3.1",
             "artifacts": [
@@ -227,7 +215,187 @@
                     "size": 5560203
                 }
             ]
+        },
+        {
+            "build_number": 43,
+            "version": "5.9.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion-Java8/43/artifact/build/libs/ViaVersion-5.9.0-downgraded.jar",
+                    "file_name": "ViaVersion-5.9.0-downgraded.jar",
+                    "hash": "add4f9d51f711f84f1e3db8d41cccc40",
+                    "size": 6190806
+                }
+            ]
+        },
+        {
+            "build_number": 44,
+            "version": "5.9.1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion-Java8/44/artifact/build/libs/ViaVersion-5.9.1-downgraded.jar",
+                    "file_name": "ViaVersion-5.9.1-downgraded.jar",
+                    "hash": "951fbd1bb67305d294e5999bcdedce0b",
+                    "size": 6445733
+                }
+            ]
+        },
+        {
+            "build_number": 45,
+            "version": "9a8a01b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion-Java8/45/artifact/build/libs/ViaVersion-5.9.2-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaVersion-5.9.2-SNAPSHOT-downgraded.jar",
+                    "hash": "8afb4766ceaf551ed820e57f3565de4b",
+                    "size": 6448151
+                }
+            ]
+        },
+        {
+            "build_number": 46,
+            "version": "9d9fe03",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion-Java8/46/artifact/build/libs/ViaVersion-5.9.2-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaVersion-5.9.2-SNAPSHOT-downgraded.jar",
+                    "hash": "8afb4766ceaf551ed820e57f3565de4b",
+                    "size": 6448151
+                }
+            ]
+        },
+        {
+            "build_number": 47,
+            "version": "5.10.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion-Java8/47/artifact/build/libs/ViaVersion-5.10.0-downgraded.jar",
+                    "file_name": "ViaVersion-5.10.0-downgraded.jar",
+                    "hash": "0eb903712340b591cb844a06c69e758f",
+                    "size": 6500999
+                }
+            ]
+        },
+        {
+            "build_number": 48,
+            "version": "1e31aaf",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion-Java8/48/artifact/build/libs/ViaVersion-5.10.1-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaVersion-5.10.1-SNAPSHOT-downgraded.jar",
+                    "hash": "dcb7ce9aa2f23cec195bd655f2ee168f",
+                    "size": 6514032
+                }
+            ]
+        },
+        {
+            "build_number": 49,
+            "version": "5.11.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion-Java8/49/artifact/build/libs/ViaVersion-5.11.0-downgraded.jar",
+                    "file_name": "ViaVersion-5.11.0-downgraded.jar",
+                    "hash": "67b764aa6b82d7e368dbd714e1bf5004",
+                    "size": 6421132
+                }
+            ]
+        },
+        {
+            "build_number": 50,
+            "version": "5.11.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion-Java8/50/artifact/build/libs/ViaVersion-5.11.0-downgraded.jar",
+                    "file_name": "ViaVersion-5.11.0-downgraded.jar",
+                    "hash": "67b764aa6b82d7e368dbd714e1bf5004",
+                    "size": 6421132
+                }
+            ]
+        },
+        {
+            "build_number": 51,
+            "version": "5.12.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion-Java8/51/artifact/build/libs/ViaVersion-5.12.0-downgraded.jar",
+                    "file_name": "ViaVersion-5.12.0-downgraded.jar",
+                    "hash": "3791c410231c600ce6d0507588d8d2d5",
+                    "size": 6601634
+                }
+            ]
+        },
+        {
+            "build_number": 52,
+            "version": "7190e36",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion-Java8/52/artifact/build/libs/ViaVersion-5.12.1-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaVersion-5.12.1-SNAPSHOT-downgraded.jar",
+                    "hash": "82d676aac35b773e0e2461b29ee46f03",
+                    "size": 6602028
+                }
+            ]
+        },
+        {
+            "build_number": 53,
+            "version": "5.12.1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion-Java8/53/artifact/build/libs/ViaVersion-5.12.1-downgraded.jar",
+                    "file_name": "ViaVersion-5.12.1-downgraded.jar",
+                    "hash": "9ee520451c6ecd23f52b2c241a1096b4",
+                    "size": 6599720
+                }
+            ]
+        },
+        {
+            "build_number": 54,
+            "version": "5.12.1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion-Java8/54/artifact/build/libs/ViaVersion-5.12.1-downgraded.jar",
+                    "file_name": "ViaVersion-5.12.1-downgraded.jar",
+                    "hash": "9ee520451c6ecd23f52b2c241a1096b4",
+                    "size": 6599720
+                }
+            ]
+        },
+        {
+            "build_number": 55,
+            "version": "5.12.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion-Java8/55/artifact/build/libs/ViaVersion-5.12.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaVersion-5.12.3-SNAPSHOT-downgraded.jar",
+                    "hash": "45c91aacbb917e767cd4ffa959005159",
+                    "size": 6615435
+                }
+            ]
+        },
+        {
+            "build_number": 56,
+            "version": "c6f5bb3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion-Java8/56/artifact/build/libs/ViaVersion-5.12.3-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaVersion-5.12.3-SNAPSHOT-downgraded.jar",
+                    "hash": "21b178c664b16ddc64d0c1273eb54d8a",
+                    "size": 6719481
+                }
+            ]
+        },
+        {
+            "build_number": 57,
+            "version": "5.12.3",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion-Java8/57/artifact/build/libs/ViaVersion-5.12.3-downgraded.jar",
+                    "file_name": "ViaVersion-5.12.3-downgraded.jar",
+                    "hash": "52f54a92ea2a81aca73bd68a9c8e79ba",
+                    "size": 6720193
+                }
+            ]
         }
     ],
-    "prev_build_number": 26
+    "prev_build_number": 57
 }

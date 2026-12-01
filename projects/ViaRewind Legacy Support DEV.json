@@ -161,7 +161,25 @@
                     "size": 34518
                 }
             ]
+        },
+        {
+            "build_number": 10,
+            "version": "Legacy",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support%20DEV/10/artifact/build/libs/ViaRewind-Legacy-Support-1.5.1-sources.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.1-sources.jar",
+                    "hash": "22d33556df2582f66faef27b68e5510f",
+                    "size": 22236
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support%20DEV/10/artifact/build/libs/ViaRewind-Legacy-Support-1.5.1.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.1.jar",
+                    "hash": "6334cfca263b38a015bd1b695f378dbe",
+                    "size": 34965
+                }
+            ]
         }
     ],
-    "prev_build_number": 9
+    "prev_build_number": 10
 }

@@ -1432,7 +1432,24 @@
                     "size": 358320
                 }
             ]
+        },
+        {
+            "build_number": 130,
+            "version": "",
+            "artifacts": []
+        },
+        {
+            "build_number": 131,
+            "version": "4.0.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind-DEV/131/artifact/universal/build/libs/ViaRewind-4.0.0.jar",
+                    "file_name": "ViaRewind-4.0.0.jar",
+                    "hash": "455b78120197e4e2024de4f919ac02d4",
+                    "size": 359778
+                }
+            ]
         }
     ],
-    "prev_build_number": 129
+    "prev_build_number": 131
 }
