@@ -17978,7 +17978,19 @@
                     "size": 6542704
                 }
             ]
+        },
+        {
+            "build_number": 1510,
+            "version": "a753197",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1510/artifact/build/libs/ViaVersion-5.12.4-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.4-SNAPSHOT.jar",
+                    "hash": "454c766d2509d3d34bb0935b77662bf0",
+                    "size": 6543602
+                }
+            ]
         }
     ],
-    "prev_build_number": 1509
+    "prev_build_number": 1510
 }
