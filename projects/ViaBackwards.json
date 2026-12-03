@@ -9731,7 +9731,19 @@
                     "size": 1438255
                 }
             ]
+        },
+        {
+            "build_number": 826,
+            "version": "a2dbbc1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBackwards/826/artifact/build/libs/ViaBackwards-5.12.4-SNAPSHOT.jar",
+                    "file_name": "ViaBackwards-5.12.4-SNAPSHOT.jar",
+                    "hash": "681033e0b7b16587b7a503266d39725a",
+                    "size": 1438308
+                }
+            ]
         }
     ],
-    "prev_build_number": 825
+    "prev_build_number": 826
 }
