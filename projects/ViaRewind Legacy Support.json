@@ -1510,7 +1510,19 @@
                     "size": 53561
                 }
             ]
+        },
+        {
+            "build_number": 112,
+            "version": "dbdf91c",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/112/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar",
+                    "hash": "b629b92b0207abe575f7696ae7aa105f",
+                    "size": 53561
+                }
+            ]
         }
     ],
-    "prev_build_number": 111
+    "prev_build_number": 112
 }

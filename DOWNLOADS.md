@@ -5,10 +5,10 @@ Bảng được cập nhật tự động mỗi giờ; toàn bộ lịch sử bu
 
 | Project | Build | Version | Download |
 | --- | --- | --- | --- |
-| ViaAprilFools | #307 | 4.2.4 | [ViaAprilFools-4.2.4.jar](https://ci.viaversion.com/job/ViaAprilFools/307/artifact/build/libs/ViaAprilFools-4.2.4.jar) |
+| ViaAprilFools | #308 | 4.2.4 | [ViaAprilFools-4.2.4.jar](https://ci.viaversion.com/job/ViaAprilFools/308/artifact/build/libs/ViaAprilFools-4.2.4.jar) |
 | ViaAprilFools-DEV | #9 | 091d240 | [ViaAprilFools-4.2.0-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaAprilFools-DEV/9/artifact/build/libs/ViaAprilFools-4.2.0-SNAPSHOT.jar) |
-| ViaAprilFools-Java8 | #85 | 4.2.4 | [ViaAprilFools-4.2.4-downgraded.jar](https://ci.viaversion.com/job/ViaAprilFools-Java8/85/artifact/build/libs/ViaAprilFools-4.2.4-downgraded.jar) |
-| ViaBackwards | #826 | a2dbbc1 | [ViaBackwards-5.12.4-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaBackwards/826/artifact/build/libs/ViaBackwards-5.12.4-SNAPSHOT.jar) |
+| ViaAprilFools-Java8 | #86 | 4.2.4 | [ViaAprilFools-4.2.4-downgraded.jar](https://ci.viaversion.com/job/ViaAprilFools-Java8/86/artifact/build/libs/ViaAprilFools-4.2.4-downgraded.jar) |
+| ViaBackwards | #827 | ad999ab | [ViaBackwards-5.12.4-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaBackwards/827/artifact/build/libs/ViaBackwards-5.12.4-SNAPSHOT.jar) |
 | ViaBackwards-DEV | #665 | 757db4f | [ViaBackwards-5.9.0-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaBackwards-DEV/665/artifact/build/libs/ViaBackwards-5.9.0-SNAPSHOT.jar) |
 | ViaBackwards-Java8 | #46 | 5.12.3 | [ViaBackwards-5.12.3-downgraded.jar](https://ci.viaversion.com/job/ViaBackwards-Java8/46/artifact/build/libs/ViaBackwards-5.12.3-downgraded.jar) |
 | ViaBungee | #106 | 0.4.0 | [ViaBungee-0.4.0.jar](https://ci.viaversion.com/job/ViaBungee/106/artifact/build/libs/ViaBungee-0.4.0.jar) |
@@ -24,8 +24,8 @@ Bảng được cập nhật tự động mỗi giờ; toàn bộ lịch sử bu
 | ViaLoader | #232 | 6c64460 | [ViaLoader-4.0.7-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaLoader/232/artifact/build/libs/ViaLoader-4.0.7-SNAPSHOT.jar) |
 | ViaNBT | #59 | 5.4.2 | [nbt-5.4.2.jar](https://ci.viaversion.com/job/ViaNBT/59/artifact/target/nbt-5.4.2.jar) |
 | ViaProxy | #973 | fd55788 | [ViaProxy-3.5.0-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaProxy/973/artifact/build/libs/ViaProxy-3.5.0-SNAPSHOT.jar)<br>[ViaProxy-3.5.0-SNAPSHOT+java8.jar](https://ci.viaversion.com/job/ViaProxy/973/artifact/build/libs/ViaProxy-3.5.0-SNAPSHOT+java8.jar) |
-| ViaRewind | #308 | d431096 | [ViaRewind-4.2.1-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaRewind/308/artifact/build/libs/ViaRewind-4.2.1-SNAPSHOT.jar) |
-| ViaRewind Legacy Support | #111 | 18988d9 | [ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/111/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar) |
+| ViaRewind | #309 | 5b66b42 | [ViaRewind-4.2.1-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaRewind/309/artifact/build/libs/ViaRewind-4.2.1-SNAPSHOT.jar) |
+| ViaRewind Legacy Support | #112 | dbdf91c | [ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/112/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar) |
 | ViaRewind Legacy Support DEV | #10 | Legacy | [ViaRewind-Legacy-Support-1.5.1.jar](https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support%20DEV/10/artifact/build/libs/ViaRewind-Legacy-Support-1.5.1.jar) |
 | ViaRewind-DEV | #131 | 4.0.0 | [ViaRewind-4.0.0.jar](https://ci.viaversion.com/job/ViaRewind-DEV/131/artifact/universal/build/libs/ViaRewind-4.0.0.jar) |
 | ViaRewind-Java8 | #39 | 4.2.0 | [ViaRewind-4.2.0-downgraded.jar](https://ci.viaversion.com/job/ViaRewind-Java8/39/artifact/build/libs/ViaRewind-4.2.0-downgraded.jar) |
