@@ -18014,7 +18014,43 @@
                     "size": 6543907
                 }
             ]
+        },
+        {
+            "build_number": 1513,
+            "version": "1a114ee",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1513/artifact/build/libs/ViaVersion-5.12.4-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.4-SNAPSHOT.jar",
+                    "hash": "1bd56cea433d9a55eb242fbc773f125b",
+                    "size": 6481107
+                }
+            ]
+        },
+        {
+            "build_number": 1514,
+            "version": "2386883",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1514/artifact/build/libs/ViaVersion-5.12.4-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.4-SNAPSHOT.jar",
+                    "hash": "03b6778942614186eecd3dfa49f7c662",
+                    "size": 6481998
+                }
+            ]
+        },
+        {
+            "build_number": 1515,
+            "version": "02a41a4",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1515/artifact/build/libs/ViaVersion-5.12.4-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.12.4-SNAPSHOT.jar",
+                    "hash": "3371b412365f31d7c33f4ae724ca0b54",
+                    "size": 6482765
+                }
+            ]
         }
     ],
-    "prev_build_number": 1512
+    "prev_build_number": 1515
 }

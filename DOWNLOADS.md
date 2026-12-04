@@ -8,7 +8,7 @@ Bảng được cập nhật tự động mỗi giờ; toàn bộ lịch sử bu
 | ViaAprilFools | #308 | 4.2.4 | [ViaAprilFools-4.2.4.jar](https://ci.viaversion.com/job/ViaAprilFools/308/artifact/build/libs/ViaAprilFools-4.2.4.jar) |
 | ViaAprilFools-DEV | #9 | 091d240 | [ViaAprilFools-4.2.0-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaAprilFools-DEV/9/artifact/build/libs/ViaAprilFools-4.2.0-SNAPSHOT.jar) |
 | ViaAprilFools-Java8 | #86 | 4.2.4 | [ViaAprilFools-4.2.4-downgraded.jar](https://ci.viaversion.com/job/ViaAprilFools-Java8/86/artifact/build/libs/ViaAprilFools-4.2.4-downgraded.jar) |
-| ViaBackwards | #827 | ad999ab | [ViaBackwards-5.12.4-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaBackwards/827/artifact/build/libs/ViaBackwards-5.12.4-SNAPSHOT.jar) |
+| ViaBackwards | #829 | 81f1523 | [ViaBackwards-5.12.4-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaBackwards/829/artifact/build/libs/ViaBackwards-5.12.4-SNAPSHOT.jar) |
 | ViaBackwards-DEV | #665 | 757db4f | [ViaBackwards-5.9.0-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaBackwards-DEV/665/artifact/build/libs/ViaBackwards-5.9.0-SNAPSHOT.jar) |
 | ViaBackwards-Java8 | #46 | 5.12.3 | [ViaBackwards-5.12.3-downgraded.jar](https://ci.viaversion.com/job/ViaBackwards-Java8/46/artifact/build/libs/ViaBackwards-5.12.3-downgraded.jar) |
 | ViaBungee | #106 | 0.4.0 | [ViaBungee-0.4.0.jar](https://ci.viaversion.com/job/ViaBungee/106/artifact/build/libs/ViaBungee-0.4.0.jar) |
@@ -30,6 +30,6 @@ Bảng được cập nhật tự động mỗi giờ; toàn bộ lịch sử bu
 | ViaRewind-DEV | #131 | 4.0.0 | [ViaRewind-4.0.0.jar](https://ci.viaversion.com/job/ViaRewind-DEV/131/artifact/universal/build/libs/ViaRewind-4.0.0.jar) |
 | ViaRewind-Java8 | #39 | 4.2.0 | [ViaRewind-4.2.0-downgraded.jar](https://ci.viaversion.com/job/ViaRewind-Java8/39/artifact/build/libs/ViaRewind-4.2.0-downgraded.jar) |
 | ViaSponge | #101 | 1.4.0 | [ViaSponge-1.4.0.jar](https://ci.viaversion.com/job/ViaSponge/101/artifact/build/libs/ViaSponge-1.4.0.jar) |
-| ViaVersion | #1512 | b2ff1c9 | [ViaVersion-5.12.4-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaVersion/1512/artifact/build/libs/ViaVersion-5.12.4-SNAPSHOT.jar) |
+| ViaVersion | #1515 | 02a41a4 | [ViaVersion-5.12.4-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaVersion/1515/artifact/build/libs/ViaVersion-5.12.4-SNAPSHOT.jar) |
 | ViaVersion-DEV | #1179 | c45c700 | [ViaVersion-5.9.0-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaVersion-DEV/1179/artifact/build/libs/ViaVersion-5.9.0-SNAPSHOT.jar) |
 | ViaVersion-Java8 | #57 | 5.12.3 | [ViaVersion-5.12.3-downgraded.jar](https://ci.viaversion.com/job/ViaVersion-Java8/57/artifact/build/libs/ViaVersion-5.12.3-downgraded.jar) |
