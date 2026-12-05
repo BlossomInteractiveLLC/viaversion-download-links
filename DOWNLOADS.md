@@ -8,7 +8,7 @@ Bảng được cập nhật tự động mỗi giờ; toàn bộ lịch sử bu
 | ViaAprilFools | #308 | 4.2.4 | [ViaAprilFools-4.2.4.jar](https://ci.viaversion.com/job/ViaAprilFools/308/artifact/build/libs/ViaAprilFools-4.2.4.jar) |
 | ViaAprilFools-DEV | #9 | 091d240 | [ViaAprilFools-4.2.0-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaAprilFools-DEV/9/artifact/build/libs/ViaAprilFools-4.2.0-SNAPSHOT.jar) |
 | ViaAprilFools-Java8 | #86 | 4.2.4 | [ViaAprilFools-4.2.4-downgraded.jar](https://ci.viaversion.com/job/ViaAprilFools-Java8/86/artifact/build/libs/ViaAprilFools-4.2.4-downgraded.jar) |
-| ViaBackwards | #829 | 81f1523 | [ViaBackwards-5.12.4-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaBackwards/829/artifact/build/libs/ViaBackwards-5.12.4-SNAPSHOT.jar) |
+| ViaBackwards | #831 | dc9ffd0 | [ViaBackwards-5.12.4-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaBackwards/831/artifact/build/libs/ViaBackwards-5.12.4-SNAPSHOT.jar) |
 | ViaBackwards-DEV | #665 | 757db4f | [ViaBackwards-5.9.0-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaBackwards-DEV/665/artifact/build/libs/ViaBackwards-5.9.0-SNAPSHOT.jar) |
 | ViaBackwards-Java8 | #46 | 5.12.3 | [ViaBackwards-5.12.3-downgraded.jar](https://ci.viaversion.com/job/ViaBackwards-Java8/46/artifact/build/libs/ViaBackwards-5.12.3-downgraded.jar) |
 | ViaBungee | #106 | 0.4.0 | [ViaBungee-0.4.0.jar](https://ci.viaversion.com/job/ViaBungee/106/artifact/build/libs/ViaBungee-0.4.0.jar) |
