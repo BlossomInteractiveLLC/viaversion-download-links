@@ -665,7 +665,25 @@
                     "size": 6569726
                 }
             ]
+        },
+        {
+            "build_number": 38,
+            "version": "0.4.22+unknown",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaFabric%20%281.14-1.21%29/38/artifact/build/libs/ViaFabric-0.4.22+unknown-HEAD-sources.jar",
+                    "file_name": "ViaFabric-0.4.22+unknown-HEAD-sources.jar",
+                    "hash": "bf2a87f5cde87d25cb9ae6f9ba42912e",
+                    "size": 88373
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaFabric%20%281.14-1.21%29/38/artifact/build/libs/ViaFabric-0.4.22+unknown-HEAD.jar",
+                    "file_name": "ViaFabric-0.4.22+unknown-HEAD.jar",
+                    "hash": "3887b9c7c7420e748e4786031df42788",
+                    "size": 6515810
+                }
+            ]
         }
     ],
-    "prev_build_number": 37
+    "prev_build_number": 38
 }
