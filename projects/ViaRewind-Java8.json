@@ -369,7 +369,31 @@
                     "size": 418324
                 }
             ]
+        },
+        {
+            "build_number": 40,
+            "version": "4.2.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind-Java8/40/artifact/build/libs/ViaRewind-4.2.0-downgraded.jar",
+                    "file_name": "ViaRewind-4.2.0-downgraded.jar",
+                    "hash": "010edae9b3fc30d956d4de9be1947499",
+                    "size": 418324
+                }
+            ]
+        },
+        {
+            "build_number": 41,
+            "version": "4.2.1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind-Java8/41/artifact/build/libs/ViaRewind-4.2.1-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaRewind-4.2.1-SNAPSHOT-downgraded.jar",
+                    "hash": "55aac4bc28b47d2035fb39b3937b5821",
+                    "size": 418864
+                }
+            ]
         }
     ],
-    "prev_build_number": 39
+    "prev_build_number": 41
 }

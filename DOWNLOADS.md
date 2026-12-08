@@ -28,7 +28,7 @@ Bảng được cập nhật tự động mỗi giờ; toàn bộ lịch sử bu
 | ViaRewind Legacy Support | #112 | dbdf91c | [ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/112/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar) |
 | ViaRewind Legacy Support DEV | #10 | Legacy | [ViaRewind-Legacy-Support-1.5.1.jar](https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support%20DEV/10/artifact/build/libs/ViaRewind-Legacy-Support-1.5.1.jar) |
 | ViaRewind-DEV | #131 | 4.0.0 | [ViaRewind-4.0.0.jar](https://ci.viaversion.com/job/ViaRewind-DEV/131/artifact/universal/build/libs/ViaRewind-4.0.0.jar) |
-| ViaRewind-Java8 | #39 | 4.2.0 | [ViaRewind-4.2.0-downgraded.jar](https://ci.viaversion.com/job/ViaRewind-Java8/39/artifact/build/libs/ViaRewind-4.2.0-downgraded.jar) |
+| ViaRewind-Java8 | #41 | 4.2.1 | [ViaRewind-4.2.1-SNAPSHOT-downgraded.jar](https://ci.viaversion.com/job/ViaRewind-Java8/41/artifact/build/libs/ViaRewind-4.2.1-SNAPSHOT-downgraded.jar) |
 | ViaSponge | #101 | 1.4.0 | [ViaSponge-1.4.0.jar](https://ci.viaversion.com/job/ViaSponge/101/artifact/build/libs/ViaSponge-1.4.0.jar) |
 | ViaVersion | #1517 | d49f732 | [ViaVersion-5.12.4-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaVersion/1517/artifact/build/libs/ViaVersion-5.12.4-SNAPSHOT.jar) |
 | ViaVersion-DEV | #1179 | c45c700 | [ViaVersion-5.9.0-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaVersion-DEV/1179/artifact/build/libs/ViaVersion-5.9.0-SNAPSHOT.jar) |
