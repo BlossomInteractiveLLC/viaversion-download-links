@@ -4990,7 +4990,97 @@
                     "size": 53162917
                 }
             ]
+        },
+        {
+            "build_number": 975,
+            "version": "a2178e1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaProxy/975/artifact/build/libs/ViaProxy-3.5.0-SNAPSHOT.jar",
+                    "file_name": "ViaProxy-3.5.0-SNAPSHOT.jar",
+                    "hash": "d1335fd9f039286505327988c41cdc92",
+                    "size": 52556392
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaProxy/975/artifact/build/libs/ViaProxy-3.5.0-SNAPSHOT+java8.jar",
+                    "file_name": "ViaProxy-3.5.0-SNAPSHOT+java8.jar",
+                    "hash": "69a6de5edbce88fdb96b9b9f9a5a472f",
+                    "size": 60870821
+                }
+            ]
+        },
+        {
+            "build_number": 976,
+            "version": "3.5.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaProxy/976/artifact/build/libs/ViaProxy-3.5.0.jar",
+                    "file_name": "ViaProxy-3.5.0.jar",
+                    "hash": "d055cf52996447813b5fec411fef255b",
+                    "size": 52556311
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaProxy/976/artifact/build/libs/ViaProxy-3.5.0+java8.jar",
+                    "file_name": "ViaProxy-3.5.0+java8.jar",
+                    "hash": "c46f8ebbdb3a2816ce93cdd7ee23ef34",
+                    "size": 60870664
+                }
+            ]
+        },
+        {
+            "build_number": 977,
+            "version": "67e1770",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaProxy/977/artifact/build/libs/ViaProxy-3.5.1-SNAPSHOT.jar",
+                    "file_name": "ViaProxy-3.5.1-SNAPSHOT.jar",
+                    "hash": "8ad42037ca550dffb4bb0e155ee17dcc",
+                    "size": 52556390
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaProxy/977/artifact/build/libs/ViaProxy-3.5.1-SNAPSHOT+java8.jar",
+                    "file_name": "ViaProxy-3.5.1-SNAPSHOT+java8.jar",
+                    "hash": "0460bb2fd2c2e3496db2f274b536f135",
+                    "size": 60870835
+                }
+            ]
+        },
+        {
+            "build_number": 978,
+            "version": "643c0f0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaProxy/978/artifact/build/libs/ViaProxy-3.5.1-SNAPSHOT.jar",
+                    "file_name": "ViaProxy-3.5.1-SNAPSHOT.jar",
+                    "hash": "a965e8f6f6fc9c11ff71798ef16579e4",
+                    "size": 52556390
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaProxy/978/artifact/build/libs/ViaProxy-3.5.1-SNAPSHOT+java8.jar",
+                    "file_name": "ViaProxy-3.5.1-SNAPSHOT+java8.jar",
+                    "hash": "c48aa0ea792fd797c94ff94f4314bfb3",
+                    "size": 60870836
+                }
+            ]
+        },
+        {
+            "build_number": 979,
+            "version": "f23714b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaProxy/979/artifact/build/libs/ViaProxy-3.5.1-SNAPSHOT.jar",
+                    "file_name": "ViaProxy-3.5.1-SNAPSHOT.jar",
+                    "hash": "261afab6e755fba83a5ed7f1e5b6c9cd",
+                    "size": 52654527
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaProxy/979/artifact/build/libs/ViaProxy-3.5.1-SNAPSHOT+java8.jar",
+                    "file_name": "ViaProxy-3.5.1-SNAPSHOT+java8.jar",
+                    "hash": "cba4e383889f22e2d46b25450ec5c55f",
+                    "size": 60984508
+                }
+            ]
         }
     ],
-    "prev_build_number": 974
+    "prev_build_number": 979
 }

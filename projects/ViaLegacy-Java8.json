@@ -964,7 +964,31 @@
                     "size": 1146296
                 }
             ]
+        },
+        {
+            "build_number": 82,
+            "version": "812087e",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy-Java8/82/artifact/build/libs/ViaLegacy-3.1.1-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaLegacy-3.1.1-SNAPSHOT-downgraded.jar",
+                    "hash": "9644515c340d73dcef501315b2ee4ae8",
+                    "size": 1146293
+                }
+            ]
+        },
+        {
+            "build_number": 83,
+            "version": "ebdb022",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy-Java8/83/artifact/build/libs/ViaLegacy-3.1.1-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaLegacy-3.1.1-SNAPSHOT-downgraded.jar",
+                    "hash": "a78979658571a85544e789f76472da78",
+                    "size": 1146294
+                }
+            ]
         }
     ],
-    "prev_build_number": 81
+    "prev_build_number": 83
 }

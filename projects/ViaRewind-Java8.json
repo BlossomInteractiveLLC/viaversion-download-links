@@ -393,7 +393,19 @@
                     "size": 418864
                 }
             ]
+        },
+        {
+            "build_number": 42,
+            "version": "4.2.1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind-Java8/42/artifact/build/libs/ViaRewind-4.2.1-downgraded.jar",
+                    "file_name": "ViaRewind-4.2.1-downgraded.jar",
+                    "hash": "7b6be01f661cb868a67d2e8182170b02",
+                    "size": 418690
+                }
+            ]
         }
     ],
-    "prev_build_number": 41
+    "prev_build_number": 42
 }

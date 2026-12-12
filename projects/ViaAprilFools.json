@@ -5695,7 +5695,31 @@
                     "size": 201606
                 }
             ]
+        },
+        {
+            "build_number": 310,
+            "version": "4.3.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools/310/artifact/build/libs/ViaAprilFools-4.3.0.jar",
+                    "file_name": "ViaAprilFools-4.3.0.jar",
+                    "hash": "61b4087b150049160ee51c1f546c795d",
+                    "size": 201526
+                }
+            ]
+        },
+        {
+            "build_number": 311,
+            "version": "4.3.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools/311/artifact/build/libs/ViaAprilFools-4.3.0.jar",
+                    "file_name": "ViaAprilFools-4.3.0.jar",
+                    "hash": "d162adde464aa4371e24f5e20c2e7d22",
+                    "size": 201527
+                }
+            ]
         }
     ],
-    "prev_build_number": 309
+    "prev_build_number": 311
 }

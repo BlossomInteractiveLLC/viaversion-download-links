@@ -3849,7 +3849,43 @@
                     "size": 409338
                 }
             ]
+        },
+        {
+            "build_number": 310,
+            "version": "d994dae",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind/310/artifact/build/libs/ViaRewind-4.2.1-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-4.2.1-SNAPSHOT.jar",
+                    "hash": "2e2ba0f21597d21171ec66b993e881f5",
+                    "size": 409244
+                }
+            ]
+        },
+        {
+            "build_number": 311,
+            "version": "4.2.1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind/311/artifact/build/libs/ViaRewind-4.2.1.jar",
+                    "file_name": "ViaRewind-4.2.1.jar",
+                    "hash": "98cc93fa3de4e8ffac656f1fbfb1f34d",
+                    "size": 409203
+                }
+            ]
+        },
+        {
+            "build_number": 312,
+            "version": "4.2.1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind/312/artifact/build/libs/ViaRewind-4.2.1.jar",
+                    "file_name": "ViaRewind-4.2.1.jar",
+                    "hash": "a5912ddc03965032f0973a819b022772",
+                    "size": 409202
+                }
+            ]
         }
     ],
-    "prev_build_number": 309
+    "prev_build_number": 312
 }

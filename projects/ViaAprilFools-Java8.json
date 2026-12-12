@@ -1022,7 +1022,31 @@
                     "size": 207449
                 }
             ]
+        },
+        {
+            "build_number": 88,
+            "version": "4.3.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/88/artifact/build/libs/ViaAprilFools-4.3.0-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.3.0-downgraded.jar",
+                    "hash": "eceb4547acfa1c30fec1e854834bd935",
+                    "size": 207368
+                }
+            ]
+        },
+        {
+            "build_number": 89,
+            "version": "4.3.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/89/artifact/build/libs/ViaAprilFools-4.3.0-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.3.0-downgraded.jar",
+                    "hash": "663868f07ec1c5387be9525a0b3ddbe7",
+                    "size": 207370
+                }
+            ]
         }
     ],
-    "prev_build_number": 87
+    "prev_build_number": 89
 }

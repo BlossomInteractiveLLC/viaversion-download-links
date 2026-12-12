@@ -6914,7 +6914,31 @@
                     "size": 1115142
                 }
             ]
+        },
+        {
+            "build_number": 384,
+            "version": "812087e",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/384/artifact/build/libs/ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "hash": "cd735e07027d55a5467f82c92e26c6b9",
+                    "size": 1115141
+                }
+            ]
+        },
+        {
+            "build_number": 385,
+            "version": "ebdb022",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/385/artifact/build/libs/ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "hash": "8cfe2598cd268b2e3dd057cc51383c3c",
+                    "size": 1115141
+                }
+            ]
         }
     ],
-    "prev_build_number": 383
+    "prev_build_number": 385
 }

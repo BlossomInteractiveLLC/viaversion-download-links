@@ -9796,7 +9796,19 @@
                     "size": 1401299
                 }
             ]
+        },
+        {
+            "build_number": 832,
+            "version": "5.13.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBackwards/832/artifact/build/libs/ViaBackwards-5.13.0.jar",
+                    "file_name": "ViaBackwards-5.13.0.jar",
+                    "hash": "d6ac5b502a891abdd272b0ac8157924d",
+                    "size": 1440115
+                }
+            ]
         }
     ],
-    "prev_build_number": 831
+    "prev_build_number": 832
 }
