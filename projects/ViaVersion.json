@@ -18146,7 +18146,55 @@
                     "size": 6600914
                 }
             ]
+        },
+        {
+            "build_number": 1524,
+            "version": "3d4857f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1524/artifact/build/libs/ViaVersion-5.13.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.13.1-SNAPSHOT.jar",
+                    "hash": "4f65f6dbb93330dff8b89553a8aa554b",
+                    "size": 6601125
+                }
+            ]
+        },
+        {
+            "build_number": 1525,
+            "version": "021ed67",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1525/artifact/build/libs/ViaVersion-5.13.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.13.1-SNAPSHOT.jar",
+                    "hash": "ebe98d8201f9d02a4df17b0a5ed79c0b",
+                    "size": 6601962
+                }
+            ]
+        },
+        {
+            "build_number": 1526,
+            "version": "b91cb40",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1526/artifact/build/libs/ViaVersion-5.13.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.13.1-SNAPSHOT.jar",
+                    "hash": "3eeeda3ac15ca41db625ca3607c2547b",
+                    "size": 6604013
+                }
+            ]
+        },
+        {
+            "build_number": 1527,
+            "version": "c64cc0b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1527/artifact/build/libs/ViaVersion-5.13.1-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.13.1-SNAPSHOT.jar",
+                    "hash": "569e76e1155f6b3f6c8032a080ef73fd",
+                    "size": 6603820
+                }
+            ]
         }
     ],
-    "prev_build_number": 1523
+    "prev_build_number": 1527
 }
