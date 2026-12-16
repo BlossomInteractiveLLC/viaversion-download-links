@@ -30,6 +30,6 @@ Bảng được cập nhật tự động mỗi giờ; toàn bộ lịch sử bu
 | ViaRewind-DEV | #131 | 4.0.0 | [ViaRewind-4.0.0.jar](https://ci.viaversion.com/job/ViaRewind-DEV/131/artifact/universal/build/libs/ViaRewind-4.0.0.jar) |
 | ViaRewind-Java8 | #42 | 4.2.1 | [ViaRewind-4.2.1-downgraded.jar](https://ci.viaversion.com/job/ViaRewind-Java8/42/artifact/build/libs/ViaRewind-4.2.1-downgraded.jar) |
 | ViaSponge | #101 | 1.4.0 | [ViaSponge-1.4.0.jar](https://ci.viaversion.com/job/ViaSponge/101/artifact/build/libs/ViaSponge-1.4.0.jar) |
-| ViaVersion | #1528 | 0b5a879 | [ViaVersion-5.13.1-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaVersion/1528/artifact/build/libs/ViaVersion-5.13.1-SNAPSHOT.jar) |
+| ViaVersion | #1531 | 44040e9 | [ViaVersion-5.13.1-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaVersion/1531/artifact/build/libs/ViaVersion-5.13.1-SNAPSHOT.jar) |
 | ViaVersion-DEV | #1179 | c45c700 | [ViaVersion-5.9.0-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaVersion-DEV/1179/artifact/build/libs/ViaVersion-5.9.0-SNAPSHOT.jar) |
-| ViaVersion-Java8 | #58 | 5.13.0 | [ViaVersion-5.13.0-downgraded.jar](https://ci.viaversion.com/job/ViaVersion-Java8/58/artifact/build/libs/ViaVersion-5.13.0-downgraded.jar) |
+| ViaVersion-Java8 | #60 | 5.13.1 | [ViaVersion-5.13.1-SNAPSHOT-downgraded.jar](https://ci.viaversion.com/job/ViaVersion-Java8/60/artifact/build/libs/ViaVersion-5.13.1-SNAPSHOT-downgraded.jar) |
