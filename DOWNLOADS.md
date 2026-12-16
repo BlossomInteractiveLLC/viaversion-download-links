@@ -8,9 +8,9 @@ Bảng được cập nhật tự động mỗi giờ; toàn bộ lịch sử bu
 | ViaAprilFools | #311 | 4.3.0 | [ViaAprilFools-4.3.0.jar](https://ci.viaversion.com/job/ViaAprilFools/311/artifact/build/libs/ViaAprilFools-4.3.0.jar) |
 | ViaAprilFools-DEV | #9 | 091d240 | [ViaAprilFools-4.2.0-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaAprilFools-DEV/9/artifact/build/libs/ViaAprilFools-4.2.0-SNAPSHOT.jar) |
 | ViaAprilFools-Java8 | #89 | 4.3.0 | [ViaAprilFools-4.3.0-downgraded.jar](https://ci.viaversion.com/job/ViaAprilFools-Java8/89/artifact/build/libs/ViaAprilFools-4.3.0-downgraded.jar) |
-| ViaBackwards | #834 | 5.13.1 | [ViaBackwards-5.13.1.jar](https://ci.viaversion.com/job/ViaBackwards/834/artifact/build/libs/ViaBackwards-5.13.1.jar) |
+| ViaBackwards | #835 | 5.13.2 | [ViaBackwards-5.13.2.jar](https://ci.viaversion.com/job/ViaBackwards/835/artifact/build/libs/ViaBackwards-5.13.2.jar) |
 | ViaBackwards-DEV | #665 | 757db4f | [ViaBackwards-5.9.0-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaBackwards-DEV/665/artifact/build/libs/ViaBackwards-5.9.0-SNAPSHOT.jar) |
-| ViaBackwards-Java8 | #48 | 5.13.1 | [ViaBackwards-5.13.1-downgraded.jar](https://ci.viaversion.com/job/ViaBackwards-Java8/48/artifact/build/libs/ViaBackwards-5.13.1-downgraded.jar) |
+| ViaBackwards-Java8 | #49 | 5.13.2 | [ViaBackwards-5.13.2-downgraded.jar](https://ci.viaversion.com/job/ViaBackwards-Java8/49/artifact/build/libs/ViaBackwards-5.13.2-downgraded.jar) |
 | ViaBungee | #106 | 0.4.0 | [ViaBungee-0.4.0.jar](https://ci.viaversion.com/job/ViaBungee/106/artifact/build/libs/ViaBungee-0.4.0.jar) |
 | ViaFabric | #141 | 0.4.21+null | [ViaFabric-0.4.21+null-HEAD.jar](https://ci.viaversion.com/job/ViaFabric/141/artifact/build/libs/ViaFabric-0.4.21+null-HEAD.jar) |
 | ViaFabric (1.14-1.21) | #40 | 0.4.22+unknown | [ViaFabric-0.4.22+unknown-HEAD.jar](https://ci.viaversion.com/job/ViaFabric%20%281.14-1.21%29/40/artifact/build/libs/ViaFabric-0.4.22+unknown-HEAD.jar) |
@@ -30,6 +30,6 @@ Bảng được cập nhật tự động mỗi giờ; toàn bộ lịch sử bu
 | ViaRewind-DEV | #131 | 4.0.0 | [ViaRewind-4.0.0.jar](https://ci.viaversion.com/job/ViaRewind-DEV/131/artifact/universal/build/libs/ViaRewind-4.0.0.jar) |
 | ViaRewind-Java8 | #42 | 4.2.1 | [ViaRewind-4.2.1-downgraded.jar](https://ci.viaversion.com/job/ViaRewind-Java8/42/artifact/build/libs/ViaRewind-4.2.1-downgraded.jar) |
 | ViaSponge | #101 | 1.4.0 | [ViaSponge-1.4.0.jar](https://ci.viaversion.com/job/ViaSponge/101/artifact/build/libs/ViaSponge-1.4.0.jar) |
-| ViaVersion | #1532 | 5.13.1 | [ViaVersion-5.13.1.jar](https://ci.viaversion.com/job/ViaVersion/1532/artifact/build/libs/ViaVersion-5.13.1.jar) |
+| ViaVersion | #1533 | 5.13.2 | [ViaVersion-5.13.2.jar](https://ci.viaversion.com/job/ViaVersion/1533/artifact/build/libs/ViaVersion-5.13.2.jar) |
 | ViaVersion-DEV | #1179 | c45c700 | [ViaVersion-5.9.0-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaVersion-DEV/1179/artifact/build/libs/ViaVersion-5.9.0-SNAPSHOT.jar) |
-| ViaVersion-Java8 | #61 | 5.13.1 | [ViaVersion-5.13.1-downgraded.jar](https://ci.viaversion.com/job/ViaVersion-Java8/61/artifact/build/libs/ViaVersion-5.13.1-downgraded.jar) |
+| ViaVersion-Java8 | #62 | 5.13.2 | [ViaVersion-5.13.2-downgraded.jar](https://ci.viaversion.com/job/ViaVersion-Java8/62/artifact/build/libs/ViaVersion-5.13.2-downgraded.jar) |
