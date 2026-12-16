@@ -431,7 +431,19 @@
                     "size": 6790663
                 }
             ]
+        },
+        {
+            "build_number": 61,
+            "version": "5.13.1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion-Java8/61/artifact/build/libs/ViaVersion-5.13.1-downgraded.jar",
+                    "file_name": "ViaVersion-5.13.1-downgraded.jar",
+                    "hash": "753269a2580b6599fefad375331dee15",
+                    "size": 6792018
+                }
+            ]
         }
     ],
-    "prev_build_number": 60
+    "prev_build_number": 61
 }

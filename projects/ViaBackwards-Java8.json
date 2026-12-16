@@ -395,7 +395,19 @@
                     "size": 1473358
                 }
             ]
+        },
+        {
+            "build_number": 48,
+            "version": "5.13.1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBackwards-Java8/48/artifact/build/libs/ViaBackwards-5.13.1-downgraded.jar",
+                    "file_name": "ViaBackwards-5.13.1-downgraded.jar",
+                    "hash": "1d8c5e6e0d8cd05aaafb1c48f820c7d7",
+                    "size": 1474514
+                }
+            ]
         }
     ],
-    "prev_build_number": 47
+    "prev_build_number": 48
 }
