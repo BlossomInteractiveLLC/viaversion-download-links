@@ -1250,7 +1250,31 @@
                     "size": 288869
                 }
             ]
+        },
+        {
+            "build_number": 107,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/107/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "3e04ef886df2c2caa9f11116c2cf2128",
+                    "size": 288869
+                }
+            ]
+        },
+        {
+            "build_number": 108,
+            "version": "0.4.0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBungee/108/artifact/build/libs/ViaBungee-0.4.0.jar",
+                    "file_name": "ViaBungee-0.4.0.jar",
+                    "hash": "d1af2fa6c561f39659dcac86da9ff4f4",
+                    "size": 291263
+                }
+            ]
         }
     ],
-    "prev_build_number": 106
+    "prev_build_number": 108
 }

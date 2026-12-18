@@ -1046,7 +1046,19 @@
                     "size": 207370
                 }
             ]
+        },
+        {
+            "build_number": 90,
+            "version": "f460d9a",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools-Java8/90/artifact/build/libs/ViaAprilFools-4.3.1-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaAprilFools-4.3.1-SNAPSHOT-downgraded.jar",
+                    "hash": "206784430d3b4dd51b25244e6c4a5096",
+                    "size": 268665
+                }
+            ]
         }
     ],
-    "prev_build_number": 89
+    "prev_build_number": 90
 }

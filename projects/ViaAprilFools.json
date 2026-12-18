@@ -5719,7 +5719,19 @@
                     "size": 201527
                 }
             ]
+        },
+        {
+            "build_number": 312,
+            "version": "f460d9a",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaAprilFools/312/artifact/build/libs/ViaAprilFools-4.3.1-SNAPSHOT.jar",
+                    "file_name": "ViaAprilFools-4.3.1-SNAPSHOT.jar",
+                    "hash": "6ccca746294017f4dbc040ac969df9b1",
+                    "size": 262823
+                }
+            ]
         }
     ],
-    "prev_build_number": 311
+    "prev_build_number": 312
 }
