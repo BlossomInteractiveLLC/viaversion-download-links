@@ -30,6 +30,6 @@ Bảng được cập nhật tự động mỗi giờ; toàn bộ lịch sử bu
 | ViaRewind-DEV | #131 | 4.0.0 | [ViaRewind-4.0.0.jar](https://ci.viaversion.com/job/ViaRewind-DEV/131/artifact/universal/build/libs/ViaRewind-4.0.0.jar) |
 | ViaRewind-Java8 | #42 | 4.2.1 | [ViaRewind-4.2.1-downgraded.jar](https://ci.viaversion.com/job/ViaRewind-Java8/42/artifact/build/libs/ViaRewind-4.2.1-downgraded.jar) |
 | ViaSponge | #102 | 1.4.0 | [ViaSponge-1.4.0.jar](https://ci.viaversion.com/job/ViaSponge/102/artifact/build/libs/ViaSponge-1.4.0.jar) |
-| ViaVersion | #1537 | cb6fc9c | [ViaVersion-5.13.3-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaVersion/1537/artifact/build/libs/ViaVersion-5.13.3-SNAPSHOT.jar) |
+| ViaVersion | #1538 | 29e220a | [ViaVersion-5.13.3-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaVersion/1538/artifact/build/libs/ViaVersion-5.13.3-SNAPSHOT.jar) |
 | ViaVersion-DEV | #1179 | c45c700 | [ViaVersion-5.9.0-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaVersion-DEV/1179/artifact/build/libs/ViaVersion-5.9.0-SNAPSHOT.jar) |
 | ViaVersion-Java8 | #62 | 5.13.2 | [ViaVersion-5.13.2-downgraded.jar](https://ci.viaversion.com/job/ViaVersion-Java8/62/artifact/build/libs/ViaVersion-5.13.2-downgraded.jar) |
