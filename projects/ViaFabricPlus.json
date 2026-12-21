@@ -33234,7 +33234,103 @@
                     "size": 10533281
                 }
             ]
+        },
+        {
+            "build_number": 2339,
+            "version": "9c9ac94",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaFabricPlus/2339/artifact/build/libs/ViaFabricPlus-5.2.2-SNAPSHOT.jar",
+                    "file_name": "ViaFabricPlus-5.2.2-SNAPSHOT.jar",
+                    "hash": "02c68dd0d6348848d07a249b77f5f88b",
+                    "size": 10534519
+                }
+            ]
+        },
+        {
+            "build_number": 2340,
+            "version": "67034fc",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaFabricPlus/2340/artifact/build/libs/ViaFabricPlus-5.2.2-SNAPSHOT.jar",
+                    "file_name": "ViaFabricPlus-5.2.2-SNAPSHOT.jar",
+                    "hash": "b8291a36d8be420d2760072eb4ceb8e2",
+                    "size": 10537253
+                }
+            ]
+        },
+        {
+            "build_number": 2341,
+            "version": "7651a30",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaFabricPlus/2341/artifact/build/libs/ViaFabricPlus-5.2.2-SNAPSHOT.jar",
+                    "file_name": "ViaFabricPlus-5.2.2-SNAPSHOT.jar",
+                    "hash": "c82eee29bddc60f4088b04e2c83bf00e",
+                    "size": 10548622
+                }
+            ]
+        },
+        {
+            "build_number": 2342,
+            "version": "1a3348b",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaFabricPlus/2342/artifact/build/libs/ViaFabricPlus-5.2.2-SNAPSHOT.jar",
+                    "file_name": "ViaFabricPlus-5.2.2-SNAPSHOT.jar",
+                    "hash": "78f4ad2c4f107dbba7bd1163e576e9d7",
+                    "size": 10551799
+                }
+            ]
+        },
+        {
+            "build_number": 2343,
+            "version": "b81872f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaFabricPlus/2343/artifact/build/libs/ViaFabricPlus-5.2.2-SNAPSHOT.jar",
+                    "file_name": "ViaFabricPlus-5.2.2-SNAPSHOT.jar",
+                    "hash": "f63e25dfecff2917373d36c1bcf2729b",
+                    "size": 10554070
+                }
+            ]
+        },
+        {
+            "build_number": 2344,
+            "version": "2768955",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaFabricPlus/2344/artifact/build/libs/ViaFabricPlus-5.2.2-SNAPSHOT.jar",
+                    "file_name": "ViaFabricPlus-5.2.2-SNAPSHOT.jar",
+                    "hash": "48b64a9c608a8cc5a7253237ee07d664",
+                    "size": 10555280
+                }
+            ]
+        },
+        {
+            "build_number": 2345,
+            "version": "759f95d",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaFabricPlus/2345/artifact/build/libs/ViaFabricPlus-5.2.2-SNAPSHOT.jar",
+                    "file_name": "ViaFabricPlus-5.2.2-SNAPSHOT.jar",
+                    "hash": "c738e4cb3160e510e30e6187a0ff6714",
+                    "size": 10556699
+                }
+            ]
+        },
+        {
+            "build_number": 2346,
+            "version": "5467735",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaFabricPlus/2346/artifact/build/libs/ViaFabricPlus-5.2.2-SNAPSHOT.jar",
+                    "file_name": "ViaFabricPlus-5.2.2-SNAPSHOT.jar",
+                    "hash": "208392c7c1e3066a1e8945cd20f718e5",
+                    "size": 10556862
+                }
+            ]
         }
     ],
-    "prev_build_number": 2338
+    "prev_build_number": 2346
 }
