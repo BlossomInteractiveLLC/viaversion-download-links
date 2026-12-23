@@ -33330,7 +33330,19 @@
                     "size": 10556862
                 }
             ]
+        },
+        {
+            "build_number": 2347,
+            "version": "5.2.2",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaFabricPlus/2347/artifact/build/libs/ViaFabricPlus-5.2.2.jar",
+                    "file_name": "ViaFabricPlus-5.2.2.jar",
+                    "hash": "9db3b774e7d05bb5898af525602ddec8",
+                    "size": 10584207
+                }
+            ]
         }
     ],
-    "prev_build_number": 2346
+    "prev_build_number": 2347
 }
