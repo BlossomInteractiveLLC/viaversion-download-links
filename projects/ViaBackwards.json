@@ -9868,7 +9868,43 @@
                     "size": 1442404
                 }
             ]
+        },
+        {
+            "build_number": 838,
+            "version": "e943f5f",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBackwards/838/artifact/build/libs/ViaBackwards-5.13.3-SNAPSHOT.jar",
+                    "file_name": "ViaBackwards-5.13.3-SNAPSHOT.jar",
+                    "hash": "ea4e64c32eca14e0ff61a35dccf6e3e3",
+                    "size": 1446460
+                }
+            ]
+        },
+        {
+            "build_number": 839,
+            "version": "44c47ea",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBackwards/839/artifact/build/libs/ViaBackwards-5.13.3-SNAPSHOT.jar",
+                    "file_name": "ViaBackwards-5.13.3-SNAPSHOT.jar",
+                    "hash": "16bda017337b4ad8677d2dfbd2575529",
+                    "size": 1446462
+                }
+            ]
+        },
+        {
+            "build_number": 840,
+            "version": "3e2c0fb",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaBackwards/840/artifact/build/libs/ViaBackwards-5.13.3-SNAPSHOT.jar",
+                    "file_name": "ViaBackwards-5.13.3-SNAPSHOT.jar",
+                    "hash": "5728817c9ec9b779134385d662fb6a19",
+                    "size": 1447095
+                }
+            ]
         }
     ],
-    "prev_build_number": 837
+    "prev_build_number": 840
 }
