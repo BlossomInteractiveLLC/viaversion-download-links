@@ -6962,7 +6962,19 @@
                     "size": 1114877
                 }
             ]
+        },
+        {
+            "build_number": 388,
+            "version": "36abf0a",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy/388/artifact/build/libs/ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "file_name": "ViaLegacy-3.1.1-SNAPSHOT.jar",
+                    "hash": "8e1cd7725c121ccb7ce80f82af65af14",
+                    "size": 1111374
+                }
+            ]
         }
     ],
-    "prev_build_number": 387
+    "prev_build_number": 388
 }
