@@ -18470,7 +18470,19 @@
                     "size": 6611709
                 }
             ]
+        },
+        {
+            "build_number": 1551,
+            "version": "b965b97",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaVersion/1551/artifact/build/libs/ViaVersion-5.13.3-SNAPSHOT.jar",
+                    "file_name": "ViaVersion-5.13.3-SNAPSHOT.jar",
+                    "hash": "a434a19405caab3da8f1f8b65ff0c4bb",
+                    "size": 6613856
+                }
+            ]
         }
     ],
-    "prev_build_number": 1550
+    "prev_build_number": 1551
 }
