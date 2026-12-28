@@ -1024,7 +1024,19 @@
                     "size": 1142539
                 }
             ]
+        },
+        {
+            "build_number": 87,
+            "version": "b0a9988",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaLegacy-Java8/87/artifact/build/libs/ViaLegacy-3.1.1-SNAPSHOT-downgraded.jar",
+                    "file_name": "ViaLegacy-3.1.1-SNAPSHOT-downgraded.jar",
+                    "hash": "dc442557e053bcdd375f784d663dc054",
+                    "size": 1142616
+                }
+            ]
         }
     ],
-    "prev_build_number": 86
+    "prev_build_number": 87
 }
