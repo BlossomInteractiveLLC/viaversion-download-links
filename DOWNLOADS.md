@@ -23,8 +23,8 @@ Bảng được cập nhật tự động mỗi giờ; toàn bộ lịch sử bu
 | ViaLegacy-Java8 | #87 | b0a9988 | [ViaLegacy-3.1.1-SNAPSHOT-downgraded.jar](https://ci.viaversion.com/job/ViaLegacy-Java8/87/artifact/build/libs/ViaLegacy-3.1.1-SNAPSHOT-downgraded.jar) |
 | ViaLoader | #232 | 6c64460 | [ViaLoader-4.0.7-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaLoader/232/artifact/build/libs/ViaLoader-4.0.7-SNAPSHOT.jar) |
 | ViaNBT | #59 | 5.4.2 | [nbt-5.4.2.jar](https://ci.viaversion.com/job/ViaNBT/59/artifact/target/nbt-5.4.2.jar) |
-| ViaProxy | #983 | a46e250 | [ViaProxy-3.5.2-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaProxy/983/artifact/build/libs/ViaProxy-3.5.2-SNAPSHOT.jar)<br>[ViaProxy-3.5.2-SNAPSHOT+java8.jar](https://ci.viaversion.com/job/ViaProxy/983/artifact/build/libs/ViaProxy-3.5.2-SNAPSHOT+java8.jar) |
-| ViaRewind | #325 | 66a4a55 | [ViaRewind-4.2.2-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaRewind/325/artifact/build/libs/ViaRewind-4.2.2-SNAPSHOT.jar) |
+| ViaProxy | #984 | 4040982 | [ViaProxy-3.5.2-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaProxy/984/artifact/build/libs/ViaProxy-3.5.2-SNAPSHOT.jar)<br>[ViaProxy-3.5.2-SNAPSHOT+java8.jar](https://ci.viaversion.com/job/ViaProxy/984/artifact/build/libs/ViaProxy-3.5.2-SNAPSHOT+java8.jar) |
+| ViaRewind | #328 | 5.0.0 | [ViaRewind-5.0.0.jar](https://ci.viaversion.com/job/ViaRewind/328/artifact/build/libs/ViaRewind-5.0.0.jar) |
 | ViaRewind Legacy Support | #114 | 56d601b | [ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar](https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support/114/artifact/build/libs/ViaRewind-Legacy-Support-1.5.5-SNAPSHOT.jar) |
 | ViaRewind Legacy Support DEV | #10 | Legacy | [ViaRewind-Legacy-Support-1.5.1.jar](https://ci.viaversion.com/job/ViaRewind%20Legacy%20Support%20DEV/10/artifact/build/libs/ViaRewind-Legacy-Support-1.5.1.jar) |
 | ViaRewind-DEV | #131 | 4.0.0 | [ViaRewind-4.0.0.jar](https://ci.viaversion.com/job/ViaRewind-DEV/131/artifact/universal/build/libs/ViaRewind-4.0.0.jar) |
