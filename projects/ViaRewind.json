@@ -3981,7 +3981,67 @@
                     "size": 342444
                 }
             ]
+        },
+        {
+            "build_number": 321,
+            "version": "83a88d1",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind/321/artifact/build/libs/ViaRewind-4.2.2-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-4.2.2-SNAPSHOT.jar",
+                    "hash": "f28e3ca7314f3bb0720fc0e343122a8c",
+                    "size": 343895
+                }
+            ]
+        },
+        {
+            "build_number": 322,
+            "version": "8146bd0",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind/322/artifact/build/libs/ViaRewind-4.2.2-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-4.2.2-SNAPSHOT.jar",
+                    "hash": "7c75edc496e8dc6333ca8006784b48e9",
+                    "size": 345541
+                }
+            ]
+        },
+        {
+            "build_number": 323,
+            "version": "19e6c95",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind/323/artifact/build/libs/ViaRewind-4.2.2-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-4.2.2-SNAPSHOT.jar",
+                    "hash": "1122853f396ae1f72b212cad9dfb389d",
+                    "size": 348172
+                }
+            ]
+        },
+        {
+            "build_number": 324,
+            "version": "cd1a01a",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind/324/artifact/build/libs/ViaRewind-4.2.2-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-4.2.2-SNAPSHOT.jar",
+                    "hash": "7771230cb92a15a020d3305163a49f5a",
+                    "size": 349637
+                }
+            ]
+        },
+        {
+            "build_number": 325,
+            "version": "66a4a55",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind/325/artifact/build/libs/ViaRewind-4.2.2-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-4.2.2-SNAPSHOT.jar",
+                    "hash": "f3320cb144ec42dc4dfe8b5f93a2e2df",
+                    "size": 349793
+                }
+            ]
         }
     ],
-    "prev_build_number": 320
+    "prev_build_number": 325
 }
