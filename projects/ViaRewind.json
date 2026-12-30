@@ -4077,7 +4077,19 @@
                     "size": 350585
                 }
             ]
+        },
+        {
+            "build_number": 329,
+            "version": "0556bf8",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaRewind/329/artifact/build/libs/ViaRewind-5.0.1-SNAPSHOT.jar",
+                    "file_name": "ViaRewind-5.0.1-SNAPSHOT.jar",
+                    "hash": "65b90ea3890aa3bc99b225beefe60e86",
+                    "size": 350612
+                }
+            ]
         }
     ],
-    "prev_build_number": 328
+    "prev_build_number": 329
 }

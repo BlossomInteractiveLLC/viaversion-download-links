@@ -33402,7 +33402,43 @@
                     "size": 10569125
                 }
             ]
+        },
+        {
+            "build_number": 2353,
+            "version": "6e107d4",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaFabricPlus/2353/artifact/build/libs/ViaFabricPlus-5.2.3-SNAPSHOT.jar",
+                    "file_name": "ViaFabricPlus-5.2.3-SNAPSHOT.jar",
+                    "hash": "49eb9ee3c7065c39d9a5933f73e73069",
+                    "size": 10574357
+                }
+            ]
+        },
+        {
+            "build_number": 2354,
+            "version": "ec51a27",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaFabricPlus/2354/artifact/build/libs/ViaFabricPlus-5.2.3-SNAPSHOT.jar",
+                    "file_name": "ViaFabricPlus-5.2.3-SNAPSHOT.jar",
+                    "hash": "5aa7ccacf93ddade00c4f1c487ca8af0",
+                    "size": 10574425
+                }
+            ]
+        },
+        {
+            "build_number": 2355,
+            "version": "610175a",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaFabricPlus/2355/artifact/build/libs/ViaFabricPlus-5.2.3-SNAPSHOT.jar",
+                    "file_name": "ViaFabricPlus-5.2.3-SNAPSHOT.jar",
+                    "hash": "c9bf8c7b35d0cfe9ee79b59bad562cab",
+                    "size": 10572970
+                }
+            ]
         }
     ],
-    "prev_build_number": 2352
+    "prev_build_number": 2355
 }

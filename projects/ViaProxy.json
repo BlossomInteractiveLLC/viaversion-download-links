@@ -5170,7 +5170,43 @@
                     "size": 34739594
                 }
             ]
+        },
+        {
+            "build_number": 985,
+            "version": "57d4337",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaProxy/985/artifact/build/libs/ViaProxy-3.5.2-SNAPSHOT.jar",
+                    "file_name": "ViaProxy-3.5.2-SNAPSHOT.jar",
+                    "hash": "706dd3c315827de27fd57f5e6f06773e",
+                    "size": 27644677
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaProxy/985/artifact/build/libs/ViaProxy-3.5.2-SNAPSHOT+java8.jar",
+                    "file_name": "ViaProxy-3.5.2-SNAPSHOT+java8.jar",
+                    "hash": "c9227f93f1f9b8392467f30c8d0d488a",
+                    "size": 34739729
+                }
+            ]
+        },
+        {
+            "build_number": 986,
+            "version": "18aa71c",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaProxy/986/artifact/build/libs/ViaProxy-3.5.2-SNAPSHOT.jar",
+                    "file_name": "ViaProxy-3.5.2-SNAPSHOT.jar",
+                    "hash": "b0e43a9e72e2be783941e16b55344c03",
+                    "size": 27645771
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaProxy/986/artifact/build/libs/ViaProxy-3.5.2-SNAPSHOT+java8.jar",
+                    "file_name": "ViaProxy-3.5.2-SNAPSHOT+java8.jar",
+                    "hash": "fd274938ccef26286f92f2a6c0d753fb",
+                    "size": 34742328
+                }
+            ]
         }
     ],
-    "prev_build_number": 984
+    "prev_build_number": 986
 }
