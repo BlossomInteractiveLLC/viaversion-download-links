@@ -33438,7 +33438,55 @@
                     "size": 10572970
                 }
             ]
+        },
+        {
+            "build_number": 2356,
+            "version": "724f803",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaFabricPlus/2356/artifact/build/libs/ViaFabricPlus-5.2.3-SNAPSHOT.jar",
+                    "file_name": "ViaFabricPlus-5.2.3-SNAPSHOT.jar",
+                    "hash": "c4f8c62216334df38ed4a1987b34497f",
+                    "size": 10574398
+                }
+            ]
+        },
+        {
+            "build_number": 2357,
+            "version": "799f92a",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaFabricPlus/2357/artifact/build/libs/ViaFabricPlus-5.2.3-SNAPSHOT.jar",
+                    "file_name": "ViaFabricPlus-5.2.3-SNAPSHOT.jar",
+                    "hash": "18972349b753dc7cae6fdf775dce979b",
+                    "size": 10574392
+                }
+            ]
+        },
+        {
+            "build_number": 2358,
+            "version": "847aa79",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaFabricPlus/2358/artifact/build/libs/ViaFabricPlus-5.2.3-SNAPSHOT.jar",
+                    "file_name": "ViaFabricPlus-5.2.3-SNAPSHOT.jar",
+                    "hash": "69870bd7a389b17884b2a3837b5d918f",
+                    "size": 10576287
+                }
+            ]
+        },
+        {
+            "build_number": 2359,
+            "version": "0cbb330",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaFabricPlus/2359/artifact/build/libs/ViaFabricPlus-5.2.3-SNAPSHOT.jar",
+                    "file_name": "ViaFabricPlus-5.2.3-SNAPSHOT.jar",
+                    "hash": "f88cee2b9698b48a99cdc2bcf982b955",
+                    "size": 10577257
+                }
+            ]
         }
     ],
-    "prev_build_number": 2355
+    "prev_build_number": 2359
 }
