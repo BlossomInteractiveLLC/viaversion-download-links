@@ -5260,7 +5260,25 @@
                     "size": 34742320
                 }
             ]
+        },
+        {
+            "build_number": 990,
+            "version": "5594899",
+            "artifacts": [
+                {
+                    "url": "https://ci.viaversion.com/job/ViaProxy/990/artifact/build/libs/ViaProxy-3.5.2-SNAPSHOT.jar",
+                    "file_name": "ViaProxy-3.5.2-SNAPSHOT.jar",
+                    "hash": "9d12b50ddea55432bea79604943ca176",
+                    "size": 27639934
+                },
+                {
+                    "url": "https://ci.viaversion.com/job/ViaProxy/990/artifact/build/libs/ViaProxy-3.5.2-SNAPSHOT+java8.jar",
+                    "file_name": "ViaProxy-3.5.2-SNAPSHOT+java8.jar",
+                    "hash": "8fa3f16b592869b5d37aec4576c57d54",
+                    "size": 34732191
+                }
+            ]
         }
     ],
-    "prev_build_number": 989
+    "prev_build_number": 990
 }
